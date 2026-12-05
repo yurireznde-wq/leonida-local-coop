@@ -1051,3 +1051,13 @@ Pedido: [frase omitida]. Criado `RELATORIO_COMPLETO_2026-12-05.md`, compilado de
 - Login feito pelo usuário (conta `yurireznde-wq`). Repositório criado privado e enviado: `github.com/yurireznde-wq/leonida-local-coop`.
 - **Decisão do usuário (05/12/2026): [frase omitida]**, depois de ser avisado dos riscos (DMCA da Take-Two, nome nos arquivos, trechos de memória do jogo nos logs).
 - Antes de abrir: e-mail dos commits trocado pelo endereço anônimo do GitHub (só neste repositório; a configuração global não mudou) e histórico reenviado.
+
+## 05/12/2026 — GitHub: cópia pública limpa (corrige a passagem acima)
+
+- **Decisão do usuário:** tirar do público as falas dele citadas nos registros, os caminhos de pastas do PC e o nome (mascarar ou trocar). Antes da limpeza o repositório ficou público por poucos minutos.
+- **Como ficou:** a pasta do projeto **não é mais um repositório Git** (o `.git` criado hoje foi apagado; nenhum arquivo do projeto mudou). Os registros locais continuam com os relatos do usuário, que são a evidência das validações.
+- **Publicação:** `py ferramentas/publicar_github.py` gera a cópia pública em `~/GitHub/leonida-local-coop`. Na cópia, os caminhos locais viram `[projeto]`/`[usuario]`, o nome da pasta pessoal vira `[nome]` e as frases citadas nos .md (e falas do usuário em textos do código) viram `[frase omitida]`. No fim, a ferramenta confere se sobrou nome ou caminho e para se achar algo. Para atualizar o GitHub: `py ferramentas/publicar_github.py --enviar --mensagem "..."`. **Não fazer `git init`/push na pasta do projeto.**
+- **GitHub:** `yurireznde-wq/leonida-local-coop` = **público**, só a cópia limpa (autor "YR", e-mail anônimo do GitHub). O repositório anterior virou `leonida-local-coop-antigo`, **privado**; apagá-lo precisa de mais uma autorização do usuário no navegador (permissão `delete_repo`).
+- **Testes executados:** `tests/test_publicar_github.py` 9 OK; na cópia pública, a suíte inteira 360 OK (19 pulados) e `cheat_paralelo.test_instalar` OK. Conferido no commit público: nenhum nome, caminho do PC, e-mail ou IP (as únicas ocorrências de "Users/" são um comentário genérico da ferramenta e o nome inventado do teste).
+- **Ainda visível (não tem como evitar nesta conta):** o nome da conta `yurireznde-wq`, datas e horários das sessões.
+- **Pendente:** decidir se apaga o `leonida-local-coop-antigo`. Próximo passo do projeto continua sendo a v8 (veja acima).
