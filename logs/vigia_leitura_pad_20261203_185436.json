@@ -1,0 +1,14 @@
+{
+ "data": "2026-12-03T18:54:26",
+ "base": "0x400000",
+ "objeto_rva": "0xe063630",
+ "campos": [
+  "0x198c",
+  "0x1e24",
+  "0x22bc",
+  "0x2754"
+ ],
+ "eventos": 0,
+ "resumo": [],
+ "resultado": "sem_eventos"
+}

@@ -1,0 +1,28 @@
+{
+ "data": "2026-12-03T18:09:31",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "got_rva": "0xa3ea780",
+ "got_aponta_para": "fora da imagem",
+ "got_regiao": {
+  "nome": "anon:000008fd3bba",
+  "prot": 7
+ },
+ "regioes_de_codigo": 1,
+ "falhas_na_varredura": 0,
+ "referencias_total": 1,
+ "referencias": [
+  {
+   "rva": "0x8f67390",
+   "instrucao": "jmp"
+  }
+ ],
+ "desvios_curtos": [
+  "0x8f67390"
+ ],
+ "chamadas_dos_desvios": {
+  "0x8f67390": []
+ },
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

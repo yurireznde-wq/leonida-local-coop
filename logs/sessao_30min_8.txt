@@ -1,0 +1,54 @@
+Ligado: mexa o analogico esquerdo do DualSense 2. Ctrl+C para parar.
+   14s analogico (0.0, 0.0)  pos (-4420.12, -6822.7, 2.37)  dist_P1 3.6 m  comandos 2
+   15s analogico (0.0, 0.0)  pos (-4420.12, -6822.7, 2.37)  dist_P1 3.6 m  comandos 5
+   16s analogico (1.0, -0.07)  pos (-4420.12, -6822.7, 2.37)  dist_P1 3.6 m  comandos 7
+   16s analogico (0.0, 0.0)  pos (-4420.13, -6822.7, 2.37)  dist_P1 3.6 m  comandos 8
+   19s analogico (-0.21, -0.98)  pos (-4421.99, -6824.15, 2.37)  dist_P1 1.8 m  comandos 10
+   20s analogico (0.0, 0.0)  pos (-4421.92, -6824.09, 2.37)  dist_P1 1.5 m  comandos 11
+   22s analogico (1.0, -0.09)  pos (-4420.46, -6822.67, 2.37)  dist_P1 2.9 m  comandos 12
+   22s analogico (0.0, 0.0)  pos (-4420.42, -6822.62, 2.37)  dist_P1 2.9 m  comandos 13
+   23s analogico (0.0, 0.0)  pos (-4420.44, -6822.64, 2.37)  dist_P1 2.9 m  comandos 17
+  130s PEDIDO painel #9 0x6D1ACF0 154419 0x6D1ACF0: feito (00000000000000000000000000000000)
+  133s PEDIDO painel #9 0x6D1ACF0 154422 0x6D1ACF0: feito (00000000000000000000000000000000)
+  134s PEDIDO painel #9 0x6D1ACF0 154423 0x6D1ACF0: feito (00000000000000000000000000000000)
+  136s PEDIDO painel #9 0x6D1ACF0 154425 0x6D1ACF0: feito (00000000000000000000000000000000)
+  139s PEDIDO painel #10 0x6D1AF30 154429 0x6D1AF30: feito (00000000000000000000000000000000)
+  141s PEDIDO painel #10 0x6D1AF30 154431 0x6D1AF30: feito (00000000000000000000000000000000)
+  145s PEDIDO painel #10 0x6D1AF30 154435 0x6D1AF30: feito (00000000000000000000000000000000)
+  148s PEDIDO painel #10 0x6D1AF30 154437 0x6D1AF30: feito (00000000000000000000000000000000)
+  148s PEDIDO painel #10 0x6D1AF30 154438 0x6D1AF30: feito (00000000000000000000000000000000)
+  150s PEDIDO painel #10 0x6D1AF30 154439 0x6D1AF30: feito (00000000000000000000000000000000)
+  150s PEDIDO painel #10 0x6D1AF30 154440 0x6D1AF30: feito (00000000000000000000000000000000)
+  153s PEDIDO painel #11 0x6D1BC50 154442 0x6D1BC50: feito (00000000000000000000000000000000)
+  155s PEDIDO painel #11 0x6D1BC50 154444 0x6D1BC50: feito (00000000000000000000000000000000)
+  156s PEDIDO painel #11 0x6D1BC50 154445 0x6D1BC50: feito (00000000000000000000000000000000)
+  157s PEDIDO painel #12 0x6D1BF30 154447 0x6D1BF30: feito (00000000000000000000000000000000)
+  158s PEDIDO painel #12 0x6D1BF30 154447 0x6D1BF30: feito (00000000000000000000000000000000)
+  159s PEDIDO painel #12 0x6D1BF30 154448 0x6D1BF30: feito (00000000000000000000000000000000)
+  160s PEDIDO painel #13 0x6D1C5F0 154450 0x6D1C5F0: feito (00000000000000000000000000000000)
+  162s PEDIDO painel #13 0x6D1C5F0 154451 0x6D1C5F0: feito (00000000000000000000000000000000)
+  163s PEDIDO painel #14 0x6D1C920 154453 0x6D1C920: feito (00000000000000000000000000000000)
+  167s PEDIDO painel #14 0x6D1C920 154456 0x6D1C920: feito (00000000000000000000000000000000)
+  169s PEDIDO painel #14 0x6D1C920 154459 0x6D1C920: feito (00000000000000000000000000000000)
+  171s analogico (0.0, 0.0)  pos (-4407.17, -6825.51, 2.29)  dist_P1 15.0 m  comandos 19
+  172s analogico (0.28, 0.96)  pos (-4405.93, -6825.78, 2.37)  dist_P1 16.3 m  comandos 21
+  172s analogico (0.35, 0.94)  pos (-4405.84, -6825.82, 2.37)  dist_P1 16.4 m  comandos 21
+  173s analogico (0.35, 0.94)  pos (-4407.52, -6825.59, 2.37)  dist_P1 14.7 m  comandos 22
+  173s analogico (0.31, 0.95)  pos (-4409.56, -6825.47, 2.37)  dist_P1 12.7 m  comandos 22
+  174s analogico (-0.28, 0.96)  pos (-4411.79, -6825.27, 2.37)  dist_P1 10.5 m  comandos 24
+  174s analogico (0.01, 1.0)  pos (-4413.74, -6823.93, 2.37)  dist_P1 8.3 m  comandos 24
+  175s analogico (0.34, 0.94)  pos (-4415.5, -6822.21, 2.37)  dist_P1 6.3 m  comandos 25
+  175s analogico (0.0, 0.0)  pos (-4417.52, -6821.63, 2.37)  dist_P1 4.2 m  comandos 27
+data: 2026-12-04T15:42:03
+modo: modulo
+alvos_no_menu: {'clone': 1, 'seguranca': 0}
+reserva_tarefas: {'usados': 113, 'capacidade': 2500, 'folga': True}
+ponto_gancho: original
+pagina: {'alcance_rel32': True, 'mapa_confirmado': True, 'executavel': True, 'gravavel': True}
+modulo: instalado
+calibragem: {'tsc_por_s': 1588603425, 'chamadas_por_s': 270.5}
+resultado: parou
+motivo: EscritaIncerta: escrita nao confirmada (0xF0000001)
+aviso_desligar: escrita nao confirmada (0xF0000001)
+ATENCAO: gancho do modulo pode estar ativo (escrita nao confirmada (0xF0000001)): rodar de novo ou fechar o jogo
+Log: [projeto]\logs\modulo_p2_20261204_154513.json

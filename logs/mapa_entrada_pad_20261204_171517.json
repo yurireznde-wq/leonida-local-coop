@@ -1,0 +1,10 @@
+{
+ "data": "2026-12-04T17:15:16",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "codigo_rva": "0x5811a00",
+ "bytes": 1024,
+ "instrucoes": 244,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

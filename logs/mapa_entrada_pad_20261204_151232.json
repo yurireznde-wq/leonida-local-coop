@@ -1,0 +1,55 @@
+{
+ "data": "2026-12-04T15:10:02",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "alvos": {
+  "0xa1fbd28": {
+   "referencias": 1,
+   "itens": [
+    {
+     "rva": "0x727c305",
+     "instrucao": "lea",
+     "funcao_rva": "0x727c280"
+    }
+   ]
+  },
+  "0xa1fc178": {
+   "referencias": 3,
+   "itens": [
+    {
+     "rva": "0x7283796",
+     "instrucao": "lea",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x72c2ad2",
+     "instrucao": "lea",
+     "funcao_rva": "0x72c29f0"
+    },
+    {
+     "rva": "0x7b1b1fd",
+     "instrucao": "lea",
+     "funcao_rva": null
+    }
+   ]
+  },
+  "0xa237618": {
+   "referencias": 2,
+   "itens": [
+    {
+     "rva": "0x36783d0",
+     "instrucao": "lea",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x77a1f69",
+     "instrucao": "lea",
+     "funcao_rva": "0x77a1db0"
+    }
+   ]
+  }
+ },
+ "falhas_na_varredura": 0,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

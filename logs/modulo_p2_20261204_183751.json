@@ -1,0 +1,956 @@
+{
+ "data": "2026-12-04T18:25:48",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 211,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1562126222,
+  "chamadas_por_s": 279.6
+ },
+ "motivo_fim": "pedido_de_parada",
+ "telemetria": {
+  "ligado": 1,
+  "pedidos_feitos": 45,
+  "no_carro": 0,
+  "entradas_carro": 0,
+  "saidas_carro": 0,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 1,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 212083,
+  "tiques": 10536,
+  "comandos": 376,
+  "sem_folga": 0,
+  "ultimo_tsc": 29392434746492,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4423.28,
+   -6825.1,
+   2.37
+  ],
+  "destino": [
+   -4423.28,
+   -6825.1
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 2.0
+ },
+ "clone_parou_de_obedecer_em_s": [],
+ "comandos_testados": [
+  {
+   "t": 28,
+   "rotulo": "claude #5 TASK_JUMP 182635",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 148,
+   "rotulo": "claude #5 TASK_JUMP 182835",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 218,
+   "rotulo": "painel #5 0x6D1A130 182945",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 220,
+   "rotulo": "painel #5 0x6D1A130 182947",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 221,
+   "rotulo": "painel #5 0x6D1A130 182948",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 233,
+   "rotulo": "painel #5 0x6D1A130 183000",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 234,
+   "rotulo": "painel #5 0x6D1A130 183001",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 235,
+   "rotulo": "painel #5 0x6D1A130 183001",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 235,
+   "rotulo": "painel #5 0x6D1A130 183002",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 236,
+   "rotulo": "painel #5 0x6D1A130 183003",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 237,
+   "rotulo": "painel #5 0x6D1A130 183004",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 241,
+   "rotulo": "painel #5 0x6D1A130 183008",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 241,
+   "rotulo": "painel #5 0x6D1A130 183008",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 242,
+   "rotulo": "painel #5 0x6D1A130 183009",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 243,
+   "rotulo": "painel #5 0x6D1A130 183009",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 246,
+   "rotulo": "painel #5 0x6D1A130 183013",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 249,
+   "rotulo": "painel #5 0x6D1A130 183016",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 249,
+   "rotulo": "painel #5 0x6D1A130 183016",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 250,
+   "rotulo": "painel #5 0x6D1A130 183017",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 251,
+   "rotulo": "painel #5 0x6D1A130 183018",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 251,
+   "rotulo": "painel #5 0x6D1A130 183018",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 252,
+   "rotulo": "painel #5 0x6D1A130 183019",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 255,
+   "rotulo": "painel #5 0x6D1A130 183022",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 263,
+   "rotulo": "painel #5 0x6D1A130 183031",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 264,
+   "rotulo": "painel #5 0x6D1A130 183031",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 265,
+   "rotulo": "painel #5 0x6D1A130 183032",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 266,
+   "rotulo": "painel #5 0x6D1A130 183034",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 267,
+   "rotulo": "painel #5 0x6D1A130 183035",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 310,
+   "rotulo": "painel #5 0x6D1A130 183117",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 313,
+   "rotulo": "painel #5 0x6D1A130 183120",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 314,
+   "rotulo": "painel #5 0x6D1A130 183121",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 316,
+   "rotulo": "painel #5 0x6D1A130 183123",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 321,
+   "rotulo": "painel #5 0x6D1A130 183128",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 323,
+   "rotulo": "painel #5 0x6D1A130 183131",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 326,
+   "rotulo": "painel #5 0x6D1A130 183133",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 337,
+   "rotulo": "painel #5 0x6D1A130 183144",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 345,
+   "rotulo": "painel #5 0x6D1A130 183152",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 345,
+   "rotulo": "painel #5 0x6D1A130 183152",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 346,
+   "rotulo": "painel #5 0x6D1A130 183153",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 348,
+   "rotulo": "painel #5 0x6D1A130 183156",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 349,
+   "rotulo": "painel #5 0x6D1A130 183156",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 350,
+   "rotulo": "painel #5 0x6D1A130 183157",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 350,
+   "rotulo": "painel #5 0x6D1A130 183157",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 355,
+   "rotulo": "painel #5 0x6D1A130 183202",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 355,
+   "rotulo": "painel #5 0x6D1A130 183202",
+   "rva": "0x6D1A130",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 40,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  }
+ ],
+ "resultado": "ok",
+ "telemetria_final": {
+  "ligado": 0,
+  "pedidos_feitos": 45,
+  "no_carro": 0,
+  "entradas_carro": 0,
+  "saidas_carro": 0,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 1,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 212258,
+  "tiques": 10536,
+  "comandos": 376,
+  "sem_folga": 0,
+  "ultimo_tsc": 29393393455376,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4423.28,
+   -6825.1,
+   2.37
+  ],
+  "destino": [
+   -4423.28,
+   -6825.1
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 2.0
+ },
+ "restaurado": true
+}

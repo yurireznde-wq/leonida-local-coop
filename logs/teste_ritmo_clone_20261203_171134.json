@@ -1,0 +1,58 @@
+{
+ "data": "2026-12-03T17:11:20",
+ "campo": "[ped+0x38]+0xd74",
+ "escrever": true,
+ "escritas": [
+  {
+   "tipo": "escrever",
+   "confirmada": true
+  },
+  {
+   "tipo": "restaurar",
+   "confirmada": true
+  }
+ ],
+ "clone": {
+  "endereco": "0x11183a1200",
+  "distancia_p1_m": 1.37
+ },
+ "valor_original": 0.0,
+ "valor_teste": 0.645,
+ "leituras": [
+  {
+   "t_s": 0.1,
+   "valor": 0.645,
+   "nosso": true,
+   "andou_m": 0.0
+  },
+  {
+   "t_s": 0.5,
+   "valor": 0.645,
+   "nosso": true,
+   "andou_m": 0.0
+  },
+  {
+   "t_s": 1.0,
+   "valor": 0.645,
+   "nosso": true,
+   "andou_m": 0.0
+  },
+  {
+   "t_s": 2.0,
+   "valor": 0.645,
+   "nosso": true,
+   "andou_m": 0.0
+  },
+  {
+   "t_s": 5.0,
+   "valor": 0.645,
+   "nosso": true,
+   "andou_m": 0.0
+  }
+ ],
+ "clone_andou_m": 0.0,
+ "efeito": "clone_nao_se_deslocou",
+ "valor_ficou": true,
+ "restauracao": "restaurado",
+ "resultado": "concluido"
+}

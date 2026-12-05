@@ -1,0 +1,16 @@
+{
+ "data": "2026-12-04T14:24:58",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 181,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "modulo_p2",
+ "resultado": "parou",
+ "motivo": "Recusa: modulo instalado e de outra versao: nao mexer"
+}

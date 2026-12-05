@@ -1,0 +1,33 @@
+{
+ "data": "2026-12-04T17:53:18",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "alvos": {
+  "0xa135e30": {
+   "referencias": 2,
+   "itens": [
+    {
+     "rva": "0x57a0a84",
+     "instrucao": "lea",
+     "funcao_rva": "0x57a0a70"
+    },
+    {
+     "rva": "0x57a0a95",
+     "instrucao": "lea",
+     "funcao_rva": "0x57a0a70"
+    }
+   ]
+  },
+  "0xa135e40": {
+   "referencias": 0,
+   "itens": []
+  },
+  "0xa135e28": {
+   "referencias": 0,
+   "itens": []
+  }
+ },
+ "falhas_na_varredura": 0,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

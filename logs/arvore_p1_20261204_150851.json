@@ -1,0 +1,311 @@
+{
+ "data": "2026-12-04T15:08:36",
+ "modo": "so_leitura",
+ "classes_do_p1": [
+  {
+   "vtabela": "0xA1FBD28",
+   "fotos": 3,
+   "so_do_jogador": true
+  },
+  {
+   "vtabela": "0xA1FC178",
+   "fotos": 3,
+   "so_do_jogador": true
+  },
+  {
+   "vtabela": "0xA20EAF8",
+   "fotos": 3,
+   "so_do_jogador": false
+  },
+  {
+   "vtabela": "0xA20FC28",
+   "fotos": 3,
+   "so_do_jogador": false
+  },
+  {
+   "vtabela": "0xA212A28",
+   "fotos": 3,
+   "so_do_jogador": false
+  },
+  {
+   "vtabela": "0xA216238",
+   "fotos": 3,
+   "so_do_jogador": false
+  },
+  {
+   "vtabela": "0xA237618",
+   "fotos": 3,
+   "so_do_jogador": true
+  },
+  {
+   "vtabela": "0xA212FE8",
+   "fotos": 2,
+   "so_do_jogador": false
+  }
+ ],
+ "arvore_p1": [
+  {
+   "99": {
+    "vtabela": "0xA20FC28",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 458,
+      "vtabela": "0xA20EAF8"
+     }
+    ]
+   },
+   "152": {
+    "vtabela": "0xA216238",
+    "aponta_para": [
+     {
+      "desl": "0x20",
+      "vaga": 458,
+      "vtabela": "0xA20EAF8"
+     },
+     {
+      "desl": "0x28",
+      "vaga": 765,
+      "vtabela": "0xA212A28"
+     },
+     {
+      "desl": "0x38",
+      "vaga": 705,
+      "vtabela": "0xA212FE8"
+     }
+    ]
+   },
+   "208": {
+    "vtabela": "0xA1FC178",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 574,
+      "vtabela": "0xA1FBD28"
+     }
+    ]
+   },
+   "454": {
+    "vtabela": "0xA237618",
+    "aponta_para": []
+   },
+   "458": {
+    "vtabela": "0xA20EAF8",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     },
+     {
+      "desl": "0x20",
+      "vaga": 99,
+      "vtabela": "0xA20FC28"
+     }
+    ]
+   },
+   "574": {
+    "vtabela": "0xA1FBD28",
+    "aponta_para": [
+     {
+      "desl": "0x20",
+      "vaga": 208,
+      "vtabela": "0xA1FC178"
+     },
+     {
+      "desl": "0x190",
+      "vaga": 574,
+      "vtabela": "0xA1FBD28"
+     }
+    ]
+   },
+   "705": {
+    "vtabela": "0xA212FE8",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     }
+    ]
+   },
+   "765": {
+    "vtabela": "0xA212A28",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     }
+    ]
+   }
+  },
+  {
+   "99": {
+    "vtabela": "0xA20FC28",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 458,
+      "vtabela": "0xA20EAF8"
+     }
+    ]
+   },
+   "152": {
+    "vtabela": "0xA216238",
+    "aponta_para": [
+     {
+      "desl": "0x20",
+      "vaga": 458,
+      "vtabela": "0xA20EAF8"
+     },
+     {
+      "desl": "0x28",
+      "vaga": 765,
+      "vtabela": "0xA212A28"
+     }
+    ]
+   },
+   "208": {
+    "vtabela": "0xA1FC178",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 574,
+      "vtabela": "0xA1FBD28"
+     }
+    ]
+   },
+   "454": {
+    "vtabela": "0xA237618",
+    "aponta_para": []
+   },
+   "458": {
+    "vtabela": "0xA20EAF8",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     },
+     {
+      "desl": "0x20",
+      "vaga": 99,
+      "vtabela": "0xA20FC28"
+     }
+    ]
+   },
+   "574": {
+    "vtabela": "0xA1FBD28",
+    "aponta_para": [
+     {
+      "desl": "0x20",
+      "vaga": 208,
+      "vtabela": "0xA1FC178"
+     },
+     {
+      "desl": "0x190",
+      "vaga": 574,
+      "vtabela": "0xA1FBD28"
+     }
+    ]
+   },
+   "765": {
+    "vtabela": "0xA212A28",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     }
+    ]
+   }
+  },
+  {
+   "99": {
+    "vtabela": "0xA20FC28",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 458,
+      "vtabela": "0xA20EAF8"
+     }
+    ]
+   },
+   "152": {
+    "vtabela": "0xA216238",
+    "aponta_para": [
+     {
+      "desl": "0x20",
+      "vaga": 458,
+      "vtabela": "0xA20EAF8"
+     },
+     {
+      "desl": "0x28",
+      "vaga": 765,
+      "vtabela": "0xA212A28"
+     }
+    ]
+   },
+   "208": {
+    "vtabela": "0xA1FC178",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 574,
+      "vtabela": "0xA1FBD28"
+     }
+    ]
+   },
+   "210": {
+    "vtabela": "0xA212FE8",
+    "aponta_para": []
+   },
+   "454": {
+    "vtabela": "0xA237618",
+    "aponta_para": []
+   },
+   "458": {
+    "vtabela": "0xA20EAF8",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     },
+     {
+      "desl": "0x20",
+      "vaga": 99,
+      "vtabela": "0xA20FC28"
+     }
+    ]
+   },
+   "574": {
+    "vtabela": "0xA1FBD28",
+    "aponta_para": [
+     {
+      "desl": "0x20",
+      "vaga": 208,
+      "vtabela": "0xA1FC178"
+     },
+     {
+      "desl": "0x190",
+      "vaga": 574,
+      "vtabela": "0xA1FBD28"
+     }
+    ]
+   },
+   "765": {
+    "vtabela": "0xA212A28",
+    "aponta_para": [
+     {
+      "desl": "0x18",
+      "vaga": 152,
+      "vtabela": "0xA216238"
+     }
+    ]
+   }
+  }
+ ],
+ "resultado": "ok"
+}

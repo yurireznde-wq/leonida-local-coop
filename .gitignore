@@ -1,0 +1,20 @@
+# Projetos de terceiros (consulta local; nao publicar)
+referencias/
+implementacao/ps5-dualsense-overlay-leonida/
+
+# Arquivos temporarios das sessoes com o PS5
+logs/PARAR_MODULO_P2
+logs/PEDIDO_COMANDO.json
+logs/RESULTADO_COMANDO.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Configuracao local
+.claude/settings.local.json
+.env
+
+# Saidas de compilacao intermediarias (os .elf finais ficam)
+implementacao/p2-probe-proprio/build/
+*.o

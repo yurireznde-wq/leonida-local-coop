@@ -1,0 +1,1149 @@
+{
+ "data": "2026-12-04T14:27:07",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 200,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1586155958,
+  "chamadas_por_s": 423.9
+ },
+ "motivo_fim": "pedido_de_parada",
+ "telemetria": {
+  "ligado": 1,
+  "pedidos_feitos": 46,
+  "no_carro": 0,
+  "entradas_carro": 2,
+  "saidas_carro": 2,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 3,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 547721,
+  "tiques": 23942,
+  "comandos": 244,
+  "sem_folga": 0,
+  "ultimo_tsc": 7992658397549,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4430.56,
+   -6831.86,
+   2.37
+  ],
+  "destino": [
+   -4431.15,
+   -6833.98
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 2.1
+ },
+ "clone_parou_de_obedecer_em_s": [],
+ "comandos_testados": [
+  {
+   "t": 86,
+   "rotulo": "1A sair do carro?",
+   "rva": "0x6D19BA0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 100,
+   "rotulo": "1B sair do carro?",
+   "rva": "0x6D1C5F0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 118,
+   "rotulo": "1C sair do carro?",
+   "rva": "0x6D355B0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 164,
+   "rotulo": "1B repetido",
+   "rva": "0x6D1C5F0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 178,
+   "rotulo": "1C repetido",
+   "rva": "0x6D355B0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 222,
+   "rotulo": "1D limpar tarefas?",
+   "rva": "0x6D2E960",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 244,
+   "rotulo": "1E 425B0 modo 16",
+   "rva": "0x6D425B0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 16
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 270,
+   "rotulo": "1F sair de qualquer carro?",
+   "rva": "0x6D221F0",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 0
+    },
+    {
+     "o": 24,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 327,
+   "rotulo": "1G sair de qualquer carro?",
+   "rva": "0x6D24E20",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 0
+    },
+    {
+     "o": 24,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 401,
+   "rotulo": "2A",
+   "rva": "0x6D19D80",
+   "n": 3,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 449,
+   "rotulo": "1F P1 fora",
+   "rva": "0x6D221F0",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 0
+    },
+    {
+     "o": 24,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 471,
+   "rotulo": "1G P1 fora",
+   "rva": "0x6D24E20",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 0
+    },
+    {
+     "o": 24,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 486,
+   "rotulo": "1D P1 fora",
+   "rva": "0x6D2E960",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 503,
+   "rotulo": "1H 425B0 modo 0 P1 fora",
+   "rva": "0x6D425B0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 740,
+   "rotulo": "1H repetido",
+   "rva": "0x6D425B0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "carro_clone"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 0
+    }
+   ],
+   "resultado": "recusado",
+   "detalhe": "carro/alvo ausente"
+  },
+  {
+   "t": 802,
+   "rotulo": "2A a pe",
+   "rva": "0x6D19D80",
+   "n": 3,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 848,
+   "rotulo": "2B",
+   "rva": "0x6D1ACF0",
+   "n": 3,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 869,
+   "rotulo": "2C",
+   "rva": "0x6D22410",
+   "n": 3,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 891,
+   "rotulo": "2D",
+   "rva": "0x6D32E80",
+   "n": 3,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 902,
+   "rotulo": "2E",
+   "rva": "0x6D4B050",
+   "n": 3,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 923,
+   "rotulo": "3A",
+   "rva": "0x6D1F820",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 957,
+   "rotulo": "3A repetido",
+   "rva": "0x6D1F820",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 976,
+   "rotulo": "3B",
+   "rva": "0x6D26620",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1087,
+   "rotulo": "3B repetido",
+   "rva": "0x6D26620",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1126,
+   "rotulo": "3C",
+   "rva": "0x6D43C00",
+   "n": 2,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1151,
+   "rotulo": "4A alvo P1",
+   "rva": "0x6D1C920",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1172,
+   "rotulo": "4B alvo P1",
+   "rva": "0x6D1D8D0",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1190,
+   "rotulo": "4B repetido",
+   "rva": "0x6D1D8D0",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1245,
+   "rotulo": "4C alvo P1",
+   "rva": "0x6D25470",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1257,
+   "rotulo": "4D alvo P1",
+   "rva": "0x6D39420",
+   "n": 4,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1271,
+   "rotulo": "4E alvo P1 f5",
+   "rva": "0x6D29210",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "f",
+     "v": 5.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1290,
+   "rotulo": "4F 1C5F0 alvo P1",
+   "rva": "0x6D1C5F0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1304,
+   "rotulo": "4G 19BA0 alvo P1",
+   "rva": "0x6D19BA0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1333,
+   "rotulo": "4G repetido",
+   "rva": "0x6D19BA0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1354,
+   "rotulo": "4H 355B0 alvo P1",
+   "rva": "0x6D355B0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1369,
+   "rotulo": "4I 232E0 ir ate P1?",
+   "rva": "0x6D232E0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1399,
+   "rotulo": "4I repetido",
+   "rva": "0x6D232E0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1418,
+   "rotulo": "4J 219A0 alvo P1",
+   "rva": "0x6D219A0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1442,
+   "rotulo": "4J repetido",
+   "rva": "0x6D219A0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1460,
+   "rotulo": "4J 3a vez",
+   "rva": "0x6D219A0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1494,
+   "rotulo": "4J 4a vez",
+   "rva": "0x6D219A0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1504,
+   "rotulo": "4J 5a vez",
+   "rva": "0x6D219A0",
+   "n": 7,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 10000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    },
+    {
+     "o": 48,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1521,
+   "rotulo": "5A 2EDA0 alvo P1",
+   "rva": "0x6D2EDA0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1545,
+   "rotulo": "5A repetido",
+   "rva": "0x6D2EDA0",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1560,
+   "rotulo": "5B 32790 alvo P1",
+   "rva": "0x6D32790",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1599,
+   "rotulo": "5C 41C60 alvo P1",
+   "rva": "0x6D41C60",
+   "n": 5,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  },
+  {
+   "t": 1617,
+   "rotulo": "5D 24AE0 alvo P1",
+   "rva": "0x6D24AE0",
+   "n": 6,
+   "args": [
+    {
+     "o": 0,
+     "t": "clone"
+    },
+    {
+     "o": 16,
+     "t": "p1"
+    },
+    {
+     "o": 32,
+     "t": "i",
+     "v": 5000
+    },
+    {
+     "o": 40,
+     "t": "f",
+     "v": 2.0
+    }
+   ],
+   "resultado": "feito",
+   "detalhe": "00000000000000000000000000000000"
+  }
+ ],
+ "resultado": "ok",
+ "telemetria_final": {
+  "ligado": 0,
+  "pedidos_feitos": 46,
+  "no_carro": 0,
+  "entradas_carro": 2,
+  "saidas_carro": 2,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 3,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 547895,
+  "tiques": 23942,
+  "comandos": 244,
+  "sem_folga": 0,
+  "ultimo_tsc": 7993669716527,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4430.56,
+   -6831.86,
+   2.37
+  ],
+  "destino": [
+   -4431.15,
+   -6833.98
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 2.1
+ },
+ "restaurado": true
+}

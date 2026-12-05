@@ -1,0 +1,9 @@
+{
+ "data": "2026-12-03T17:09:31",
+ "campo": "[ped+0x1cd8]+0xd0",
+ "escrever": true,
+ "escritas": [],
+ "resultado": "parou",
+ "motivo": "esperado 1 candidato a 0.5-3.0 m do P1 e na mesma altura; achei 5",
+ "escritas_feitas": 0
+}

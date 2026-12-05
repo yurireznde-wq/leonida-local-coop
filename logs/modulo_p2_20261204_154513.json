@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-04T15:42:03",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 113,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1588603425,
+  "chamadas_por_s": 270.5
+ },
+ "resultado": "parou",
+ "motivo": "EscritaIncerta: escrita nao confirmada (0xF0000001)",
+ "aviso_desligar": "escrita nao confirmada (0xF0000001)",
+ "ATENCAO": "gancho do modulo pode estar ativo (escrita nao confirmada (0xF0000001)): rodar de novo ou fechar o jogo"
+}

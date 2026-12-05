@@ -1,0 +1,131 @@
+{
+ "data": "2026-12-03T15:49:25",
+ "escrever": true,
+ "deslocamento_m": 1.0,
+ "campo": "[ped+0x38]+0x80",
+ "escritas": [
+  {
+   "tipo": "deslocar",
+   "confirmada": true
+  }
+ ],
+ "p1_antes": [
+  -21.042,
+  -10.812,
+  0.871
+ ],
+ "candidatos_20m": 3,
+ "clone": {
+  "endereco": "0x1118391200",
+  "distancia_p1_m": 1.5
+ },
+ "planejado": {
+  "original": [
+   -22.052,
+   -11.92,
+   0.828
+  ],
+  "alvo": [
+   -21.052,
+   -11.92,
+   0.828
+  ],
+  "campo_original": [
+   -22.052,
+   -11.92,
+   0.828
+  ],
+  "campo_alvo": [
+   -21.052,
+   -11.92,
+   0.828
+  ]
+ },
+ "leituras": [
+  {
+   "t_s": 0.1,
+   "estado": "original",
+   "posicao": [
+    -22.052,
+    -11.92,
+    0.828
+   ],
+   "desenho": "original",
+   "posicao_desenho": [
+    -22.052,
+    -11.92,
+    0.828
+   ]
+  },
+  {
+   "t_s": 0.5,
+   "estado": "original",
+   "posicao": [
+    -22.052,
+    -11.92,
+    0.828
+   ],
+   "desenho": "original",
+   "posicao_desenho": [
+    -22.052,
+    -11.92,
+    0.828
+   ]
+  },
+  {
+   "t_s": 1.0,
+   "estado": "original",
+   "posicao": [
+    -22.052,
+    -11.92,
+    0.828
+   ],
+   "desenho": "original",
+   "posicao_desenho": [
+    -22.052,
+    -11.92,
+    0.828
+   ]
+  },
+  {
+   "t_s": 2.0,
+   "estado": "original",
+   "posicao": [
+    -22.052,
+    -11.92,
+    0.828
+   ],
+   "desenho": "original",
+   "posicao_desenho": [
+    -22.052,
+    -11.92,
+    0.828
+   ]
+  },
+  {
+   "t_s": 5.0,
+   "estado": "original",
+   "posicao": [
+    -22.052,
+    -11.92,
+    0.828
+   ],
+   "desenho": "original",
+   "posicao_desenho": [
+    -22.052,
+    -11.92,
+    0.828
+   ]
+  }
+ ],
+ "efeito": "nao_aplicado_ou_desfeito_em_menos_de_0_1s",
+ "desenho_acompanhou": false,
+ "restauracao": "desnecessaria_jogo_ja_desfez",
+ "p1_depois": [
+  -21.042,
+  -10.812,
+  0.871
+ ],
+ "p1_andou_m": 0.0,
+ "resultado": "concluido"
+}

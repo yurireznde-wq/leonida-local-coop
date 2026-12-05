@@ -1,0 +1,17 @@
+{
+ "data": "2026-12-03T17:24:07",
+ "somente_leitura": true,
+ "funcoes_na_lista": 6649,
+ "busca": {
+  "base": "0x400000",
+  "PLAYER_PED_ID": {
+   "achados": 0,
+   "itens": []
+  },
+  "GET_ENTITY_COORDS": {
+   "achados": 0,
+   "itens": []
+  }
+ },
+ "resultado": "ok"
+}

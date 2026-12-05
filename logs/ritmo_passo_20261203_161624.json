@@ -1,0 +1,257 @@
+{
+ "data": "2026-12-03T16:15:40",
+ "somente_leitura": true,
+ "blocos": 25,
+ "amostras": 108,
+ "classes": {
+  "parado": 79,
+  "andando": 24,
+  "correndo": 0
+ },
+ "candidatos": [],
+ "total_candidatos": 0,
+ "ligados_a_velocidade": [
+  {
+   "caminho": "[ped+0x28]+0xf0",
+   "correlacao": 0.909,
+   "mediana": {
+    "parado": 1.093,
+    "andando": 1.238
+   }
+  },
+  {
+   "caminho": "[ped+0x38]+0x80",
+   "correlacao": -0.901,
+   "mediana": {
+    "parado": -20.741,
+    "andando": -23.448
+   }
+  },
+  {
+   "caminho": "[ped+0x38]+0x84",
+   "correlacao": 0.9,
+   "mediana": {
+    "parado": -10.688,
+    "andando": -6.409
+   }
+  },
+  {
+   "caminho": "ped+0x70",
+   "correlacao": -0.899,
+   "mediana": {
+    "parado": -20.741,
+    "andando": -23.423
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x190",
+   "correlacao": -0.899,
+   "mediana": {
+    "parado": -20.741,
+    "andando": -23.435
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x210",
+   "correlacao": -0.899,
+   "mediana": {
+    "parado": -20.741,
+    "andando": -23.423
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x194",
+   "correlacao": 0.898,
+   "mediana": {
+    "parado": -10.688,
+    "andando": -6.433
+   }
+  },
+  {
+   "caminho": "ped+0x74",
+   "correlacao": 0.897,
+   "mediana": {
+    "parado": -10.688,
+    "andando": -6.458
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x214",
+   "correlacao": 0.897,
+   "mediana": {
+    "parado": -10.688,
+    "andando": -6.458
+   }
+  },
+  {
+   "caminho": "ped+0x178",
+   "correlacao": 0.887,
+   "mediana": {
+    "parado": -2.995,
+    "andando": -1.772
+   }
+  },
+  {
+   "caminho": "ped+0xb54",
+   "correlacao": -0.878,
+   "mediana": {
+    "parado": 0.868,
+    "andando": -0.982
+   }
+  },
+  {
+   "caminho": "ped+0xb40",
+   "correlacao": -0.873,
+   "mediana": {
+    "parado": 0.871,
+    "andando": -0.982
+   }
+  },
+  {
+   "caminho": "ped+0x140",
+   "correlacao": -0.867,
+   "mediana": {
+    "parado": -0.484,
+    "andando": -0.911
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x1e4",
+   "correlacao": 0.863,
+   "mediana": {
+    "parado": -0.702,
+    "andando": 0.521
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x1f0",
+   "correlacao": -0.863,
+   "mediana": {
+    "parado": 0.702,
+    "andando": -0.521
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x164",
+   "correlacao": 0.862,
+   "mediana": {
+    "parado": -0.702,
+    "andando": 0.52
+   }
+  },
+  {
+   "caminho": "[ped+0x28]+0x170",
+   "correlacao": -0.862,
+   "mediana": {
+    "parado": 0.702,
+    "andando": -0.52
+   }
+  },
+  {
+   "caminho": "[ped+0x38]+0x54",
+   "correlacao": 0.861,
+   "mediana": {
+    "parado": -0.702,
+    "andando": 0.521
+   }
+  },
+  {
+   "caminho": "[ped+0x38]+0x60",
+   "correlacao": -0.861,
+   "mediana": {
+    "parado": 0.702,
+    "andando": -0.521
+   }
+  },
+  {
+   "caminho": "ped+0x154",
+   "correlacao": -0.86,
+   "mediana": {
+    "parado": -0.44,
+    "andando": -0.911
+   }
+  },
+  {
+   "caminho": "ped+0x44",
+   "correlacao": 0.859,
+   "mediana": {
+    "parado": -0.702,
+    "andando": 0.521
+   }
+  },
+  {
+   "caminho": "ped+0x50",
+   "correlacao": -0.859,
+   "mediana": {
+    "parado": 0.702,
+    "andando": -0.521
+   }
+  },
+  {
+   "caminho": "ped+0x189c",
+   "correlacao": 0.859,
+   "mediana": {
+    "parado": 0.262,
+    "andando": 0.523
+   }
+  },
+  {
+   "caminho": "ped+0x1e44",
+   "correlacao": -0.857,
+   "mediana": {
+    "parado": -0.136,
+    "andando": -0.906
+   }
+  },
+  {
+   "caminho": "ped+0x270",
+   "correlacao": -0.856,
+   "mediana": {
+    "parado": -1.935,
+    "andando": -26.063
+   }
+  },
+  {
+   "caminho": "ped+0x1e50",
+   "correlacao": 0.856,
+   "mediana": {
+    "parado": 0.136,
+    "andando": 0.906
+   }
+  },
+  {
+   "caminho": "ped+0x1870",
+   "correlacao": -0.854,
+   "mediana": {
+    "parado": -7.296,
+    "andando": -24.421
+   }
+  },
+  {
+   "caminho": "ped+0x1a70",
+   "correlacao": 0.854,
+   "mediana": {
+    "parado": -31.674,
+    "andando": -19.766
+   }
+  },
+  {
+   "caminho": "ped+0x658",
+   "correlacao": 0.851,
+   "mediana": {
+    "parado": -0.198,
+    "andando": 0.0
+   }
+  },
+  {
+   "caminho": "ped+0x664",
+   "correlacao": -0.85,
+   "mediana": {
+    "parado": 0.18,
+    "andando": 0.0
+   }
+  }
+ ],
+ "total_ligados": 30,
+ "resultado": "ok"
+}

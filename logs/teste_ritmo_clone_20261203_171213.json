@@ -1,0 +1,15 @@
+{
+ "data": "2026-12-03T17:12:01",
+ "campo": "[[ped+0x28]+0x2b8]+0xb4",
+ "escrever": true,
+ "escritas": [],
+ "clone": {
+  "endereco": "0x11183a1200",
+  "distancia_p1_m": 1.37
+ },
+ "valor_original": 0.2245,
+ "valor_teste": 0.5,
+ "resultado": "parou",
+ "motivo": "no clone parado o campo vale 0.2244987189769745, e nao ~0; nada escrito",
+ "escritas_feitas": 0
+}

@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-03T12:56:05",
+ "alvo": "PPSA38500",
+ "somente_leitura": true,
+ "processo": {
+  "titulo": "PPSA38500",
+  "conteudo": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00"
+ },
+ "eboot": {
+  "base": "0x400000",
+  "tamanho": "0xe7c8000"
+ },
+ "assinaturas": {
+  "atualizacao_controles": "original",
+  "quadro_camera": "original"
+ },
+ "resultado": "conferido"
+}

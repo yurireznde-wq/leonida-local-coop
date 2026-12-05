@@ -1,0 +1,105 @@
+{
+ "data": "2026-12-04T18:44:52",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 207,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1588576880,
+  "chamadas_por_s": 276.8
+ },
+ "motivo_fim": "pedido_de_parada",
+ "telemetria": {
+  "ligado": 1,
+  "pedidos_feitos": 0,
+  "pulos": 39,
+  "no_carro": 0,
+  "entradas_carro": 1,
+  "saidas_carro": 13,
+  "botoes": "0x00000000",
+  "travado": 2,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 4,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 141303,
+  "tiques": 7093,
+  "comandos": 335,
+  "sem_folga": 0,
+  "ultimo_tsc": 30836965370039,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4362.55,
+   -6910.62,
+   2.43
+  ],
+  "destino": [
+   -4365.05,
+   -6913.92
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 3.1
+ },
+ "clone_parou_de_obedecer_em_s": [
+  20,
+  68
+ ],
+ "comandos_testados": [],
+ "resultado": "ok",
+ "telemetria_final": {
+  "ligado": 0,
+  "pedidos_feitos": 0,
+  "pulos": 39,
+  "no_carro": 0,
+  "entradas_carro": 1,
+  "saidas_carro": 13,
+  "botoes": "0x00000000",
+  "travado": 2,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 4,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 141485,
+  "tiques": 7093,
+  "comandos": 335,
+  "sem_folga": 0,
+  "ultimo_tsc": 30837976690001,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4362.55,
+   -6910.62,
+   2.43
+  ],
+  "destino": [
+   -4365.05,
+   -6913.92
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 3.1
+ },
+ "restaurado": true
+}

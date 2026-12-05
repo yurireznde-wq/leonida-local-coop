@@ -1,0 +1,44 @@
+[
+ {
+  "quando": "2026-12-04T15:27:02",
+  "num": 3,
+  "rva": "0x6D19BA0",
+  "args": [
+   {
+    "o": 0,
+    "t": "clone"
+   },
+   {
+    "o": 16,
+    "t": "p1"
+   },
+   {
+    "o": 32,
+    "t": "i",
+    "v": 5000
+   }
+  ],
+  "estado": "repetir",
+  "texto": "",
+  "origem": "relato do usuario (painel)"
+ },
+ {
+  "quando": "2026-12-04T15:44:26",
+  "num": 9,
+  "rva": "0x6D1ACF0",
+  "args": [
+   {
+    "o": 0,
+    "t": "clone"
+   },
+   {
+    "o": 16,
+    "t": "i",
+    "v": 5000
+   }
+  ],
+  "estado": "nada",
+  "texto": "",
+  "origem": "relato do usuario (painel)"
+ }
+]

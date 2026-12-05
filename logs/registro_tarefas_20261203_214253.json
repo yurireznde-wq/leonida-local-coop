@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-03T21:41:50",
+ "segundos": 60.0,
+ "etapa": "fim",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "total_registrado": 2169,
+ "perdidas": 0,
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1,
+ "resultado": "ok",
+ "por_comando": {
+  "0x6d10fa0": 1801,
+  "0x6d1cfa0": 71,
+  "0x6d1d0b0": 70,
+  "0x6d01410": 60,
+  "0x6d1be60": 54,
+  "0x6d15650": 49,
+  "0x6d20250": 21,
+  "0x6d5a990": 14,
+  "0x6d1dd40": 7,
+  "0x6d5a460": 7,
+  "0x6d59310": 4,
+  "0x6d5ac40": 4,
+  "0x6d5ae40": 4,
+  "0x6d58120": 2,
+  "0x6d10320": 1
+ }
+}

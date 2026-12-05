@@ -1,0 +1,60 @@
+{
+ "data": "2026-12-03T21:18:59",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "p1": [
+  -2304.85,
+  -5552.62,
+  3.01
+ ],
+ "clone_criado": true,
+ "clone_pos": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "candidatos": [
+  {
+   "candidato": "0x6d46ee0",
+   "antes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "andou_m": 0.0,
+   "falta_m": 3.0
+  },
+  {
+   "candidato": "0x6d4c320",
+   "antes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "andou_m": 0.0,
+   "falta_m": 3.0
+  },
+  {
+   "candidato": "0x6d48160",
+   "antes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "andou_m": 0.0,
+   "falta_m": 3.0
+  }
+ ],
+ "clone_apos_apagar": "sumiu (coordenadas zeradas)",
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1,
+ "resultado": "ok"
+}

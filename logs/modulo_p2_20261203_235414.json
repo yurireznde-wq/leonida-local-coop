@@ -1,0 +1,87 @@
+{
+ "data": "2026-12-03T23:46:11",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 266,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1587407224,
+  "chamadas_por_s": 343.2
+ },
+ "motivo_fim": "modulo_desligou: clone passou de 300 m do P1",
+ "telemetria": {
+  "ligado": 0,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "erro": 2,
+  "erro_texto": "clone passou de 300 m do P1",
+  "escolhido": 0,
+  "chamadas": 193609,
+  "tiques": 6921,
+  "comandos": 1041,
+  "sem_folga": 0,
+  "ultimo_tsc": 3510321483299,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4370.58,
+   -7357.57,
+   1.06
+  ],
+  "destino": [
+   -4370.58,
+   -7357.57
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 4952.8
+ },
+ "clone_parou_de_obedecer_em_s": [],
+ "resultado": "parou",
+ "telemetria_final": {
+  "ligado": 0,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "erro": 2,
+  "erro_texto": "clone passou de 300 m do P1",
+  "escolhido": 0,
+  "chamadas": 193823,
+  "tiques": 6921,
+  "comandos": 1041,
+  "sem_folga": 0,
+  "ultimo_tsc": 3511331947094,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4370.58,
+   -7357.57,
+   1.06
+  ],
+  "destino": [
+   -4370.58,
+   -7357.57
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 4952.8
+ },
+ "restaurado": true
+}

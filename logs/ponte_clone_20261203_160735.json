@@ -1,0 +1,16 @@
+{
+ "data": "2026-12-03T16:06:12",
+ "campo": "[[ped+0x38]+0x20]+0xc0",
+ "duracao_max_s": 120.0,
+ "controle": "DualSense Wireless Controller",
+ "clone": {
+  "endereco": "0x1118391200",
+  "distancia_p1_m": 1.27
+ },
+ "motivo_fim": "botao_sair",
+ "resultado": "ok",
+ "passos": 161,
+ "escritas": 161,
+ "andado_m": 18.59,
+ "escritas_cliente": 161
+}

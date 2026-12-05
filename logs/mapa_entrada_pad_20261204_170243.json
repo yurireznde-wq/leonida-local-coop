@@ -1,0 +1,20 @@
+{
+ "data": "2026-12-04T17:02:11",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "alvos": {
+  "0xa2269c8": {
+   "referencias": 1,
+   "itens": [
+    {
+     "rva": "0x75c58cc",
+     "instrucao": "lea",
+     "funcao_rva": "0x75c5760"
+    }
+   ]
+  }
+ },
+ "falhas_na_varredura": 0,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

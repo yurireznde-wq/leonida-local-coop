@@ -1,0 +1,244 @@
+Ligado: mexa o analogico esquerdo do DualSense 2. Ctrl+C para parar.
+    1s P2 assumiu um clone perto do P1
+   48s analogico (0.18, -0.38)  pos (-4409.99, -6849.31, 2.37)  dist_P1 2.3 m  comandos 1
+   49s analogico (0.23, -0.97)  pos (-4409.95, -6849.34, 2.37)  dist_P1 2.3 m  comandos 4
+   49s analogico (0.32, -0.95)  pos (-4409.65, -6849.4, 2.37)  dist_P1 2.6 m  comandos 4
+   50s analogico (0.0, 0.0)  pos (-4409.4, -6849.27, 2.37)  dist_P1 2.8 m  comandos 6
+   50s analogico (0.11, -0.99)  pos (-4409.42, -6849.28, 2.37)  dist_P1 3.4 m  comandos 8
+   51s analogico (-0.14, -0.99)  pos (-4408.96, -6848.92, 2.37)  dist_P1 3.0 m  comandos 8
+   51s analogico (0.0, 0.0)  pos (-4407.13, -6847.57, 2.37)  dist_P1 2.4 m  comandos 11
+   52s analogico (0.36, -0.37)  pos (-4405.45, -6846.34, 2.37)  dist_P1 3.2 m  comandos 14
+   52s analogico (0.43, -0.4)  pos (-4405.03, -6845.99, 2.37)  dist_P1 3.7 m  comandos 14
+   53s analogico (0.56, -0.43)  pos (-4404.81, -6845.96, 2.37)  dist_P1 3.7 m  comandos 15
+   53s analogico (0.78, -0.41)  pos (-4404.32, -6845.93, 2.37)  dist_P1 3.9 m  comandos 16
+   54s analogico (0.78, -0.11)  pos (-4403.62, -6845.99, 2.37)  dist_P1 4.2 m  comandos 17
+   54s analogico (0.78, 0.28)  pos (-4402.76, -6846.52, 2.37)  dist_P1 4.4 m  comandos 18
+   55s analogico (0.93, 0.38)  pos (-4402.08, -6846.96, 2.37)  dist_P1 4.6 m  comandos 20
+   55s analogico (0.94, 0.3)  pos (-4403.17, -6846.83, 2.37)  dist_P1 3.8 m  comandos 20
+   56s analogico (0.2, -0.98)  pos (-4404.39, -6846.87, 2.37)  dist_P1 3.1 m  comandos 24
+   56s analogico (0.0, 0.0)  pos (-4403.23, -6847.44, 2.37)  dist_P1 3.4 m  comandos 26
+   57s Triangulo: clone colocado no carro do P1 (no_carro=1)
+   86s PEDIDO 1A sair do carro? 0x6D19BA0: feito (00000000000000000000000000000000)
+  100s PEDIDO 1B sair do carro? 0x6D1C5F0: feito (00000000000000000000000000000000)
+  118s PEDIDO 1C sair do carro? 0x6D355B0: feito (00000000000000000000000000000000)
+  164s PEDIDO 1B repetido 0x6D1C5F0: feito (00000000000000000000000000000000)
+  178s PEDIDO 1C repetido 0x6D355B0: feito (00000000000000000000000000000000)
+  222s PEDIDO 1D limpar tarefas? 0x6D2E960: feito (00000000000000000000000000000000)
+  244s PEDIDO 1E 425B0 modo 16 0x6D425B0: feito (00000000000000000000000000000000)
+  270s PEDIDO 1F sair de qualquer carro? 0x6D221F0: feito (00000000000000000000000000000000)
+  294s Triangulo: clone mandado sair do carro
+  297s Triangulo: clone mandado sair do carro
+  306s P2 ESPERANDO: crie um clone perto do P1 no Leonida (ou volte ate o clone)
+  311s P2 assumiu um clone perto do P1
+  313s analogico (-0.83, -0.56)  pos (-4403.54, -6844.42, 2.38)  dist_P1 1.7 m  comandos 28
+  314s analogico (0.0, 0.0)  pos (-4403.48, -6846.2, 2.37)  dist_P1 2.7 m  comandos 30
+  315s analogico (0.34, 0.33)  pos (-4403.54, -6847.59, 2.37)  dist_P1 3.9 m  comandos 33
+  315s analogico (0.14, 0.41)  pos (-4403.08, -6847.15, 2.37)  dist_P1 3.7 m  comandos 34
+  316s analogico (0.0, 0.0)  pos (-4401.88, -6845.97, 2.37)  dist_P1 3.8 m  comandos 35
+  316s analogico (0.72, -0.22)  pos (-4401.48, -6845.57, 2.37)  dist_P1 3.9 m  comandos 37
+  317s analogico (0.0, 0.0)  pos (-4402.24, -6845.95, 2.37)  dist_P1 3.4 m  comandos 39
+  317s Triangulo: clone colocado no carro do P1 (no_carro=1)
+  327s PEDIDO 1G sair de qualquer carro? 0x6D24E20: feito (00000000000000000000000000000000)
+  401s PEDIDO 2A 0x6D19D80: feito (00000000000000000000000000000000)
+  449s PEDIDO 1F P1 fora 0x6D221F0: feito (00000000000000000000000000000000)
+  471s PEDIDO 1G P1 fora 0x6D24E20: feito (00000000000000000000000000000000)
+  486s PEDIDO 1D P1 fora 0x6D2E960: feito (00000000000000000000000000000000)
+  503s PEDIDO 1H 425B0 modo 0 P1 fora 0x6D425B0: feito (00000000000000000000000000000000)
+  506s P2 ESPERANDO: crie um clone perto do P1 no Leonida (ou volte ate o clone)
+jogo nao esta chamando o modulo (pausa/mapa?): esperando
+jogo voltou a chamar o modulo
+  627s P2 assumiu um clone perto do P1
+  629s analogico (0.0, 0.0)  pos (-4438.0, -6851.87, 2.37)  dist_P1 1.9 m  comandos 43
+  700s analogico (-0.37, 0.93)  pos (-4438.52, -6852.48, 2.37)  dist_P1 22.5 m  comandos 45
+  701s analogico (-0.37, 0.93)  pos (-4438.72, -6851.28, 2.37)  dist_P1 21.3 m  comandos 46
+  701s analogico (-0.61, 0.79)  pos (-4438.8, -6849.43, 2.37)  dist_P1 19.6 m  comandos 46
+  702s analogico (-0.68, 0.74)  pos (-4438.43, -6847.42, 2.37)  dist_P1 17.5 m  comandos 47
+  703s analogico (-0.82, 0.57)  pos (-4437.82, -6845.65, 2.37)  dist_P1 15.7 m  comandos 47
+  703s analogico (-0.78, 0.63)  pos (-4436.37, -6843.54, 2.38)  dist_P1 13.3 m  comandos 48
+  704s analogico (-0.46, 0.89)  pos (-4434.57, -6841.81, 2.38)  dist_P1 11.4 m  comandos 49
+  704s analogico (-0.4, 0.92)  pos (-4433.69, -6840.97, 2.37)  dist_P1 10.6 m  comandos 49
+  705s analogico (-0.4, 0.92)  pos (-4433.57, -6840.58, 2.37)  dist_P1 10.2 m  comandos 50
+  705s analogico (-0.4, 0.92)  pos (-4433.32, -6838.94, 2.37)  dist_P1 8.6 m  comandos 51
+  706s analogico (-0.79, 0.61)  pos (-4433.01, -6836.99, 2.37)  dist_P1 6.7 m  comandos 52
+  706s analogico (-0.82, 0.57)  pos (-4432.14, -6835.12, 2.37)  dist_P1 5.2 m  comandos 52
+  707s analogico (0.0, 0.0)  pos (-4431.11, -6833.85, 2.37)  dist_P1 4.7 m  comandos 56
+  715s analogico (0.0, 0.0)  pos (-4430.65, -6833.28, 2.37)  dist_P1 1.2 m  comandos 59
+  716s analogico (-0.07, -0.73)  pos (-4430.71, -6833.32, 2.37)  dist_P1 1.2 m  comandos 62
+  716s analogico (0.0, 0.0)  pos (-4430.71, -6833.23, 2.37)  dist_P1 1.3 m  comandos 63
+  717s analogico (-0.0, -1.0)  pos (-4430.71, -6833.25, 2.37)  dist_P1 1.3 m  comandos 65
+  717s analogico (-0.11, -0.99)  pos (-4430.71, -6833.15, 2.37)  dist_P1 1.4 m  comandos 65
+  718s analogico (0.0, 0.0)  pos (-4430.47, -6831.69, 2.37)  dist_P1 2.8 m  comandos 66
+  718s analogico (0.09, 0.31)  pos (-4430.18, -6829.82, 2.37)  dist_P1 4.7 m  comandos 69
+  719s analogico (-0.05, 1.0)  pos (-4429.95, -6828.39, 2.37)  dist_P1 6.1 m  comandos 70
+  720s analogico (-0.11, 0.99)  pos (-4429.84, -6827.66, 2.37)  dist_P1 6.9 m  comandos 71
+  720s analogico (0.0, 0.0)  pos (-4429.9, -6827.89, 2.37)  dist_P1 6.6 m  comandos 72
+  721s analogico (-0.65, 0.64)  pos (-4430.02, -6828.01, 2.37)  dist_P1 6.5 m  comandos 74
+  722s analogico (0.13, 0.41)  pos (-4430.23, -6828.08, 2.37)  dist_P1 6.4 m  comandos 77
+  722s analogico (0.29, 0.59)  pos (-4430.44, -6828.45, 2.37)  dist_P1 6.0 m  comandos 77
+  723s analogico (0.22, 0.65)  pos (-4430.59, -6828.97, 2.37)  dist_P1 5.5 m  comandos 78
+  723s analogico (-0.49, 0.68)  pos (-4430.53, -6829.45, 2.37)  dist_P1 5.0 m  comandos 80
+  724s analogico (-0.56, 0.34)  pos (-4430.63, -6830.13, 2.37)  dist_P1 4.4 m  comandos 81
+  724s analogico (0.0, 0.0)  pos (-4430.92, -6830.85, 2.37)  dist_P1 3.7 m  comandos 84
+  740s PEDIDO 1H repetido 0x6D425B0: recusado (carro/alvo ausente)
+  802s PEDIDO 2A a pe 0x6D19D80: feito (00000000000000000000000000000000)
+  848s PEDIDO 2B 0x6D1ACF0: feito (00000000000000000000000000000000)
+  869s PEDIDO 2C 0x6D22410: feito (00000000000000000000000000000000)
+  891s PEDIDO 2D 0x6D32E80: feito (00000000000000000000000000000000)
+  902s PEDIDO 2E 0x6D4B050: feito (00000000000000000000000000000000)
+  923s PEDIDO 3A 0x6D1F820: feito (00000000000000000000000000000000)
+  929s analogico (-0.59, 0.81)  pos (-4431.71, -6836.48, 2.37)  dist_P1 4.0 m  comandos 86
+  929s analogico (0.0, 0.0)  pos (-4432.13, -6837.69, 2.37)  dist_P1 5.2 m  comandos 88
+  938s analogico (0.4, 0.69)  pos (-4433.57, -6842.17, 2.36)  dist_P1 9.9 m  comandos 90
+  939s analogico (0.4, 0.69)  pos (-4433.95, -6840.98, 2.37)  dist_P1 8.8 m  comandos 91
+  939s analogico (-0.25, 0.73)  pos (-4434.67, -6839.06, 2.37)  dist_P1 7.3 m  comandos 93
+  940s analogico (-0.78, 0.24)  pos (-4435.11, -6837.77, 2.37)  dist_P1 6.3 m  comandos 95
+  940s analogico (0.0, 0.0)  pos (-4433.94, -6837.13, 2.37)  dist_P1 5.2 m  comandos 96
+  941s analogico (0.46, 0.89)  pos (-4432.68, -6836.47, 2.37)  dist_P1 4.1 m  comandos 98
+  941s analogico (0.0, 0.0)  pos (-4433.32, -6835.67, 2.37)  dist_P1 3.6 m  comandos 100
+  942s analogico (-0.65, 0.76)  pos (-4433.76, -6835.11, 2.37)  dist_P1 3.4 m  comandos 101
+  942s analogico (0.0, 0.0)  pos (-4433.5, -6834.93, 2.37)  dist_P1 3.1 m  comandos 102
+  957s PEDIDO 3A repetido 0x6D1F820: feito (00000000000000000000000000000000)
+  976s PEDIDO 3B 0x6D26620: feito (00000000000000000000000000000000)
+  978s analogico (0.76, 0.65)  pos (-4420.96, -6848.06, 2.37)  dist_P1 18.8 m  comandos 104
+  979s analogico (0.8, 0.59)  pos (-4421.18, -6847.79, 2.37)  dist_P1 18.5 m  comandos 105
+  979s analogico (0.75, 0.66)  pos (-4422.66, -6846.89, 2.37)  dist_P1 16.9 m  comandos 105
+  980s analogico (0.16, 0.99)  pos (-4424.61, -6845.67, 2.37)  dist_P1 14.9 m  comandos 106
+  980s analogico (0.28, 0.96)  pos (-4425.84, -6843.52, 2.38)  dist_P1 12.4 m  comandos 107
+  981s analogico (0.86, 0.52)  pos (-4426.21, -6841.17, 2.37)  dist_P1 10.2 m  comandos 109
+  981s analogico (0.0, 0.0)  pos (-4427.84, -6839.55, 2.37)  dist_P1 8.0 m  comandos 111
+  982s analogico (0.01, 1.0)  pos (-4429.34, -6839.14, 2.37)  dist_P1 7.0 m  comandos 112
+  982s analogico (0.0, 0.0)  pos (-4429.63, -6838.68, 2.37)  dist_P1 6.5 m  comandos 114
+ 1087s PEDIDO 3B repetido 0x6D26620: feito (00000000000000000000000000000000)
+ 1126s PEDIDO 3C 0x6D43C00: feito (00000000000000000000000000000000)
+ 1151s PEDIDO 4A alvo P1 0x6D1C920: feito (00000000000000000000000000000000)
+ 1167s analogico (-0.34, 0.94)  pos (-4396.06, -6834.98, 2.37)  dist_P1 35.0 m  comandos 115
+ 1168s analogico (-0.29, 0.96)  pos (-4395.25, -6835.06, 2.37)  dist_P1 35.8 m  comandos 116
+ 1168s analogico (-0.1, 1.0)  pos (-4395.67, -6834.75, 2.37)  dist_P1 35.4 m  comandos 116
+ 1169s analogico (0.38, 0.92)  pos (-4397.56, -6833.56, 2.37)  dist_P1 33.5 m  comandos 118
+ 1169s analogico (0.33, 0.94)  pos (-4399.8, -6833.26, 2.38)  dist_P1 31.2 m  comandos 118
+ 1170s analogico (0.23, 0.97)  pos (-4402.0, -6833.42, 2.39)  dist_P1 29.0 m  comandos 119
+ 1170s analogico (0.12, 0.99)  pos (-4403.94, -6833.0, 2.44)  dist_P1 27.1 m  comandos 120
+ 1171s analogico (0.14, 0.99)  pos (-4406.6, -6832.55, 2.39)  dist_P1 24.4 m  comandos 120
+ 1172s analogico (0.22, 0.98)  pos (-4408.63, -6832.07, 2.36)  dist_P1 22.4 m  comandos 121
+ 1172s PEDIDO 4B alvo P1 0x6D1D8D0: feito (00000000000000000000000000000000)
+ 1172s analogico (0.26, 0.97)  pos (-4410.44, -6831.84, 2.37)  dist_P1 20.6 m  comandos 122
+ 1173s analogico (0.49, 0.87)  pos (-4412.25, -6831.65, 2.37)  dist_P1 18.8 m  comandos 123
+ 1173s analogico (0.61, 0.79)  pos (-4414.72, -6831.65, 2.37)  dist_P1 16.4 m  comandos 124
+ 1174s analogico (0.53, 0.85)  pos (-4417.7, -6832.31, 2.37)  dist_P1 13.3 m  comandos 124
+ 1174s analogico (0.22, 0.98)  pos (-4419.85, -6833.29, 2.37)  dist_P1 11.2 m  comandos 125
+ 1175s analogico (0.0, 0.0)  pos (-4420.57, -6833.35, 2.37)  dist_P1 10.4 m  comandos 126
+ 1178s analogico (0.12, 0.99)  pos (-4423.3, -6833.02, 2.37)  dist_P1 7.7 m  comandos 128
+ 1179s analogico (0.17, 0.98)  pos (-4424.65, -6832.73, 2.37)  dist_P1 6.4 m  comandos 129
+ 1179s analogico (0.8, 0.6)  pos (-4426.44, -6832.4, 2.37)  dist_P1 4.7 m  comandos 131
+ 1180s analogico (0.79, 0.03)  pos (-4428.19, -6832.71, 2.37)  dist_P1 2.9 m  comandos 132
+ 1180s analogico (0.0, 0.0)  pos (-4429.37, -6833.74, 2.37)  dist_P1 1.7 m  comandos 133
+ 1181s analogico (0.0, 0.0)  pos (-4430.33, -6834.71, 2.37)  dist_P1 1.7 m  comandos 135
+ 1182s analogico (-0.92, -0.39)  pos (-4430.33, -6834.71, 2.37)  dist_P1 1.7 m  comandos 136
+ 1183s analogico (0.0, 0.0)  pos (-4429.83, -6834.26, 2.37)  dist_P1 1.6 m  comandos 137
+ 1190s PEDIDO 4B repetido 0x6D1D8D0: feito (00000000000000000000000000000000)
+ 1196s analogico (-0.99, -0.15)  pos (-4436.25, -6835.64, 2.37)  dist_P1 5.8 m  comandos 139
+ 1197s analogico (-0.75, 0.66)  pos (-4437.02, -6835.91, 2.37)  dist_P1 6.6 m  comandos 141
+ 1197s analogico (-0.7, 0.71)  pos (-4437.44, -6836.07, 2.37)  dist_P1 7.0 m  comandos 141
+ 1198s analogico (-0.7, 0.71)  pos (-4436.91, -6835.99, 2.37)  dist_P1 6.5 m  comandos 142
+ 1198s analogico (-0.26, 0.72)  pos (-4434.74, -6835.55, 2.37)  dist_P1 4.4 m  comandos 143
+ 1199s analogico (0.0, 0.0)  pos (-4432.73, -6834.9, 2.37)  dist_P1 2.4 m  comandos 145
+ 1199s analogico (0.96, -0.28)  pos (-4430.73, -6834.48, 2.37)  dist_P1 1.3 m  comandos 147
+ 1200s analogico (0.0, 0.0)  pos (-4430.35, -6834.39, 2.37)  dist_P1 1.4 m  comandos 148
+ 1221s analogico (0.0, 0.0)  pos (-4430.58, -6834.44, 2.37)  dist_P1 1.3 m  comandos 151
+ 1223s analogico (0.0, 0.0)  pos (-4430.58, -6834.43, 2.37)  dist_P1 1.3 m  comandos 153
+ 1245s PEDIDO 4C alvo P1 0x6D25470: feito (00000000000000000000000000000000)
+ 1257s PEDIDO 4D alvo P1 0x6D39420: feito (00000000000000000000000000000000)
+ 1271s PEDIDO 4E alvo P1 f5 0x6D29210: feito (00000000000000000000000000000000)
+ 1290s PEDIDO 4F 1C5F0 alvo P1 0x6D1C5F0: feito (00000000000000000000000000000000)
+ 1304s PEDIDO 4G 19BA0 alvo P1 0x6D19BA0: feito (00000000000000000000000000000000)
+ 1315s analogico (-0.91, -0.15)  pos (-4430.19, -6832.0, 2.37)  dist_P1 1.3 m  comandos 155
+ 1315s analogico (0.0, 0.0)  pos (-4430.18, -6831.95, 2.37)  dist_P1 1.3 m  comandos 156
+ 1316s analogico (-0.26, 0.53)  pos (-4429.74, -6829.83, 2.37)  dist_P1 3.0 m  comandos 159
+ 1317s analogico (0.21, 0.33)  pos (-4429.66, -6828.38, 2.37)  dist_P1 4.3 m  comandos 161
+ 1317s analogico (0.0, 0.0)  pos (-4429.59, -6827.85, 2.37)  dist_P1 4.8 m  comandos 163
+ 1319s analogico (0.0, 0.55)  pos (-4429.63, -6827.94, 2.37)  dist_P1 4.7 m  comandos 164
+ 1319s analogico (0.0, 0.55)  pos (-4429.76, -6828.15, 2.37)  dist_P1 4.5 m  comandos 165
+ 1320s analogico (0.0, 0.55)  pos (-4430.42, -6829.17, 2.37)  dist_P1 3.3 m  comandos 166
+ 1321s analogico (0.0, 0.55)  pos (-4430.82, -6829.84, 2.37)  dist_P1 2.6 m  comandos 167
+ 1321s analogico (0.0, 0.0)  pos (-4431.25, -6830.64, 2.37)  dist_P1 1.7 m  comandos 168
+ 1322s analogico (0.0, 0.0)  pos (-4431.56, -6831.16, 2.37)  dist_P1 1.2 m  comandos 172
+ 1324s analogico (0.0, 0.0)  pos (-4431.54, -6831.11, 2.37)  dist_P1 1.2 m  comandos 174
+ 1333s PEDIDO 4G repetido 0x6D19BA0: feito (00000000000000000000000000000000)
+ 1354s PEDIDO 4H 355B0 alvo P1 0x6D355B0: feito (00000000000000000000000000000000)
+ 1369s PEDIDO 4I 232E0 ir ate P1? 0x6D232E0: feito (00000000000000000000000000000000)
+ 1394s analogico (0.0, 0.0)  pos (-4431.54, -6831.11, 2.37)  dist_P1 3.2 m  comandos 177
+ 1399s PEDIDO 4I repetido 0x6D232E0: feito (00000000000000000000000000000000)
+ 1414s analogico (-0.68, -0.74)  pos (-4431.54, -6831.11, 2.37)  dist_P1 3.2 m  comandos 178
+ 1414s analogico (0.0, 0.0)  pos (-4431.54, -6831.11, 2.37)  dist_P1 3.2 m  comandos 180
+ 1415s analogico (0.34, -0.94)  pos (-4431.54, -6831.11, 2.37)  dist_P1 3.2 m  comandos 182
+ 1416s analogico (0.0, 0.0)  pos (-4431.28, -6830.85, 2.37)  dist_P1 3.4 m  comandos 184
+ 1416s analogico (-0.35, 0.94)  pos (-4429.87, -6829.45, 2.37)  dist_P1 4.9 m  comandos 186
+ 1417s analogico (-0.41, 0.91)  pos (-4429.25, -6828.83, 2.37)  dist_P1 5.7 m  comandos 186
+ 1417s analogico (0.0, 0.0)  pos (-4429.1, -6828.68, 2.37)  dist_P1 5.9 m  comandos 188
+ 1418s PEDIDO 4J 219A0 alvo P1 0x6D219A0: feito (00000000000000000000000000000000)
+ 1420s analogico (0.05, -0.11)  pos (-4431.19, -6832.78, 2.37)  dist_P1 1.5 m  comandos 188
+ 1420s analogico (0.0, 0.0)  pos (-4431.74, -6833.85, 2.37)  dist_P1 0.8 m  comandos 190
+ 1423s analogico (0.05, -0.58)  pos (-4431.54, -6833.46, 2.37)  dist_P1 1.0 m  comandos 191
+ 1424s analogico (0.0, 0.0)  pos (-4431.49, -6833.34, 2.37)  dist_P1 1.0 m  comandos 192
+ 1426s analogico (0.07, -0.88)  pos (-4431.43, -6833.26, 2.37)  dist_P1 1.1 m  comandos 194
+ 1426s analogico (0.06, -0.8)  pos (-4431.29, -6832.84, 2.37)  dist_P1 1.4 m  comandos 195
+ 1427s analogico (-0.38, 0.92)  pos (-4430.75, -6831.08, 2.37)  dist_P1 3.2 m  comandos 199
+ 1427s analogico (-0.27, 0.44)  pos (-4430.26, -6829.52, 2.37)  dist_P1 4.8 m  comandos 200
+ 1428s analogico (0.0, 0.0)  pos (-4429.81, -6828.05, 2.37)  dist_P1 6.3 m  comandos 203
+ 1428s analogico (-0.42, 0.91)  pos (-4429.66, -6827.57, 2.37)  dist_P1 6.8 m  comandos 205
+ 1429s analogico (-0.44, 0.9)  pos (-4429.7, -6827.69, 2.37)  dist_P1 6.7 m  comandos 205
+ 1429s analogico (0.0, 0.0)  pos (-4429.92, -6828.31, 2.37)  dist_P1 6.1 m  comandos 207
+ 1430s analogico (0.16, -0.27)  pos (-4430.24, -6829.82, 2.37)  dist_P1 4.5 m  comandos 209
+ 1430s analogico (0.0, 0.0)  pos (-4430.45, -6830.39, 2.37)  dist_P1 3.9 m  comandos 210
+ 1442s PEDIDO 4J repetido 0x6D219A0: feito (00000000000000000000000000000000)
+ 1449s analogico (0.03, -0.22)  pos (-4431.23, -6833.43, 2.37)  dist_P1 0.9 m  comandos 211
+ 1450s analogico (-0.05, -0.29)  pos (-4431.23, -6833.42, 2.37)  dist_P1 0.9 m  comandos 213
+ 1450s analogico (0.0, 0.0)  pos (-4431.16, -6833.2, 2.37)  dist_P1 0.8 m  comandos 214
+ 1460s PEDIDO 4J 3a vez 0x6D219A0: feito (00000000000000000000000000000000)
+ 1475s analogico (0.0, -0.45)  pos (-4431.32, -6834.31, 2.37)  dist_P1 1.5 m  comandos 215
+ 1475s analogico (-0.02, -0.27)  pos (-4431.28, -6834.1, 2.37)  dist_P1 1.3 m  comandos 215
+ 1476s analogico (0.0, 0.0)  pos (-4431.26, -6834.04, 2.37)  dist_P1 1.3 m  comandos 216
+ 1479s analogico (-0.15, -0.33)  pos (-4431.37, -6833.18, 2.37)  dist_P1 1.0 m  comandos 217
+ 1480s analogico (-0.13, -0.31)  pos (-4431.36, -6833.04, 2.37)  dist_P1 1.0 m  comandos 217
+ 1481s analogico (0.0, 0.0)  pos (-4431.35, -6832.84, 2.37)  dist_P1 1.1 m  comandos 218
+ 1494s PEDIDO 4J 4a vez 0x6D219A0: feito (00000000000000000000000000000000)
+ 1504s PEDIDO 4J 5a vez 0x6D219A0: feito (00000000000000000000000000000000)
+ 1521s PEDIDO 5A 2EDA0 alvo P1 0x6D2EDA0: feito (00000000000000000000000000000000)
+ 1545s PEDIDO 5A repetido 0x6D2EDA0: feito (00000000000000000000000000000000)
+ 1560s PEDIDO 5B 32790 alvo P1 0x6D32790: feito (00000000000000000000000000000000)
+ 1572s analogico (0.09, 0.83)  pos (-4428.32, -6830.88, 2.37)  dist_P1 2.9 m  comandos 220
+ 1572s analogico (0.2, 0.98)  pos (-4428.43, -6830.72, 2.37)  dist_P1 2.7 m  comandos 220
+ 1573s analogico (0.0, 0.0)  pos (-4429.48, -6829.12, 2.37)  dist_P1 1.5 m  comandos 222
+ 1573s analogico (0.9, 0.44)  pos (-4430.02, -6828.17, 2.37)  dist_P1 1.7 m  comandos 224
+ 1574s analogico (0.0, 0.0)  pos (-4430.9, -6827.53, 2.37)  dist_P1 2.1 m  comandos 226
+ 1577s analogico (0.07, 0.46)  pos (-4430.27, -6828.04, 2.37)  dist_P1 1.7 m  comandos 228
+ 1577s analogico (0.08, 0.24)  pos (-4430.26, -6828.12, 2.37)  dist_P1 1.7 m  comandos 228
+ 1578s analogico (0.14, 0.36)  pos (-4430.23, -6828.63, 2.37)  dist_P1 1.2 m  comandos 229
+ 1578s analogico (0.0, 0.0)  pos (-4430.25, -6828.93, 2.37)  dist_P1 1.0 m  comandos 230
+ 1584s analogico (-0.0, 0.22)  pos (-4430.32, -6829.8, 2.37)  dist_P1 3.1 m  comandos 231
+ 1585s analogico (-0.08, 0.33)  pos (-4430.33, -6829.81, 2.37)  dist_P1 3.1 m  comandos 231
+ 1585s analogico (0.0, 0.0)  pos (-4430.41, -6829.93, 2.37)  dist_P1 3.0 m  comandos 232
+ 1586s analogico (-0.08, 0.77)  pos (-4430.43, -6830.04, 2.37)  dist_P1 2.9 m  comandos 234
+ 1586s analogico (0.0, 0.0)  pos (-4430.69, -6831.42, 2.37)  dist_P1 1.6 m  comandos 236
+ 1587s analogico (-0.11, -0.99)  pos (-4431.03, -6833.3, 2.37)  dist_P1 0.9 m  comandos 238
+ 1587s analogico (0.0, 0.0)  pos (-4431.18, -6834.19, 2.37)  dist_P1 1.6 m  comandos 240
+ 1588s analogico (-0.45, -0.79)  pos (-4431.17, -6834.08, 2.37)  dist_P1 1.5 m  comandos 242
+ 1588s analogico (0.0, 0.0)  pos (-4431.15, -6833.95, 2.37)  dist_P1 1.4 m  comandos 244
+ 1599s PEDIDO 5C 41C60 alvo P1 0x6D41C60: feito (00000000000000000000000000000000)
+ 1617s PEDIDO 5D 24AE0 alvo P1 0x6D24AE0: feito (00000000000000000000000000000000)
+data: 2026-12-04T14:27:07
+modo: modulo
+alvos_no_menu: {'clone': 1, 'seguranca': 0}
+reserva_tarefas: {'usados': 200, 'capacidade': 2500, 'folga': True}
+ponto_gancho: original
+pagina: {'alcance_rel32': True, 'mapa_confirmado': True, 'executavel': True, 'gravavel': True}
+modulo: instalado
+calibragem: {'tsc_por_s': 1586155958, 'chamadas_por_s': 423.9}
+motivo_fim: pedido_de_parada
+telemetria: {'ligado': 1, 'pedidos_feitos': 46, 'no_carro': 0, 'entradas_carro': 2, 'saidas_carro': 2, 'botoes': '0x00000000', 'travado': 0, 'travado_agora': 0, 'procurando': 0, 'trocas': 3, 'erro': 0, 'erro_texto': 'nenhum', 'escolhido': 0, 'chamadas': 547721, 'tiques': 23942, 'comandos': 244, 'sem_folga': 0, 'ultimo_tsc': 7992658397549, 'analogico': (0.0, 0.0), 'pos': (-4430.56, -6831.86, 2.37), 'destino': (-4431.15, -6833.98), 'vel': 1.0, 'dist_p1_m': 2.1}
+clone_parou_de_obedecer_em_s: []
+comandos_testados: [{'t': 86, 'rotulo': '1A sair do carro?', 'rva': '0x6D19BA0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 100, 'rotulo': '1B sair do carro?', 'rva': '0x6D1C5F0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 118, 'rotulo': '1C sair do carro?', 'rva': '0x6D355B0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 164, 'rotulo': '1B repetido', 'rva': '0x6D1C5F0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 178, 'rotulo': '1C repetido', 'rva': '0x6D355B0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 222, 'rotulo': '1D limpar tarefas?', 'rva': '0x6D2E960', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 244, 'rotulo': '1E 425B0 modo 16', 'rva': '0x6D425B0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 16}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 270, 'rotulo': '1F sair de qualquer carro?', 'rva': '0x6D221F0', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 0}, {'o': 24, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 327, 'rotulo': '1G sair de qualquer carro?', 'rva': '0x6D24E20', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 0}, {'o': 24, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 401, 'rotulo': '2A', 'rva': '0x6D19D80', 'n': 3, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 449, 'rotulo': '1F P1 fora', 'rva': '0x6D221F0', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 0}, {'o': 24, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 471, 'rotulo': '1G P1 fora', 'rva': '0x6D24E20', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 0}, {'o': 24, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 486, 'rotulo': '1D P1 fora', 'rva': '0x6D2E960', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 503, 'rotulo': '1H 425B0 modo 0 P1 fora', 'rva': '0x6D425B0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 740, 'rotulo': '1H repetido', 'rva': '0x6D425B0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'carro_clone'}, {'o': 32, 't': 'i', 'v': 0}], 'resultado': 'recusado', 'detalhe': 'carro/alvo ausente'}, {'t': 802, 'rotulo': '2A a pe', 'rva': '0x6D19D80', 'n': 3, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 848, 'rotulo': '2B', 'rva': '0x6D1ACF0', 'n': 3, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 869, 'rotulo': '2C', 'rva': '0x6D22410', 'n': 3, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 891, 'rotulo': '2D', 'rva': '0x6D32E80', 'n': 3, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 902, 'rotulo': '2E', 'rva': '0x6D4B050', 'n': 3, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 923, 'rotulo': '3A', 'rva': '0x6D1F820', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 957, 'rotulo': '3A repetido', 'rva': '0x6D1F820', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 976, 'rotulo': '3B', 'rva': '0x6D26620', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1087, 'rotulo': '3B repetido', 'rva': '0x6D26620', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1126, 'rotulo': '3C', 'rva': '0x6D43C00', 'n': 2, 'args': [{'o': 0, 't': 'clone'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1151, 'rotulo': '4A alvo P1', 'rva': '0x6D1C920', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1172, 'rotulo': '4B alvo P1', 'rva': '0x6D1D8D0', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1190, 'rotulo': '4B repetido', 'rva': '0x6D1D8D0', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1245, 'rotulo': '4C alvo P1', 'rva': '0x6D25470', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1257, 'rotulo': '4D alvo P1', 'rva': '0x6D39420', 'n': 4, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1271, 'rotulo': '4E alvo P1 f5', 'rva': '0x6D29210', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'f', 'v': 5.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1290, 'rotulo': '4F 1C5F0 alvo P1', 'rva': '0x6D1C5F0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1304, 'rotulo': '4G 19BA0 alvo P1', 'rva': '0x6D19BA0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1333, 'rotulo': '4G repetido', 'rva': '0x6D19BA0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1354, 'rotulo': '4H 355B0 alvo P1', 'rva': '0x6D355B0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1369, 'rotulo': '4I 232E0 ir ate P1?', 'rva': '0x6D232E0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1399, 'rotulo': '4I repetido', 'rva': '0x6D232E0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1418, 'rotulo': '4J 219A0 alvo P1', 'rva': '0x6D219A0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1442, 'rotulo': '4J repetido', 'rva': '0x6D219A0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1460, 'rotulo': '4J 3a vez', 'rva': '0x6D219A0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1494, 'rotulo': '4J 4a vez', 'rva': '0x6D219A0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1504, 'rotulo': '4J 5a vez', 'rva': '0x6D219A0', 'n': 7, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 10000}, {'o': 40, 't': 'f', 'v': 2.0}, {'o': 48, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1521, 'rotulo': '5A 2EDA0 alvo P1', 'rva': '0x6D2EDA0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1545, 'rotulo': '5A repetido', 'rva': '0x6D2EDA0', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1560, 'rotulo': '5B 32790 alvo P1', 'rva': '0x6D32790', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1599, 'rotulo': '5C 41C60 alvo P1', 'rva': '0x6D41C60', 'n': 5, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}, {'t': 1617, 'rotulo': '5D 24AE0 alvo P1', 'rva': '0x6D24AE0', 'n': 6, 'args': [{'o': 0, 't': 'clone'}, {'o': 16, 't': 'p1'}, {'o': 32, 't': 'i', 'v': 5000}, {'o': 40, 't': 'f', 'v': 2.0}], 'resultado': 'feito', 'detalhe': '00000000000000000000000000000000'}]
+resultado: ok
+telemetria_final: {'ligado': 0, 'pedidos_feitos': 46, 'no_carro': 0, 'entradas_carro': 2, 'saidas_carro': 2, 'botoes': '0x00000000', 'travado': 0, 'travado_agora': 0, 'procurando': 0, 'trocas': 3, 'erro': 0, 'erro_texto': 'nenhum', 'escolhido': 0, 'chamadas': 547895, 'tiques': 23942, 'comandos': 244, 'sem_folga': 0, 'ultimo_tsc': 7993669716527, 'analogico': (0.0, 0.0), 'pos': (-4430.56, -6831.86, 2.37), 'destino': (-4431.15, -6833.98), 'vel': 1.0, 'dist_p1_m': 2.1}
+restaurado: True
+Log: [projeto]\logs\modulo_p2_20261204_145425.json

@@ -1,0 +1,88 @@
+{
+ "data": "2026-12-03T19:10:58",
+ "base": "0x400000",
+ "handlers_vigiados": [
+  "GET_ENTITY_COORDS",
+  "PLAYER_PED_ID"
+ ],
+ "eventos": 19,
+ "eventos_dos_handlers": 19,
+ "repeticao_no_mesmo_ponto": true,
+ "resumo": [
+  {
+   "comando": "PLAYER_PED_ID",
+   "retorno": "0x9200435f8b",
+   "na_imagem": false,
+   "vezes": 6,
+   "threads": [
+    "#101848"
+   ],
+   "n_argumentos": [
+    0
+   ]
+  },
+  {
+   "comando": "GET_ENTITY_COORDS",
+   "retorno": "0x9200436007",
+   "na_imagem": false,
+   "vezes": 6,
+   "threads": [
+    "#101848"
+   ],
+   "n_argumentos": [
+    3
+   ]
+  },
+  {
+   "comando": "PLAYER_PED_ID",
+   "retorno": "0xf954d7",
+   "na_imagem": true,
+   "vezes": 4,
+   "threads": [
+    "#101848"
+   ],
+   "n_argumentos": [
+    0
+   ],
+   "instrucao_da_chamada": "call"
+  },
+  {
+   "comando": "PLAYER_PED_ID",
+   "retorno": "0x920040033b",
+   "na_imagem": false,
+   "vezes": 1,
+   "threads": [
+    "#101848"
+   ],
+   "n_argumentos": [
+    0
+   ]
+  },
+  {
+   "comando": "PLAYER_PED_ID",
+   "retorno": "0x92004050ec",
+   "na_imagem": false,
+   "vezes": 1,
+   "threads": [
+    "#101848"
+   ],
+   "n_argumentos": [
+    0
+   ]
+  },
+  {
+   "comando": "PLAYER_PED_ID",
+   "retorno": "0x920040749a",
+   "na_imagem": false,
+   "vezes": 1,
+   "threads": [
+    "#101848"
+   ],
+   "n_argumentos": [
+    0
+   ]
+  }
+ ],
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

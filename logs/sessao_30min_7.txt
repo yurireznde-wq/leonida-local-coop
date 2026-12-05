@@ -1,0 +1,5 @@
+data: 2026-12-04T15:39:15
+modo: modulo
+resultado: parou
+motivo: Recusa: Leonida Menu nao encontrado na memoria do jogo (carregado? mesma versao do loader?)
+Log: [projeto]\logs\modulo_p2_20261204_153952.json

@@ -1,0 +1,12 @@
+{
+ "data": "2026-12-03T20:31:02",
+ "somente_leitura": true,
+ "site_rva": "0xf954c5",
+ "tamanho_site": 15,
+ "escopo": "imagem do jogo",
+ "assinatura_igual": true,
+ "bytes_lidos": 150388736,
+ "falhas_de_leitura": 0,
+ "candidatos": [],
+ "resultado": "ok"
+}

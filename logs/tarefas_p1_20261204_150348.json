@@ -1,0 +1,1104 @@
+{
+ "data": "2026-12-04T15:02:18",
+ "modo": "so_leitura",
+ "amostras": 413,
+ "apertos": [
+  {
+   "t": 16.6,
+   "botao": "Circulo"
+  },
+  {
+   "t": 19.01,
+   "botao": "Circulo"
+  },
+  {
+   "t": 21.03,
+   "botao": "X"
+  },
+  {
+   "t": 24.07,
+   "botao": "Quadrado"
+  },
+  {
+   "t": 27.78,
+   "botao": "L2"
+  },
+  {
+   "t": 30.69,
+   "botao": "L2"
+  },
+  {
+   "t": 30.97,
+   "botao": "R2"
+  },
+  {
+   "t": 43.03,
+   "botao": "Triangulo"
+  },
+  {
+   "t": 63.91,
+   "botao": "Quadrado"
+  },
+  {
+   "t": 64.79,
+   "botao": "L2"
+  },
+  {
+   "t": 65.05,
+   "botao": "R2"
+  },
+  {
+   "t": 65.84,
+   "botao": "R2"
+  },
+  {
+   "t": 67.36,
+   "botao": "L2"
+  },
+  {
+   "t": 68.15,
+   "botao": "R2"
+  },
+  {
+   "t": 74.54,
+   "botao": "L3"
+  },
+  {
+   "t": 75.03,
+   "botao": "L2"
+  },
+  {
+   "t": 75.4,
+   "botao": "R2"
+  },
+  {
+   "t": 76.77,
+   "botao": "R2"
+  }
+ ],
+ "tarefas_novas": [
+  {
+   "t": 2.67,
+   "vtabela": "0xA211EA8"
+  },
+  {
+   "t": 2.82,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 2.96,
+   "vtabela": "0xA212468"
+  },
+  {
+   "t": 3.49,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 4.32,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 5.22,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 7.65,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 11.87,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 12.42,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 16.83,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 16.83,
+   "vtabela": "0xA2107A8"
+  },
+  {
+   "t": 18.22,
+   "vtabela": "0xA2107A8"
+  },
+  {
+   "t": 18.36,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 18.87,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 19.21,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 19.21,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 19.21,
+   "vtabela": "0xA2107A8"
+  },
+  {
+   "t": 20.73,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 20.89,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 21.03,
+   "vtabela": "0xA2269C8"
+  },
+  {
+   "t": 22.07,
+   "vtabela": "0xA212468"
+  },
+  {
+   "t": 22.07,
+   "vtabela": "0xA20EAF8"
+  },
+  {
+   "t": 23.91,
+   "vtabela": "0xA1F0C58"
+  },
+  {
+   "t": 23.91,
+   "vtabela": "0xA36FAA8"
+  },
+  {
+   "t": 24.07,
+   "vtabela": "0xA211EA8"
+  },
+  {
+   "t": 24.07,
+   "vtabela": "0xA36FAA8"
+  },
+  {
+   "t": 24.07,
+   "vtabela": "0xA22BDF8"
+  },
+  {
+   "t": 24.48,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 24.62,
+   "vtabela": "0xA22BDF8"
+  },
+  {
+   "t": 24.77,
+   "vtabela": "0xA22BDF8"
+  },
+  {
+   "t": 24.77,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 24.91,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 25.08,
+   "vtabela": "0xA1F1108"
+  },
+  {
+   "t": 25.08,
+   "vtabela": "0xA214FF8"
+  },
+  {
+   "t": 25.08,
+   "vtabela": "0xA214558"
+  },
+  {
+   "t": 25.08,
+   "vtabela": "0xA1F15B8"
+  },
+  {
+   "t": 27.62,
+   "vtabela": "0xA20EAF8"
+  },
+  {
+   "t": 27.62,
+   "vtabela": "0xA1FC178"
+  },
+  {
+   "t": 27.62,
+   "vtabela": "0xA237618"
+  },
+  {
+   "t": 27.62,
+   "vtabela": "0xA210D68"
+  },
+  {
+   "t": 27.78,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 29.79,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 30.19,
+   "vtabela": "0xA2107A8"
+  },
+  {
+   "t": 30.97,
+   "vtabela": "0xA25AB98"
+  },
+  {
+   "t": 30.97,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 31.44,
+   "vtabela": "0xA25AB98"
+  },
+  {
+   "t": 31.44,
+   "vtabela": "0xA23B888"
+  },
+  {
+   "t": 31.44,
+   "vtabela": "0xA37E108"
+  },
+  {
+   "t": 31.44,
+   "vtabela": "0xA237FC8"
+  },
+  {
+   "t": 31.44,
+   "vtabela": "0xA20F0A8"
+  },
+  {
+   "t": 31.75,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 33.3,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 33.59,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 33.59,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 33.85,
+   "vtabela": "0xA1FC178"
+  },
+  {
+   "t": 38.04,
+   "vtabela": "0xA23D5D8"
+  },
+  {
+   "t": 38.04,
+   "vtabela": "0xA24FDA8"
+  },
+  {
+   "t": 39.26,
+   "vtabela": "0xA22E228"
+  },
+  {
+   "t": 39.68,
+   "vtabela": "0xA257848"
+  },
+  {
+   "t": 39.68,
+   "vtabela": "0xA23F198"
+  },
+  {
+   "t": 43.03,
+   "vtabela": "0xA237618"
+  },
+  {
+   "t": 43.03,
+   "vtabela": "0xA251838"
+  },
+  {
+   "t": 45.32,
+   "vtabela": "0xA20EAF8"
+  },
+  {
+   "t": 45.32,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 45.61,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 46.5,
+   "vtabela": "0xA1FC178"
+  },
+  {
+   "t": 46.5,
+   "vtabela": "0xA1FBD28"
+  },
+  {
+   "t": 51.42,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 52.68,
+   "vtabela": "0xA2107A8"
+  },
+  {
+   "t": 53.38,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 54.52,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 54.52,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 57.63,
+   "vtabela": "0xA1F0C58"
+  },
+  {
+   "t": 57.63,
+   "vtabela": "0xA1F1108"
+  },
+  {
+   "t": 57.63,
+   "vtabela": "0xA1F15B8"
+  },
+  {
+   "t": 57.63,
+   "vtabela": "0xA214FF8"
+  },
+  {
+   "t": 57.63,
+   "vtabela": "0xA214558"
+  },
+  {
+   "t": 60.46,
+   "vtabela": "0xA214FF8"
+  },
+  {
+   "t": 60.46,
+   "vtabela": "0xA22E228"
+  },
+  {
+   "t": 60.46,
+   "vtabela": "0xA214558"
+  },
+  {
+   "t": 60.46,
+   "vtabela": "0xA1EDE08"
+  },
+  {
+   "t": 60.46,
+   "vtabela": "0xA1F0C58"
+  },
+  {
+   "t": 60.46,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 61.44,
+   "vtabela": "0xA214558"
+  },
+  {
+   "t": 61.44,
+   "vtabela": "0xA22E228"
+  },
+  {
+   "t": 61.44,
+   "vtabela": "0xA1F1108"
+  },
+  {
+   "t": 61.44,
+   "vtabela": "0xA22E228"
+  },
+  {
+   "t": 62.85,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 63.91,
+   "vtabela": "0xA1F1108"
+  },
+  {
+   "t": 63.91,
+   "vtabela": "0xA214558"
+  },
+  {
+   "t": 63.91,
+   "vtabela": "0xA212468"
+  },
+  {
+   "t": 64.79,
+   "vtabela": "0xA1F15B8"
+  },
+  {
+   "t": 64.79,
+   "vtabela": "0xA1F0C58"
+  },
+  {
+   "t": 64.79,
+   "vtabela": "0xA20EAF8"
+  },
+  {
+   "t": 64.79,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 65.05,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 65.65,
+   "vtabela": "0xA365C68"
+  },
+  {
+   "t": 65.65,
+   "vtabela": "0xA237618"
+  },
+  {
+   "t": 65.65,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 65.65,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 65.84,
+   "vtabela": "0xA25AB98"
+  },
+  {
+   "t": 66.2,
+   "vtabela": "0xA20F0A8"
+  },
+  {
+   "t": 66.2,
+   "vtabela": "0xA37E108"
+  },
+  {
+   "t": 66.2,
+   "vtabela": "0xA25AB98"
+  },
+  {
+   "t": 66.47,
+   "vtabela": "0xA211EA8"
+  },
+  {
+   "t": 66.47,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 68.15,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 68.15,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 68.64,
+   "vtabela": "0xA212468"
+  },
+  {
+   "t": 70.51,
+   "vtabela": "0xA20FC28"
+  },
+  {
+   "t": 71.58,
+   "vtabela": "0xA2CEF70"
+  },
+  {
+   "t": 71.82,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 74.01,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 74.01,
+   "vtabela": "0xA212468"
+  },
+  {
+   "t": 74.35,
+   "vtabela": "0xA211EA8"
+  },
+  {
+   "t": 74.35,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 74.54,
+   "vtabela": "0xA211EA8"
+  },
+  {
+   "t": 74.54,
+   "vtabela": "0xA1FC178"
+  },
+  {
+   "t": 74.75,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 75.03,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 75.03,
+   "vtabela": "0xA25AB98"
+  },
+  {
+   "t": 75.03,
+   "vtabela": "0xA37E108"
+  },
+  {
+   "t": 75.4,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 77.23,
+   "vtabela": "0xA25B808"
+  },
+  {
+   "t": 78.96,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 80.67,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 85.09,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 85.29,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 85.48,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 85.48,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 85.65,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 85.65,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 86.75,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 87.21,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 87.38,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 87.38,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 88.33,
+   "vtabela": "0xA365C68"
+  },
+  {
+   "t": 88.65,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 88.65,
+   "vtabela": "0xA212FE8"
+  },
+  {
+   "t": 89.03,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 89.03,
+   "vtabela": "0xA1FC178"
+  },
+  {
+   "t": 89.24,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 89.84,
+   "vtabela": "0xA365688"
+  },
+  {
+   "t": 90.01,
+   "vtabela": "0xA212A28"
+  },
+  {
+   "t": 90.01,
+   "vtabela": "0xA2118E8"
+  }
+ ],
+ "por_botao": [
+  {
+   "t": 16.6,
+   "botao": "Circulo",
+   "classes": [
+    {
+     "vtabela": "0xA2107A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 19.01,
+   "botao": "Circulo",
+   "classes": [
+    {
+     "vtabela": "0xA2107A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 21.03,
+   "botao": "X",
+   "classes": [
+    {
+     "vtabela": "0xA20EAF8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212468",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA2269C8",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 24.07,
+   "botao": "Quadrado",
+   "classes": [
+    {
+     "vtabela": "0xA1F1108",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA1F15B8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA211EA8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA214558",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA214FF8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA22BDF8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA2CEF70",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA36FAA8",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 27.78,
+   "botao": "L2",
+   "classes": [
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 30.69,
+   "botao": "L2",
+   "classes": [
+    {
+     "vtabela": "0xA20F0A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA20FC28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA237FC8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA23B888",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 30.97,
+   "botao": "R2",
+   "classes": [
+    {
+     "vtabela": "0xA20F0A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA20FC28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA237FC8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA23B888",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 43.03,
+   "botao": "Triangulo",
+   "classes": [
+    {
+     "vtabela": "0xA237618",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA251838",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 63.91,
+   "botao": "Quadrado",
+   "classes": [
+    {
+     "vtabela": "0xA1F0C58",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA1F1108",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA1F15B8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA20EAF8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212468",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA214558",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 64.79,
+   "botao": "L2",
+   "classes": [
+    {
+     "vtabela": "0xA1F0C58",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA1F15B8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA20EAF8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA20F0A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212FE8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA237618",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA2CEF70",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365C68",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 65.05,
+   "botao": "R2",
+   "classes": [
+    {
+     "vtabela": "0xA20F0A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA211EA8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212FE8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA237618",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA2CEF70",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365C68",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 65.84,
+   "botao": "R2",
+   "classes": [
+    {
+     "vtabela": "0xA20F0A8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA211EA8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 67.36,
+   "botao": "L2",
+   "classes": [
+    {
+     "vtabela": "0xA212468",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212FE8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 68.15,
+   "botao": "R2",
+   "classes": [
+    {
+     "vtabela": "0xA212468",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212FE8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 74.54,
+   "botao": "L3",
+   "classes": [
+    {
+     "vtabela": "0xA1FC178",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA211EA8",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA212A28",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 75.03,
+   "botao": "L2",
+   "classes": [
+    {
+     "vtabela": "0xA25AB98",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    },
+    {
+     "vtabela": "0xA37E108",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 75.4,
+   "botao": "R2",
+   "classes": [
+    {
+     "vtabela": "0xA365688",
+     "comandos": []
+    }
+   ]
+  },
+  {
+   "t": 76.77,
+   "botao": "R2",
+   "classes": [
+    {
+     "vtabela": "0xA25B808",
+     "comandos": []
+    }
+   ]
+  }
+ ],
+ "resultado": "ok"
+}

@@ -1,0 +1,23 @@
+{
+ "data": "2026-12-03T21:11:59",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "player_ped_id": "nao_nulo",
+ "coords_p1": [
+  -2314.54,
+  -5549.19,
+  3.05
+ ],
+ "contador": 3678,
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1,
+ "resultado": "ok"
+}

@@ -1,0 +1,277 @@
+Ligado: mexa o analogico esquerdo do DualSense 2. Ctrl+C para parar.
+    3s analogico (0.4, 0.92)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 1
+    3s analogico (0.99, -0.15)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 4
+    4s analogico (0.06, 1.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 7
+    4s analogico (0.62, -0.03)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 8
+    4s X: clone mandado pular (TASK_JUMP, pulos=1)
+    5s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 8
+    5s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 9
+    5s X: clone mandado pular (TASK_JUMP, pulos=2)
+    6s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 10
+    8s analogico (-0.89, 0.15)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 12
+    8s analogico (0.6, 0.54)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 15
+    9s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 17
+   11s analogico (-0.75, -0.12)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 22
+   12s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 24
+   17s analogico (-1.0, -0.09)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 26
+   18s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 30
+   20s analogico (-0.7, 0.71)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 32
+   20s analogico (0.26, 0.72)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 35
+   20s ATENCAO: clone parou de obedecer (tarefas indo, posicao parada)
+   21s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 36
+   24s analogico (-0.44, 0.77)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 38
+   25s analogico (-0.19, 0.54)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 41
+   25s analogico (0.6, -0.8)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 45
+   26s analogico (0.57, -0.82)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 48
+   26s X: clone mandado pular (TASK_JUMP, pulos=3)
+   26s analogico (0.51, -0.86)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 48
+   27s analogico (0.2, -0.02)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 49
+   27s X: clone mandado pular (TASK_JUMP, pulos=4)
+   27s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 49
+   31s analogico (0.02, -0.02)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 49
+   32s analogico (0.73, -0.34)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 51
+   32s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 56
+   33s analogico (0.73, -0.38)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 58
+   33s analogico (0.0, 0.0)  pos (-4413.43, -6814.06, 2.37)  dist_P1 9.1 m  comandos 60
+   41s clone voltou a obedecer
+   41s P2 ESPERANDO: crie um clone perto do P1 no Leonida (ou volte ate o clone)
+   42s P2 assumiu um clone perto do P1
+   47s analogico (0.36, -0.93)  pos (-4418.29, -6821.58, 2.37)  dist_P1 1.8 m  comandos 62
+   47s analogico (0.0, 0.0)  pos (-4417.09, -6821.16, 2.37)  dist_P1 2.7 m  comandos 63
+   49s analogico (-0.53, -0.85)  pos (-4419.96, -6823.81, 2.37)  dist_P1 3.5 m  comandos 64
+   49s analogico (-0.47, -0.69)  pos (-4419.73, -6823.61, 2.37)  dist_P1 3.2 m  comandos 65
+   50s analogico (-0.19, -0.98)  pos (-4418.19, -6822.9, 2.37)  dist_P1 2.9 m  comandos 67
+   50s analogico (0.18, -0.98)  pos (-4416.21, -6821.87, 2.53)  dist_P1 3.7 m  comandos 68
+   50s X: clone mandado pular (TASK_JUMP, pulos=5)
+   51s analogico (0.0, 0.0)  pos (-4415.37, -6821.1, 2.34)  dist_P1 4.3 m  comandos 68
+   51s analogico (0.16, -0.14)  pos (-4415.19, -6820.89, 2.36)  dist_P1 4.5 m  comandos 72
+   52s analogico (0.0, 0.0)  pos (-4415.4, -6821.12, 2.37)  dist_P1 4.3 m  comandos 74
+   52s X: clone mandado pular (TASK_JUMP, pulos=6)
+   53s analogico (-0.81, -0.59)  pos (-4417.65, -6823.23, 2.34)  dist_P1 3.5 m  comandos 76
+   53s analogico (0.0, 0.0)  pos (-4417.85, -6823.41, 2.37)  dist_P1 3.5 m  comandos 78
+   54s analogico (0.0, 0.0)  pos (-4417.78, -6823.34, 2.36)  dist_P1 3.5 m  comandos 79
+   54s X: clone mandado pular (TASK_JUMP, pulos=7)
+   55s analogico (0.0, 0.0)  pos (-4417.78, -6823.34, 2.37)  dist_P1 3.5 m  comandos 80
+   55s X: clone mandado pular (TASK_JUMP, pulos=8)
+   56s analogico (-0.42, -0.91)  pos (-4417.78, -6823.34, 2.37)  dist_P1 3.5 m  comandos 81
+   56s X: clone mandado pular (TASK_JUMP, pulos=9)
+   56s analogico (-0.39, -0.92)  pos (-4417.78, -6823.34, 2.37)  dist_P1 3.5 m  comandos 81
+   57s analogico (-0.63, -0.78)  pos (-4417.78, -6823.34, 2.37)  dist_P1 3.5 m  comandos 82
+   57s analogico (-0.94, 0.35)  pos (-4417.71, -6823.29, 2.37)  dist_P1 3.5 m  comandos 84
+   58s analogico (-0.25, -0.97)  pos (-4417.15, -6822.41, 2.38)  dist_P1 3.2 m  comandos 87
+   58s X: clone mandado pular (TASK_JUMP, pulos=10)
+   58s analogico (0.21, -0.98)  pos (-4415.15, -6820.5, 2.32)  dist_P1 4.5 m  comandos 87
+   59s analogico (0.59, -0.81)  pos (-4413.46, -6819.41, 2.44)  dist_P1 6.2 m  comandos 88
+   59s X: clone mandado pular (TASK_JUMP, pulos=11)
+   60s analogico (0.78, -0.63)  pos (-4411.88, -6818.3, 2.33)  dist_P1 8.0 m  comandos 88
+   60s analogico (0.98, -0.21)  pos (-4411.54, -6818.06, 2.37)  dist_P1 8.4 m  comandos 89
+   60s X: clone mandado pular (TASK_JUMP, pulos=12)
+   61s analogico (0.98, -0.18)  pos (-4411.49, -6818.03, 2.37)  dist_P1 8.5 m  comandos 89
+   61s analogico (0.99, -0.16)  pos (-4411.49, -6818.04, 2.37)  dist_P1 8.5 m  comandos 90
+   62s analogico (1.0, 0.04)  pos (-4411.17, -6819.23, 2.37)  dist_P1 8.5 m  comandos 91
+   62s analogico (1.0, 0.04)  pos (-4411.01, -6821.91, 2.34)  dist_P1 8.8 m  comandos 92
+   62s X: clone mandado pular (TASK_JUMP, pulos=13)
+   63s analogico (0.89, 0.45)  pos (-4411.02, -6823.86, 2.35)  dist_P1 9.3 m  comandos 93
+   63s analogico (0.7, 0.71)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 94
+   63s X: clone mandado pular (TASK_JUMP, pulos=14)
+   64s analogico (0.21, 0.95)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 95
+   64s analogico (-0.14, 0.99)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 96
+   65s analogico (-0.21, 0.98)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 97
+   65s analogico (-0.36, 0.78)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 97
+   66s analogico (-0.56, 0.83)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 99
+   66s X: clone mandado pular (TASK_JUMP, pulos=15)
+   66s analogico (0.19, 0.98)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 100
+   67s analogico (-0.27, -0.96)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 104
+   67s analogico (0.0, 0.0)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 108
+   68s analogico (0.27, -0.96)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 113
+   68s ATENCAO: clone parou de obedecer (tarefas indo, posicao parada)
+   68s analogico (0.0, 0.0)  pos (-4410.98, -6824.99, 2.37)  dist_P1 9.8 m  comandos 118
+   75s clone voltou a obedecer
+   75s P2 ESPERANDO: crie um clone perto do P1 no Leonida (ou volte ate o clone)
+   76s P2 assumiu um clone perto do P1
+   78s analogico (0.0, 0.0)  pos (-4419.58, -6821.88, 2.37)  dist_P1 1.5 m  comandos 120
+   79s analogico (0.0, 0.0)  pos (-4419.34, -6821.83, 2.37)  dist_P1 1.5 m  comandos 121
+   79s X: clone mandado pular (TASK_JUMP, pulos=16)
+  109s analogico (0.0, 0.0)  pos (-4416.18, -6821.2, 2.37)  dist_P1 3.5 m  comandos 122
+  109s X: clone mandado pular (TASK_JUMP, pulos=17)
+  110s analogico (-0.42, -0.91)  pos (-4416.18, -6821.2, 2.37)  dist_P1 3.5 m  comandos 123
+  110s analogico (0.0, 0.0)  pos (-4415.88, -6821.13, 2.37)  dist_P1 3.8 m  comandos 124
+  111s analogico (0.0, 0.0)  pos (-4413.79, -6820.63, 2.37)  dist_P1 5.8 m  comandos 125
+  111s X: clone mandado pular (TASK_JUMP, pulos=18)
+  112s analogico (0.05, -1.0)  pos (-4413.52, -6820.56, 2.37)  dist_P1 6.1 m  comandos 126
+  112s analogico (-0.04, -1.0)  pos (-4413.23, -6820.54, 2.37)  dist_P1 6.4 m  comandos 126
+  113s analogico (-0.04, -1.0)  pos (-4411.54, -6820.38, 2.37)  dist_P1 8.1 m  comandos 127
+  113s analogico (-0.06, -1.0)  pos (-4409.37, -6820.13, 2.5)  dist_P1 10.3 m  comandos 128
+  113s X: clone mandado pular (TASK_JUMP, pulos=19)
+  114s analogico (-0.0, -1.0)  pos (-4407.85, -6819.57, 2.37)  dist_P1 11.8 m  comandos 129
+  115s analogico (0.08, -1.0)  pos (-4406.63, -6819.47, 2.37)  dist_P1 13.0 m  comandos 130
+  115s analogico (0.08, -1.0)  pos (-4404.58, -6819.39, 2.38)  dist_P1 15.1 m  comandos 131
+  115s X: clone mandado pular (TASK_JUMP, pulos=20)
+  116s analogico (0.85, 0.53)  pos (-4402.32, -6818.98, 2.36)  dist_P1 17.4 m  comandos 133
+  117s analogico (0.33, 0.94)  pos (-4402.25, -6818.97, 2.37)  dist_P1 17.4 m  comandos 135
+  117s analogico (0.28, 0.96)  pos (-4402.95, -6819.28, 2.37)  dist_P1 16.7 m  comandos 136
+  118s analogico (0.23, 0.97)  pos (-4403.75, -6819.91, 2.37)  dist_P1 15.9 m  comandos 137
+  118s analogico (0.0, 0.0)  pos (-4402.39, -6819.52, 2.37)  dist_P1 17.3 m  comandos 140
+  124s analogico (0.03, 1.0)  pos (-4396.4, -6818.11, 2.37)  dist_P1 23.3 m  comandos 142
+  125s analogico (0.12, 0.99)  pos (-4396.87, -6818.22, 2.37)  dist_P1 22.9 m  comandos 143
+  125s analogico (0.1, 1.0)  pos (-4398.81, -6818.87, 2.37)  dist_P1 20.9 m  comandos 143
+  126s analogico (-0.44, 0.9)  pos (-4400.49, -6819.79, 2.37)  dist_P1 19.1 m  comandos 144
+  126s analogico (-0.35, 0.94)  pos (-4402.81, -6820.22, 2.37)  dist_P1 16.8 m  comandos 145
+  127s analogico (-0.26, 0.97)  pos (-4405.64, -6820.05, 2.37)  dist_P1 14.0 m  comandos 145
+  127s analogico (-0.27, 0.96)  pos (-4407.9, -6820.03, 2.37)  dist_P1 11.7 m  comandos 146
+  128s analogico (-0.28, 0.96)  pos (-4408.72, -6820.08, 2.37)  dist_P1 10.9 m  comandos 146
+  128s analogico (-0.29, 0.96)  pos (-4410.54, -6820.21, 2.37)  dist_P1 9.1 m  comandos 147
+  129s analogico (-0.29, 0.96)  pos (-4412.72, -6820.24, 2.37)  dist_P1 6.9 m  comandos 148
+  130s analogico (-0.29, 0.96)  pos (-4417.74, -6820.5, 2.39)  dist_P1 1.9 m  comandos 150
+  130s X: clone mandado pular (TASK_JUMP, pulos=21)
+  130s analogico (0.0, 0.0)  pos (-4420.15, -6821.27, 2.34)  dist_P1 1.0 m  comandos 150
+  131s analogico (0.18, -0.98)  pos (-4422.73, -6821.36, 2.37)  dist_P1 3.3 m  comandos 153
+  131s analogico (0.44, -0.9)  pos (-4423.48, -6821.38, 2.37)  dist_P1 4.0 m  comandos 154
+  132s analogico (0.45, -0.89)  pos (-4422.42, -6821.53, 2.37)  dist_P1 3.0 m  comandos 155
+  133s analogico (0.39, -0.92)  pos (-4420.0, -6821.87, 2.37)  dist_P1 1.5 m  comandos 155
+  133s analogico (0.23, -0.97)  pos (-4417.87, -6822.17, 2.37)  dist_P1 2.5 m  comandos 156
+  134s analogico (0.25, -0.97)  pos (-4417.35, -6822.21, 2.37)  dist_P1 2.9 m  comandos 157
+  135s analogico (0.25, -0.97)  pos (-4413.51, -6821.89, 2.37)  dist_P1 6.3 m  comandos 158
+  135s analogico (0.26, -0.97)  pos (-4411.6, -6821.76, 2.37)  dist_P1 8.1 m  comandos 159
+  136s analogico (0.26, -0.97)  pos (-4407.92, -6821.51, 2.39)  dist_P1 11.8 m  comandos 161
+  136s X: clone mandado pular (TASK_JUMP, pulos=22)
+  137s analogico (0.0, 0.0)  pos (-4405.87, -6820.92, 2.36)  dist_P1 13.8 m  comandos 162
+  138s analogico (-0.11, 0.99)  pos (-4405.78, -6820.86, 2.37)  dist_P1 13.9 m  comandos 164
+  138s analogico (-0.12, 0.99)  pos (-4405.93, -6820.89, 2.37)  dist_P1 13.7 m  comandos 164
+  139s analogico (-0.28, 0.96)  pos (-4407.16, -6821.12, 2.37)  dist_P1 12.5 m  comandos 165
+  140s analogico (-0.79, 0.62)  pos (-4409.42, -6821.42, 2.37)  dist_P1 10.3 m  comandos 166
+  140s analogico (-0.4, 0.91)  pos (-4411.69, -6820.62, 2.37)  dist_P1 7.9 m  comandos 167
+  141s analogico (0.0, 0.0)  pos (-4414.14, -6819.84, 2.56)  dist_P1 5.5 m  comandos 169
+  141s X: clone mandado pular (TASK_JUMP, pulos=23)
+  142s analogico (-0.14, -0.85)  pos (-4418.34, -6820.87, 2.36)  dist_P1 1.4 m  comandos 171
+  143s analogico (0.0, 0.0)  pos (-4418.3, -6820.83, 2.37)  dist_P1 1.4 m  comandos 172
+  144s analogico (0.0, 0.0)  pos (-4416.48, -6819.79, 2.37)  dist_P1 3.2 m  comandos 173
+  144s X: clone mandado pular (TASK_JUMP, pulos=24)
+  145s analogico (0.0, 0.0)  pos (-4416.37, -6819.72, 2.37)  dist_P1 3.3 m  comandos 174
+  145s X: clone mandado pular (TASK_JUMP, pulos=25)
+  147s analogico (0.0, 0.0)  pos (-4416.37, -6819.72, 2.37)  dist_P1 3.3 m  comandos 175
+  147s X: clone mandado pular (TASK_JUMP, pulos=26)
+  219s analogico (0.11, -0.99)  pos (-4416.31, -6819.64, 2.37)  dist_P1 3.4 m  comandos 176
+  219s analogico (0.05, -1.0)  pos (-4415.66, -6818.67, 2.37)  dist_P1 4.3 m  comandos 177
+  220s analogico (0.53, -0.85)  pos (-4413.89, -6816.9, 2.36)  dist_P1 6.7 m  comandos 178
+  220s X: clone mandado pular (TASK_JUMP, pulos=27)
+  220s analogico (0.53, -0.85)  pos (-4411.6, -6815.95, 2.35)  dist_P1 9.2 m  comandos 179
+  221s analogico (0.65, -0.76)  pos (-4410.13, -6814.88, 2.54)  dist_P1 11.0 m  comandos 180
+  221s X: clone mandado pular (TASK_JUMP, pulos=28)
+  221s analogico (0.93, -0.36)  pos (-4407.79, -6814.09, 2.34)  dist_P1 13.4 m  comandos 180
+  222s analogico (1.0, -0.04)  pos (-4406.28, -6814.1, 2.37)  dist_P1 14.7 m  comandos 182
+  222s X: clone mandado pular (TASK_JUMP, pulos=29)
+  222s analogico (0.93, -0.36)  pos (-4405.53, -6814.9, 2.44)  dist_P1 15.1 m  comandos 182
+  223s analogico (-0.99, 0.12)  pos (-4403.98, -6816.48, 2.32)  dist_P1 16.1 m  comandos 187
+  223s analogico (-1.0, 0.09)  pos (-4403.65, -6816.82, 2.36)  dist_P1 16.4 m  comandos 188
+  223s X: clone mandado pular (TASK_JUMP, pulos=30)
+  224s analogico (-0.8, -0.61)  pos (-4403.6, -6816.88, 2.37)  dist_P1 16.4 m  comandos 188
+  224s analogico (-0.63, -0.78)  pos (-4403.6, -6816.88, 2.37)  dist_P1 16.4 m  comandos 194
+  225s analogico (0.0, 0.0)  pos (-4403.6, -6816.88, 2.37)  dist_P1 16.4 m  comandos 196
+  225s X: clone mandado pular (TASK_JUMP, pulos=31)
+  226s analogico (0.0, 0.0)  pos (-4403.6, -6816.88, 2.37)  dist_P1 16.4 m  comandos 197
+  283s analogico (0.99, -0.11)  pos (-4403.6, -6816.88, 2.37)  dist_P1 16.4 m  comandos 200
+  284s analogico (0.0, 0.0)  pos (-4403.41, -6817.51, 2.37)  dist_P1 16.5 m  comandos 205
+  284s analogico (-0.02, 0.05)  pos (-4403.47, -6817.3, 2.37)  dist_P1 16.4 m  comandos 205
+  285s analogico (0.06, 1.0)  pos (-4403.74, -6816.25, 2.37)  dist_P1 16.4 m  comandos 206
+  285s analogico (0.46, 0.89)  pos (-4404.39, -6816.71, 2.37)  dist_P1 15.7 m  comandos 207
+  286s analogico (0.35, 0.94)  pos (-4406.25, -6817.46, 2.37)  dist_P1 13.7 m  comandos 208
+  286s analogico (-0.49, 0.87)  pos (-4408.13, -6818.78, 2.37)  dist_P1 11.6 m  comandos 210
+  287s analogico (-0.58, 0.82)  pos (-4408.88, -6819.63, 2.37)  dist_P1 10.8 m  comandos 210
+  287s analogico (-0.1, 1.0)  pos (-4410.63, -6818.76, 2.37)  dist_P1 9.1 m  comandos 211
+  288s analogico (0.7, 0.71)  pos (-4413.12, -6818.19, 2.37)  dist_P1 6.9 m  comandos 214
+  288s analogico (0.89, 0.46)  pos (-4413.78, -6818.31, 2.37)  dist_P1 6.2 m  comandos 215
+  288s X: clone mandado pular (TASK_JUMP, pulos=32)
+  289s analogico (0.0, 0.0)  pos (-4412.74, -6819.18, 2.37)  dist_P1 7.0 m  comandos 215
+  289s analogico (0.5, 0.87)  pos (-4412.31, -6819.54, 2.37)  dist_P1 7.4 m  comandos 217
+  290s analogico (-0.01, 1.0)  pos (-4412.86, -6820.07, 2.37)  dist_P1 6.8 m  comandos 219
+  290s analogico (-0.13, 0.99)  pos (-4414.46, -6821.0, 2.37)  dist_P1 5.2 m  comandos 220
+  290s X: clone mandado pular (TASK_JUMP, pulos=33)
+  291s analogico (-0.09, 1.0)  pos (-4417.24, -6821.48, 2.34)  dist_P1 2.6 m  comandos 220
+  292s analogico (-0.17, -0.99)  pos (-4418.42, -6821.61, 2.36)  dist_P1 1.7 m  comandos 221
+  292s analogico (0.22, -0.37)  pos (-4417.89, -6821.55, 2.37)  dist_P1 2.1 m  comandos 222
+  293s analogico (0.0, 0.0)  pos (-4415.97, -6821.34, 2.37)  dist_P1 3.8 m  comandos 224
+  293s analogico (0.19, -0.97)  pos (-4415.01, -6821.23, 2.37)  dist_P1 4.7 m  comandos 225
+  294s analogico (0.8, -0.6)  pos (-4414.09, -6821.17, 2.37)  dist_P1 5.6 m  comandos 227
+  294s analogico (1.0, -0.04)  pos (-4412.3, -6821.16, 2.37)  dist_P1 7.0 m  comandos 229
+  295s analogico (0.49, 0.87)  pos (-4410.37, -6821.15, 2.37)  dist_P1 8.4 m  comandos 230
+  295s analogico (-0.26, 0.97)  pos (-4410.24, -6821.34, 2.37)  dist_P1 7.7 m  comandos 234
+  296s analogico (-0.07, 1.0)  pos (-4411.07, -6822.64, 2.37)  dist_P1 6.9 m  comandos 236
+  296s analogico (0.59, 0.81)  pos (-4411.86, -6822.11, 2.37)  dist_P1 5.8 m  comandos 238
+  297s analogico (0.0, 0.0)  pos (-4412.71, -6822.36, 2.37)  dist_P1 4.4 m  comandos 240
+  297s analogico (0.83, -0.55)  pos (-4414.0, -6823.04, 2.37)  dist_P1 1.3 m  comandos 243
+  298s analogico (0.08, -1.0)  pos (-4413.18, -6823.65, 2.37)  dist_P1 1.3 m  comandos 248
+  298s analogico (-0.7, -0.71)  pos (-4412.02, -6825.2, 2.37)  dist_P1 2.8 m  comandos 252
+  299s analogico (0.26, -0.97)  pos (-4411.77, -6826.43, 2.37)  dist_P1 3.0 m  comandos 255
+  299s analogico (1.0, 0.0)  pos (-4411.47, -6827.97, 2.37)  dist_P1 3.9 m  comandos 256
+  309s analogico (0.15, -0.09)  pos (-4411.26, -6829.05, 2.37)  dist_P1 4.7 m  comandos 262
+  310s analogico (-0.68, -0.45)  pos (-4423.84, -6826.84, 2.37)  dist_P1 10.8 m  comandos 284
+  310s X: clone mandado pular (TASK_JUMP, pulos=35)
+  310s analogico (-0.05, -0.51)  pos (-4425.65, -6828.34, 2.37)  dist_P1 9.7 m  comandos 286
+  311s analogico (0.42, -0.32)  pos (-4427.15, -6829.65, 2.37)  dist_P1 8.1 m  comandos 288
+  311s analogico (0.51, -0.34)  pos (-4427.68, -6829.68, 2.37)  dist_P1 5.5 m  comandos 289
+  312s analogico (0.61, -0.49)  pos (-4427.96, -6829.17, 2.37)  dist_P1 5.6 m  comandos 290
+  312s analogico (0.0, 0.0)  pos (-4428.07, -6828.63, 2.37)  dist_P1 3.8 m  comandos 292
+  314s analogico (0.85, -0.52)  pos (-4428.22, -6827.41, 2.37)  dist_P1 2.5 m  comandos 294
+  315s analogico (0.71, -0.32)  pos (-4428.09, -6826.93, 2.37)  dist_P1 2.4 m  comandos 294
+  315s analogico (0.0, 0.0)  pos (-4428.39, -6825.16, 2.41)  dist_P1 2.3 m  comandos 296
+  316s analogico (-0.89, -0.25)  pos (-4428.05, -6826.21, 2.37)  dist_P1 2.7 m  comandos 298
+  317s analogico (-0.08, -0.04)  pos (-4428.02, -6826.29, 2.37)  dist_P1 2.7 m  comandos 299
+  317s analogico (0.44, -0.9)  pos (-4427.7, -6827.82, 2.37)  dist_P1 2.9 m  comandos 303
+  318s analogico (0.67, -0.74)  pos (-4427.63, -6828.58, 2.37)  dist_P1 3.1 m  comandos 304
+  318s analogico (-0.11, -0.99)  pos (-4427.91, -6827.38, 2.37)  dist_P1 2.7 m  comandos 306
+  319s analogico (-0.39, -0.92)  pos (-4430.75, -6826.86, 1.69)  dist_P1 0.7 m  comandos 308
+  319s Triangulo: clone colocado no carro do P1 (no_carro=1)
+  323s Triangulo: clone mandado sair do carro
+  326s Triangulo: clone mandado sair do carro
+  326s Triangulo: clone mandado sair do carro
+  340s Triangulo: clone mandado sair do carro
+  341s Triangulo: clone mandado sair do carro
+  341s Triangulo: clone mandado sair do carro
+  358s Triangulo: clone mandado sair do carro
+  368s Triangulo: clone mandado sair do carro
+  372s Triangulo: clone mandado sair do carro
+  377s Triangulo: clone mandado sair do carro
+  385s Triangulo: clone mandado sair do carro
+  389s Triangulo: clone mandado sair do carro
+  416s P2 ESPERANDO: crie um clone perto do P1 no Leonida (ou volte ate o clone)
+  418s analogico (0.0, 0.0)  pos (-4361.19, -6912.04, 2.42)  dist_P1 1.5 m  comandos 308
+  418s P2 assumiu um clone perto do P1
+  422s analogico (0.0, 0.0)  pos (-4361.19, -6912.04, 2.42)  dist_P1 1.4 m  comandos 310
+  422s analogico (0.23, -0.97)  pos (-4361.19, -6912.04, 2.42)  dist_P1 1.4 m  comandos 311
+  423s analogico (0.0, 0.0)  pos (-4361.19, -6912.04, 2.42)  dist_P1 1.4 m  comandos 313
+  424s analogico (0.45, -0.86)  pos (-4361.2, -6912.02, 2.42)  dist_P1 1.4 m  comandos 315
+  424s analogico (0.0, 0.0)  pos (-4361.86, -6911.33, 2.42)  dist_P1 2.2 m  comandos 316
+  425s analogico (0.0, 0.0)  pos (-4360.65, -6912.48, 2.42)  dist_P1 1.2 m  comandos 319
+  425s analogico (0.14, -0.99)  pos (-4359.88, -6913.25, 2.43)  dist_P1 1.5 m  comandos 321
+  426s analogico (0.0, 0.0)  pos (-4360.07, -6913.08, 2.42)  dist_P1 1.4 m  comandos 322
+  450s analogico (0.0, 0.0)  pos (-4362.09, -6911.15, 2.43)  dist_P1 2.4 m  comandos 323
+  450s X: clone mandado pular (TASK_JUMP, pulos=36)
+  451s analogico (0.0, 0.0)  pos (-4362.09, -6911.15, 2.43)  dist_P1 2.4 m  comandos 326
+  451s analogico (-0.48, 0.88)  pos (-4362.09, -6911.16, 2.43)  dist_P1 2.4 m  comandos 328
+  452s analogico (0.0, 0.0)  pos (-4362.72, -6911.77, 2.42)  dist_P1 2.1 m  comandos 329
+  452s analogico (0.0, 0.0)  pos (-4364.43, -6913.38, 2.61)  dist_P1 3.0 m  comandos 330
+  452s X: clone mandado pular (TASK_JUMP, pulos=37)
+  453s analogico (1.0, 0.03)  pos (-4365.43, -6914.33, 2.4)  dist_P1 4.1 m  comandos 330
+  453s analogico (0.87, 0.4)  pos (-4365.54, -6914.42, 2.44)  dist_P1 4.2 m  comandos 331
+  454s analogico (0.0, 0.0)  pos (-4364.8, -6913.65, 2.44)  dist_P1 3.4 m  comandos 333
+  456s analogico (0.0, 0.0)  pos (-4362.9, -6911.65, 2.46)  dist_P1 2.4 m  comandos 334
+  456s X: clone mandado pular (TASK_JUMP, pulos=38)
+  456s analogico (0.0, 0.0)  pos (-4362.55, -6910.62, 2.43)  dist_P1 3.1 m  comandos 335
+  456s X: clone mandado pular (TASK_JUMP, pulos=39)
+data: 2026-12-04T18:44:52
+modo: modulo
+alvos_no_menu: {'clone': 1, 'seguranca': 0}
+reserva_tarefas: {'usados': 207, 'capacidade': 2500, 'folga': True}
+ponto_gancho: original
+pagina: {'alcance_rel32': True, 'mapa_confirmado': True, 'executavel': True, 'gravavel': True}
+modulo: instalado
+calibragem: {'tsc_por_s': 1588576880, 'chamadas_por_s': 276.8}
+motivo_fim: pedido_de_parada
+telemetria: {'ligado': 1, 'pedidos_feitos': 0, 'pulos': 39, 'no_carro': 0, 'entradas_carro': 1, 'saidas_carro': 13, 'botoes': '0x00000000', 'travado': 2, 'travado_agora': 0, 'procurando': 0, 'trocas': 4, 'erro': 0, 'erro_texto': 'nenhum', 'escolhido': 0, 'chamadas': 141303, 'tiques': 7093, 'comandos': 335, 'sem_folga': 0, 'ultimo_tsc': 30836965370039, 'analogico': (0.0, 0.0), 'pos': (-4362.55, -6910.62, 2.43), 'destino': (-4365.05, -6913.92), 'vel': 1.0, 'dist_p1_m': 3.1}
+clone_parou_de_obedecer_em_s: [20, 68]
+comandos_testados: []
+resultado: ok
+telemetria_final: {'ligado': 0, 'pedidos_feitos': 0, 'pulos': 39, 'no_carro': 0, 'entradas_carro': 1, 'saidas_carro': 13, 'botoes': '0x00000000', 'travado': 2, 'travado_agora': 0, 'procurando': 0, 'trocas': 4, 'erro': 0, 'erro_texto': 'nenhum', 'escolhido': 0, 'chamadas': 141485, 'tiques': 7093, 'comandos': 335, 'sem_folga': 0, 'ultimo_tsc': 30837976690001, 'analogico': (0.0, 0.0), 'pos': (-4362.55, -6910.62, 2.43), 'destino': (-4365.05, -6913.92), 'vel': 1.0, 'dist_p1_m': 3.1}
+restaurado: True
+Log: [projeto]\logs\modulo_p2_20261204_185256.json

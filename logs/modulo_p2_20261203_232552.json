@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-03T23:24:33",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 218,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1589113907,
+  "chamadas_por_s": 285.9
+ },
+ "motivo_fim": "tempo",
+ "telemetria": {
+  "ligado": 1,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 18630,
+  "tiques": 903,
+  "comandos": 24,
+  "sem_folga": 0,
+  "ultimo_tsc": 792695422790,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4457.49,
+   -7378.04,
+   2.68
+  ],
+  "destino": [
+   -4457.49,
+   -7378.04
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 4.8
+ },
+ "resultado": "ok",
+ "telemetria_final": {
+  "ligado": 0,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 18812,
+  "tiques": 904,
+  "comandos": 24,
+  "sem_folga": 0,
+  "ultimo_tsc": 793706679322,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4457.49,
+   -7378.04,
+   2.68
+  ],
+  "destino": [
+   -4457.49,
+   -7378.04
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 4.8
+ },
+ "restaurado": true
+}

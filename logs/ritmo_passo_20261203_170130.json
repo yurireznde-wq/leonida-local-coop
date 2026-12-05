@@ -1,0 +1,23 @@
+{
+ "data": "2026-12-03T16:59:37",
+ "somente_leitura": true,
+ "versao": 2,
+ "blocos": 500,
+ "conexoes": 6,
+ "fotos_descartadas": 3,
+ "fotos": {
+  "parado": 2,
+  "andando": 2,
+  "correndo": 2,
+  "disparando": 2
+ },
+ "candidatos": [],
+ "total_candidatos": 0,
+ "rumo": {
+  "fotos": 8,
+  "espalhamento_rad": 2.9,
+  "candidatos": [],
+  "total": 0
+ },
+ "resultado": "ok"
+}

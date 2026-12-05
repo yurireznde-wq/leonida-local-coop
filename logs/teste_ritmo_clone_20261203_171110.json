@@ -1,0 +1,13 @@
+{
+ "data": "2026-12-03T17:10:58",
+ "campo": "[ped+0x1cd8]+0xd0",
+ "escrever": true,
+ "escritas": [],
+ "clone": {
+  "endereco": "0x11183a1200",
+  "distancia_p1_m": 1.37
+ },
+ "resultado": "parou",
+ "motivo": "ponteiro do campo [ped+0x1cd8]+0xd0 fora de regiao de dados no clone",
+ "escritas_feitas": 0
+}

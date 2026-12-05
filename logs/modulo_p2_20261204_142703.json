@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-04T14:26:56",
+ "modo": "restaurar",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 193,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "modulo_p2",
+ "versao_antiga": 5,
+ "restaurado": true,
+ "motivo_fim": "restaurado",
+ "resultado": "ok"
+}

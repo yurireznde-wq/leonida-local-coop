@@ -1,0 +1,13 @@
+{
+  "alvo": "PPSA38500",
+  "somente_temporario": true,
+  "duracao_s": 10,
+  "eboot": {
+    "base": "0x400000",
+    "tamanho": "0xe7c8000"
+  },
+  "resultado": "parou",
+  "motivo": "bloco RW zero nao encontrado",
+  "restauracao_got": "ok",
+  "restauracao_cave": "ok"
+}

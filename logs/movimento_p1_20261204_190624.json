@@ -1,0 +1,493 @@
+{
+ "data": "2026-12-04T19:05:38",
+ "somente_leitura": true,
+ "amostras": 805,
+ "faixas_amostras": {
+  "parado": 805,
+  "andando": 0,
+  "correndo": 0
+ },
+ "campos": [
+  {
+   "desl": "0x40",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.025,
+   "medias": {
+    "parado": 0.571,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.555,
+   "max": 0.583
+  },
+  {
+   "desl": "0x44",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.027,
+   "medias": {
+    "parado": -0.821,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.832,
+   "max": -0.812
+  },
+  {
+   "desl": "0x48",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.044,
+   "medias": {
+    "parado": -0.016,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.034,
+   "max": -0.009
+  },
+  {
+   "desl": "0x50",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.026,
+   "medias": {
+    "parado": 0.821,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.812,
+   "max": 0.832
+  },
+  {
+   "desl": "0x54",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.029,
+   "medias": {
+    "parado": 0.571,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.555,
+   "max": 0.583
+  },
+  {
+   "desl": "0x58",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.11,
+   "medias": {
+    "parado": 0.02,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.016,
+   "max": 0.06
+  },
+  {
+   "desl": "0x60",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.127,
+   "medias": {
+    "parado": -0.007,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.033,
+   "max": 0.024
+  },
+  {
+   "desl": "0x64",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.072,
+   "medias": {
+    "parado": -0.025,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.059,
+   "max": -0.002
+  },
+  {
+   "desl": "0x68",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.029,
+   "medias": {
+    "parado": 1.0,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.998,
+   "max": 1.0
+  },
+  {
+   "desl": "0x70",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.072,
+   "medias": {
+    "parado": -17.09,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -31.915,
+   "max": -0.004
+  },
+  {
+   "desl": "0x74",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.158,
+   "medias": {
+    "parado": -15.875,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -31.994,
+   "max": -0.021
+  },
+  {
+   "desl": "0x78",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.155,
+   "medias": {
+    "parado": 4.955,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 4.22,
+   "max": 5.395
+  },
+  {
+   "desl": "0xc8",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.019,
+   "medias": {
+    "parado": 6.532,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 1.487,
+   "max": 7.424
+  },
+  {
+   "desl": "0x134",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.155,
+   "medias": {
+    "parado": 0.518,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -2.016,
+   "max": 2.016
+  },
+  {
+   "desl": "0x140",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.156,
+   "medias": {
+    "parado": -0.128,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -1.0,
+   "max": 0.816
+  },
+  {
+   "desl": "0x144",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.054,
+   "medias": {
+    "parado": 0.637,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.355,
+   "max": 0.981
+  },
+  {
+   "desl": "0x148",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.151,
+   "medias": {
+    "parado": 0.002,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.002,
+   "max": 0.011
+  },
+  {
+   "desl": "0x14c",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.155,
+   "medias": {
+    "parado": 0.215,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.0,
+   "max": 0.579
+  },
+  {
+   "desl": "0x150",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.054,
+   "medias": {
+    "parado": -0.637,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.981,
+   "max": 0.355
+  },
+  {
+   "desl": "0x154",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.156,
+   "medias": {
+    "parado": -0.128,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -1.0,
+   "max": 0.816
+  },
+  {
+   "desl": "0x158",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.17,
+   "medias": {
+    "parado": 0.005,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.0,
+   "max": 0.018
+  },
+  {
+   "desl": "0x15c",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.13,
+   "medias": {
+    "parado": 0.053,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.0,
+   "max": 0.193
+  },
+  {
+   "desl": "0x160",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.184,
+   "medias": {
+    "parado": 0.005,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.0,
+   "max": 0.018
+  },
+  {
+   "desl": "0x164",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.082,
+   "medias": {
+    "parado": 0.001,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -0.001,
+   "max": 0.013
+  },
+  {
+   "desl": "0x168",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.155,
+   "medias": {
+    "parado": 1.0,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 1.0,
+   "max": 1.0
+  },
+  {
+   "desl": "0x16c",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.13,
+   "medias": {
+    "parado": 0.053,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.0,
+   "max": 0.193
+  },
+  {
+   "desl": "0x170",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.033,
+   "medias": {
+    "parado": -8.91,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -31.883,
+   "max": -0.51
+  },
+  {
+   "desl": "0x174",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.197,
+   "medias": {
+    "parado": -18.211,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -31.792,
+   "max": -0.198
+  },
+  {
+   "desl": "0x178",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.044,
+   "medias": {
+    "parado": 9.871,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 3.809,
+   "max": 35.382
+  },
+  {
+   "desl": "0x1c8",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.192,
+   "medias": {
+    "parado": 3.169,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.0,
+   "max": 6.014
+  },
+  {
+   "desl": "0x240",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.032,
+   "medias": {
+    "parado": 0.408,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -1.0,
+   "max": 1.0
+  },
+  {
+   "desl": "0x244",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.13,
+   "medias": {
+    "parado": -0.378,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -1.0,
+   "max": 1.0
+  },
+  {
+   "desl": "0x250",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.13,
+   "medias": {
+    "parado": 0.378,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -1.0,
+   "max": 1.0
+  },
+  {
+   "desl": "0x254",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.032,
+   "medias": {
+    "parado": 0.408,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -1.0,
+   "max": 1.0
+  },
+  {
+   "desl": "0x25c",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.15,
+   "medias": {
+    "parado": 0.092,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.047,
+   "max": 0.115
+  },
+  {
+   "desl": "0x26c",
+   "r_analogico": 0.0,
+   "r_velocidade": 0.15,
+   "medias": {
+    "parado": 0.092,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.047,
+   "max": 0.115
+  },
+  {
+   "desl": "0x270",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.005,
+   "medias": {
+    "parado": -17.865,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -31.99,
+   "max": -0.071
+  },
+  {
+   "desl": "0x274",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.027,
+   "medias": {
+    "parado": -15.816,
+    "andando": null,
+    "correndo": null
+   },
+   "min": -31.982,
+   "max": -0.16
+  },
+  {
+   "desl": "0x278",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.024,
+   "medias": {
+    "parado": 41.112,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 11.631,
+   "max": 80.758
+  },
+  {
+   "desl": "0x2c8",
+   "r_analogico": 0.0,
+   "r_velocidade": -0.031,
+   "medias": {
+    "parado": 1.279,
+    "andando": null,
+    "correndo": null
+   },
+   "min": 0.0,
+   "max": 7.007
+  }
+ ],
+ "resultado": "ok"
+}

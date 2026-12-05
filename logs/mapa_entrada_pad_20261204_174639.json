@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-04T17:45:37",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "alvos": {
+  "0x5812180": {
+   "referencias": 0,
+   "itens": []
+  },
+  "0x5811b90": {
+   "referencias": 0,
+   "itens": []
+  }
+ },
+ "falhas_na_varredura": 0,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

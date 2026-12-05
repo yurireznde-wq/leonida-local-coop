@@ -1,0 +1,22 @@
+{
+ "data": "2026-12-03T19:04:34",
+ "escrever": true,
+ "escritas": [
+  {
+   "tipo": "trocar",
+   "confirmada": true
+  },
+  {
+   "tipo": "voltar",
+   "confirmada": true
+  }
+ ],
+ "valor_original": 0,
+ "restauracao": "restaurado",
+ "amostras": 40,
+ "indice_se_manteve": true,
+ "jogador0_inteiros_max_abs": 0,
+ "jogador1_inteiros_max_abs": 128,
+ "p1_deslocamento_max_m": 0.0,
+ "resultado": "concluido"
+}

@@ -1,0 +1,7 @@
+{
+ "data": "2026-12-03T21:40:46",
+ "segundos": 60.0,
+ "resultado": "parou",
+ "motivo": "TimeoutError: timed out",
+ "por_comando": {}
+}

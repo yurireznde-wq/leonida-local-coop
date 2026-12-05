@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-03T21:54:57",
+ "etapa": "fim",
+ "reg_instalar_threads": 59,
+ "registro_instalado": true,
+ "reg_instalar_tentativas": 1,
+ "reg_restaurar_threads": 59,
+ "registro_restaurado": true,
+ "reg_restaurar_tentativas": 1,
+ "handles_vistos": 24,
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "p1": [
+  -2313.35,
+  -5550.67,
+  3.02
+ ],
+ "personagens": [],
+ "formas_testadas": 24,
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1,
+ "resultado": "ok"
+}

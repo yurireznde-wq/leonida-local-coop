@@ -1,0 +1,649 @@
+{
+ "data": "2026-12-04T16:34:23",
+ "somente_leitura": true,
+ "bytes_planejados": 69615616,
+ "blocos": 8498,
+ "blocos_omitidos": 0,
+ "primeiros_blocos_omitidos_rva": [],
+ "mapas_de_dados_incluidos": 3,
+ "blocos_lidos": 8498,
+ "falhas": 0,
+ "ped_estavel": true,
+ "controle_positivo": true,
+ "total_achados": 82,
+ "primeiros": [
+  {
+   "origem_rva": "0xdcda070",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xdcdbcb0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xae76d70",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xae8cb20",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xaf8da88",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xaf93f80",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb01e600",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f0908",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9178",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9450",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9680",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9878",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9a70",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9bc0",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9c30",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9c68",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9db8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9e60",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0f9f40",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa058",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa090",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa138",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa1a8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa3a0",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa560",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa608",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa720",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fa838",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0faa68",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fab10",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fad40",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0faf00",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fafa8",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fb018",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fb210",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fb4e8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fb5c8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fb6e0",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fb9b8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fbcc8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fbd70",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fbec0",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fc0f0",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fc518",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fc630",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb0fecb8",
+   "alvo": "P1",
+   "deslocamento": "0xf00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114200",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114240",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114280",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb1142c0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114300",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114340",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114380",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb1143c0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114400",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114440",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114478",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb1144c0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114500",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xb114540",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc16c6c8",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc186ea0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": 32,
+     "alvo": "P1",
+     "dentro": "0xd00"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xc186ec0",
+   "alvo": "P1",
+   "deslocamento": "0xd00",
+   "vizinhos": [
+    {
+     "deslocamento": -32,
+     "alvo": "P1",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xc19c880",
+   "alvo": "P1",
+   "deslocamento": "0xd00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc1b55c0",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc1d4b60",
+   "alvo": "P1",
+   "deslocamento": "0xb00",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc359570",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc3595a0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc3b1608",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc3f8480",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xc5743e0",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xcd5b4b8",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xd78c208",
+   "alvo": "P1",
+   "deslocamento": "0x0",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xd7b55f8",
+   "alvo": "controle0",
+   "deslocamento": "0x8",
+   "vizinhos": []
+  },
+  {
+   "origem_rva": "0xe064d48",
+   "alvo": "controle0",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": 8,
+     "alvo": "controle1",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 16,
+     "alvo": "controle2",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 24,
+     "alvo": "controle3",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe064d50",
+   "alvo": "controle1",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": -8,
+     "alvo": "controle0",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 8,
+     "alvo": "controle2",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 16,
+     "alvo": "controle3",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe064d58",
+   "alvo": "controle2",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": -16,
+     "alvo": "controle0",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": -8,
+     "alvo": "controle1",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 8,
+     "alvo": "controle3",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe064d60",
+   "alvo": "controle3",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": -24,
+     "alvo": "controle0",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": -16,
+     "alvo": "controle1",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": -8,
+     "alvo": "controle2",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe63afb0",
+   "alvo": "controle0",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": 8,
+     "alvo": "controle1",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 16,
+     "alvo": "controle2",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 24,
+     "alvo": "controle3",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe63afb8",
+   "alvo": "controle1",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": -8,
+     "alvo": "controle0",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 8,
+     "alvo": "controle2",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 16,
+     "alvo": "controle3",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe63afc0",
+   "alvo": "controle2",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": -16,
+     "alvo": "controle0",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": -8,
+     "alvo": "controle1",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": 8,
+     "alvo": "controle3",
+     "dentro": "0x0"
+    }
+   ]
+  },
+  {
+   "origem_rva": "0xe63afc8",
+   "alvo": "controle3",
+   "deslocamento": "0x0",
+   "vizinhos": [
+    {
+     "deslocamento": -24,
+     "alvo": "controle0",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": -16,
+     "alvo": "controle1",
+     "dentro": "0x0"
+    },
+    {
+     "deslocamento": -8,
+     "alvo": "controle2",
+     "dentro": "0x0"
+    }
+   ]
+  }
+ ],
+ "resultado": "ok"
+}

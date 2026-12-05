@@ -1,0 +1,10 @@
+{
+ "data": "2026-12-03T20:17:16",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "codigo_rva": "0xf9541e",
+ "bytes": 192,
+ "instrucoes": 34,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

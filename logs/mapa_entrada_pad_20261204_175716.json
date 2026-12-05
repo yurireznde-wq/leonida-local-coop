@@ -1,0 +1,160 @@
+{
+ "data": "2026-12-04T17:56:16",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "alvos": {
+  "0xc373810": {
+   "referencias": 10,
+   "itens": [
+    {
+     "rva": "0x8b7e66",
+     "instrucao": "lea",
+     "funcao_rva": "0x8b7b20"
+    },
+    {
+     "rva": "0x8b8475",
+     "instrucao": "lea",
+     "funcao_rva": "0x8b8430"
+    },
+    {
+     "rva": "0x470c2c1",
+     "instrucao": "lea",
+     "funcao_rva": "0x470c1f0"
+    },
+    {
+     "rva": "0x470c9c1",
+     "instrucao": "lea",
+     "funcao_rva": "0x470c980"
+    },
+    {
+     "rva": "0x470d2f6",
+     "instrucao": "lea",
+     "funcao_rva": "0x470d280"
+    },
+    {
+     "rva": "0x49de5c4",
+     "instrucao": "lea",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x49deb67",
+     "instrucao": "lea",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x50b2599",
+     "instrucao": "lea",
+     "funcao_rva": "0x50b1960"
+    },
+    {
+     "rva": "0x50b2efe",
+     "instrucao": "lea",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x6f4c406",
+     "instrucao": "lea",
+     "funcao_rva": "0x6f4c2d0"
+    }
+   ]
+  },
+  "0xaae8fc0": {
+   "referencias": 18,
+   "itens": [
+    {
+     "rva": "0x8b84a5",
+     "instrucao": "cmp",
+     "funcao_rva": "0x8b8430"
+    },
+    {
+     "rva": "0x8b8843",
+     "instrucao": "mov",
+     "funcao_rva": "0x8b8430"
+    },
+    {
+     "rva": "0x28e4b91",
+     "instrucao": "mov",
+     "funcao_rva": "0x28e4b10"
+    },
+    {
+     "rva": "0x470c2aa",
+     "instrucao": "mov",
+     "funcao_rva": "0x470c1f0"
+    },
+    {
+     "rva": "0x470c98a",
+     "instrucao": "movsxd",
+     "funcao_rva": "0x470c980"
+    },
+    {
+     "rva": "0x470d2de",
+     "instrucao": "movsxd",
+     "funcao_rva": "0x470d280"
+    },
+    {
+     "rva": "0x470d496",
+     "instrucao": "mov",
+     "funcao_rva": "0x470d280"
+    },
+    {
+     "rva": "0x470d4cf",
+     "instrucao": "mov",
+     "funcao_rva": "0x470d280"
+    },
+    {
+     "rva": "0x49de5ae",
+     "instrucao": "mov",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x49deb51",
+     "instrucao": "mov",
+     "funcao_rva": null
+    },
+    {
+     "rva": "0x6f52cd9",
+     "instrucao": "mov",
+     "funcao_rva": "0x6f525f0"
+    },
+    {
+     "rva": "0x6f54010",
+     "instrucao": "cmp",
+     "funcao_rva": "0x6f53e90"
+    },
+    {
+     "rva": "0x6f54063",
+     "instrucao": "cmp",
+     "funcao_rva": "0x6f53e90"
+    },
+    {
+     "rva": "0x6f5409a",
+     "instrucao": "mov",
+     "funcao_rva": "0x6f54080"
+    },
+    {
+     "rva": "0x6f545a4",
+     "instrucao": "mov",
+     "funcao_rva": "0x6f54410"
+    },
+    {
+     "rva": "0x82d7104",
+     "instrucao": "cmp",
+     "funcao_rva": "0x82d7000"
+    },
+    {
+     "rva": "0x82d7121",
+     "instrucao": "mov",
+     "funcao_rva": "0x82d7000"
+    },
+    {
+     "rva": "0x82d715e",
+     "instrucao": "mov",
+     "funcao_rva": "0x82d7000"
+    }
+   ]
+  }
+ },
+ "falhas_na_varredura": 0,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

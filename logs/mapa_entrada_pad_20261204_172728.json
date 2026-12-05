@@ -1,0 +1,40 @@
+{
+ "data": "2026-12-04T17:21:48",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "padrao": "89 ?? D0 1B 00 00",
+ "falhas_de_leitura": 0,
+ "achados": 7,
+ "itens": [
+  {
+   "rva": "0x13bb290",
+   "funcao_rva": null
+  },
+  {
+   "rva": "0x2b56353",
+   "funcao_rva": "0x2b55bf0"
+  },
+  {
+   "rva": "0x36f3cb9",
+   "funcao_rva": "0x36f39f0"
+  },
+  {
+   "rva": "0x3dc2d73",
+   "funcao_rva": "0x3dc2280"
+  },
+  {
+   "rva": "0x40fd32b",
+   "funcao_rva": null
+  },
+  {
+   "rva": "0x40ff2d9",
+   "funcao_rva": null
+  },
+  {
+   "rva": "0x70ec702",
+   "funcao_rva": null
+  }
+ ],
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

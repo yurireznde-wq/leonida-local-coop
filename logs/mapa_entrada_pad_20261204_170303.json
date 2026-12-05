@@ -1,0 +1,6 @@
+{
+ "data": "2026-12-04T17:03:01",
+ "somente_leitura": true,
+ "resultado": "parou",
+ "motivo": "RVA 0x75C5760 nao e o desvio curto do GOT do controle; nada varrido"
+}

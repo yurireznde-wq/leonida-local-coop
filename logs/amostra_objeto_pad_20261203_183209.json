@@ -1,0 +1,6 @@
+{
+ "data": "2026-12-03T18:32:08",
+ "somente_leitura": true,
+ "resultado": "parou",
+ "motivo": "o handle em +0x5B0 vale 50923520: este nao parece o objeto do controle; nada amostrado"
+}

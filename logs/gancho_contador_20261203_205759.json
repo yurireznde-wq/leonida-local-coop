@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-03T20:57:47",
+ "modo": "ciclo",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "trampolim_ok": true,
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "contador": [
+  10714,
+  20414,
+  30257,
+  40407,
+  49782,
+  59281,
+  69013,
+  79122,
+  88631,
+  98364
+ ],
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1,
+ "contador_final": 98890,
+ "resultado": "ok"
+}

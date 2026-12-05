@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-04T18:53:03",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 223,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1582219151,
+  "chamadas_por_s": 275.3
+ },
+ "motivo_fim": "modulo_desligou: nenhum",
+ "telemetria": {
+  "ligado": 0,
+  "pedidos_feitos": 0,
+  "pulos": 0,
+  "no_carro": 0,
+  "entradas_carro": 0,
+  "saidas_carro": 0,
+  "botoes": "0x00000000",
+  "travado": 0,
+  "travado_agora": 0,
+  "procurando": 0,
+  "trocas": 0,
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 0,
+  "tiques": 0,
+  "comandos": 0,
+  "sem_folga": 0,
+  "ultimo_tsc": 0,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "destino": [
+   0.0,
+   0.0
+  ],
+  "vel": 0.0,
+  "dist_p1_m": 0.0
+ },
+ "clone_parou_de_obedecer_em_s": [],
+ "comandos_testados": [],
+ "resultado": "parou",
+ "aviso_desligar": "escrita nao confirmada (0xF0000001)",
+ "ATENCAO": "gancho do modulo pode estar ativo (escrita nao confirmada (0xF0000001)): rodar de novo ou fechar o jogo"
+}

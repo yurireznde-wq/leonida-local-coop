@@ -1,0 +1,55 @@
+{
+ "data": "2026-12-03T21:16:13",
+ "candidato": "0x6d48160",
+ "dx": 3.0,
+ "dy": 0.0,
+ "velocidade": 1.0,
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "antes": [
+  -2309.12,
+  -5551.25,
+  3.05
+ ],
+ "destino": [
+  -2306.12,
+  -5551.25,
+  3.05
+ ],
+ "comando_executado": true,
+ "depois": [
+  [
+   -2309.12,
+   -5551.25,
+   3.05
+  ],
+  [
+   -2309.12,
+   -5551.25,
+   3.05
+  ],
+  [
+   -2309.12,
+   -5551.25,
+   3.05
+  ],
+  [
+   -2309.12,
+   -5551.25,
+   3.05
+  ]
+ ],
+ "andou_m": 0.0,
+ "falta_ate_destino_m": 3.0,
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1,
+ "resultado": "ok"
+}

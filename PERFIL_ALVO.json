@@ -1,0 +1,65 @@
+{
+  "project": "Leonida Local Coop",
+  "titleId": "PPSA38500",
+  "contentVersion": "01.002.001",
+  "evidence": {
+    "method": "leitura FTP de metadados, sem alterar arquivos",
+    "paths": [
+      "/user/appmeta/PPSA38500/param.json",
+      "/system_data/priv/appmeta/PPSA38500/param.json"
+    ],
+    "observedOn": "2026-12-02"
+  },
+  "firmware": {
+    "reportedByUser": "13.60",
+    "verifiedFromConsoleSystemSettings": false
+  },
+  "coopIntegration": {
+    "secondController": "dualsense2_on_pc_usb_drives_clone_2026-12-03_user_validated",
+    "secondCharacter": "menu_clone_slides_with_dualsense2_via_pc_bridge_2026-12-03_user_validated_no_walk_animation",
+    "sharedCamera": "not_tested",
+    "splitScreen": "not_tested",
+    "clonePositionSource": "[[ped+0x38]+0x20]+0xc0 (z about 1.03 m below ped+0x70), write test and user visual 2026-12-03"
+  },
+  "controllerProbe": {
+    "pcSimulation": "passed_2026-12-03",
+    "ps5Build": "built_2026-12-03_static_verified",
+    "latestBuildSha256": "40b487e7f44d1c13e40e9cc8dd5a732b530bed9d471c71a71496768e3292185b",
+    "firstLoad": "failed_unresolved_symbol_no_input_log",
+    "consoleCurrentStatus": "user_reports_game_responsive_after_clone_removal_2026-12-03",
+    "physicalPads": "two_users_independent_events_recorded_2026-12-03"
+  },
+  "gtaVAddressesReusable": false,
+  "entradaEScripts": {
+    "observedOn": "2026-12-03",
+    "nota": "RVAs relativos a base da imagem (soma da base 0x400000 no console). Tudo lido, nada do codigo do jogo alterado; unica escrita: indice global, 4 bytes, revertida.",
+    "objetosDeControle": {
+      "rvaBase": "0xE063630", "passo": "0x5C0", "quantidade": 4,
+      "analogicoEsquerdo": "+0x38/+0x3C floats de -1 a 1 (copia em +0x43C/+0x440)",
+      "analogicoDireito": "+0x40/+0x44 (hipotese: valeu 0 sem mexer)",
+      "botoes": "+0x30 (quadro anterior em +0x34)",
+      "handleDoControle": "+0x5B0",
+      "status": "testado ao vivo: controle 0 = DualSense 1; controle 1 = DualSense 2 (usuario mexeu so nele). Botoes e gatilhos nao testados."
+    },
+    "objetosDeJogador": {
+      "rvaBase": "0xC373810", "passo": "0x338", "quantidade": 4,
+      "indiceDoControle": "+0x250",
+      "inteirosDoAnalogico": "+0x254..+0x260, de -128 a 127, para cima e negativo",
+      "preenchidoPor": "funcao 0x8B8C80, para os jogadores 0 e 1 todo quadro",
+      "leitorFora": "so o jogador 0 (RIP 0x49DE5DD e 0x49DE64A); nenhum leitor do jogador 1 em 8 s",
+      "status": "testado: objeto achado pelo registrador rbx no RIP 0x8B8D59; um palpite anterior em 0xE064D68 estava errado"
+    },
+    "indiceGlobalDoJogador": {
+      "rva": "0xAAE8FC0",
+      "valorAoVivo": 0,
+      "status": "REFUTADO para movimento: escrever 1 por 12 s (revertido, confirmado) nao fez o P1 obedecer ao DualSense 2; usuario: nao obedeceu"
+    },
+    "chamadaDeComandosDosScripts": {
+      "rvaDaChamada": "0xF954D4 (call r12)",
+      "rvaDeRetorno": "0xF954D7",
+      "estruturaDeChamada": "rdi, montada na pilha antes da chamada",
+      "status": "interpretacao a partir da listagem e de 4 eventos do vigia de execucao; thread unica observada; 14 de 19 retornos cairam na regiao do Leonida Menu (0x92_00...), ainda nao conferido se o menu desviou este ponto"
+    },
+    "naoExisteSegundoCerebro": "testado em 8 s: nenhum leitor dos inteiros do jogador 1"
+  }
+}

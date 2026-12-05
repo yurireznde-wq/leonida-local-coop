@@ -1,0 +1,6 @@
+{
+ "data": "2026-12-04T16:28:01",
+ "somente_leitura": true,
+ "resultado": "parou",
+ "motivo": "TimeoutError: timed out"
+}

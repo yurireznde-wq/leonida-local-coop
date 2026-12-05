@@ -1,0 +1,82 @@
+{
+ "data": "2026-12-03T23:34:40",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 245,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1591408437,
+  "chamadas_por_s": 307.2
+ },
+ "motivo_fim": "pedido_de_parada",
+ "telemetria": {
+  "ligado": 1,
+  "botoes": "0x00000000",
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 107677,
+  "tiques": 4388,
+  "comandos": 453,
+  "sem_folga": 0,
+  "ultimo_tsc": 2130668902057,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4455.51,
+   -7371.9,
+   2.56
+  ],
+  "destino": [
+   -4455.51,
+   -7371.9
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 1.5
+ },
+ "resultado": "parou",
+ "telemetria_final": {
+  "ligado": 0,
+  "botoes": "0x00000000",
+  "erro": 0,
+  "erro_texto": "nenhum",
+  "escolhido": 0,
+  "chamadas": 107893,
+  "tiques": 4389,
+  "comandos": 453,
+  "sem_folga": 0,
+  "ultimo_tsc": 2131787645513,
+  "analogico": [
+   0.0,
+   0.0
+  ],
+  "pos": [
+   -4455.51,
+   -7371.9,
+   2.56
+  ],
+  "destino": [
+   -4455.51,
+   -7371.9
+  ],
+  "vel": 1.0,
+  "dist_p1_m": 1.5
+ },
+ "restaurado": true
+}

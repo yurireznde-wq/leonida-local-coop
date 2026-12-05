@@ -1,0 +1,305 @@
+{
+ "data": "2026-12-03T18:57:58",
+ "base": "0x400000",
+ "objeto_rva": "0xc373810",
+ "campos": [
+  "0x254",
+  "0x258",
+  "0x58c",
+  "0x590"
+ ],
+ "eventos": 200,
+ "resumo": [
+  {
+   "rip_rva": "0x49de5dd",
+   "vezes": 40,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador0+0x254",
+   "tipo": "le",
+   "instrucao": "vcvtsi2ss",
+   "regs": {
+    "rdi": [
+     "0x1121b3fe00",
+     "0x1121b9e080"
+    ],
+    "rsi": [
+     "0x0"
+    ],
+    "rbx": [
+     "RVA 0xDD7A408"
+    ],
+    "r12": [
+     "0x1151733698",
+     "0x1151736718"
+    ],
+    "r13": [
+     "0x1ffff"
+    ],
+    "r14": [
+     "0x115156d8b0",
+     "0x115157f710"
+    ],
+    "r15": [
+     "RVA 0x60001",
+     "0x1f060198"
+    ]
+   },
+   "funcao_rva": null
+  },
+  {
+   "rip_rva": "0x49de64a",
+   "vezes": 40,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador0+0x258",
+   "tipo": "le",
+   "instrucao": "vcvtsi2ss",
+   "regs": {
+    "rdi": [
+     "0x1121b3fe00",
+     "0x1121b9e080"
+    ],
+    "rsi": [
+     "RVA 0xDD7A700",
+     "RVA 0xDD9E700"
+    ],
+    "rbx": [
+     "RVA 0xDD7A408"
+    ],
+    "r12": [
+     "0x1151733698",
+     "0x1151736718"
+    ],
+    "r13": [
+     "0x1ffff"
+    ],
+    "r14": [
+     "0x115156d8b0",
+     "0x115157f710"
+    ],
+    "r15": [
+     "RVA 0x60001",
+     "0x1f060198"
+    ]
+   },
+   "funcao_rva": null
+  },
+  {
+   "rip_rva": "0x8b8cab",
+   "vezes": 20,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador0+0x254",
+   "tipo": "le",
+   "instrucao": "vmovdqu",
+   "regs": {
+    "rdi": [
+     "RVA 0xC373810"
+    ],
+    "rsi": [
+     "0x1"
+    ],
+    "rbx": [
+     "RVA 0xC373810"
+    ],
+    "r12": [
+     "0x8000751d0"
+    ],
+    "r13": [
+     "0x10169631b0"
+    ],
+    "r14": [
+     "0x1016963218"
+    ],
+    "r15": [
+     "0x0"
+    ]
+   },
+   "funcao_rva": "0x8b8c80"
+  },
+  {
+   "rip_rva": "0x8b8d91",
+   "vezes": 20,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador0+0x254",
+   "tipo": "escreve",
+   "instrucao": "mov",
+   "regs": {
+    "rdi": [
+     "RVA 0xC373810"
+    ],
+    "rsi": [
+     "0x1"
+    ],
+    "rbx": [
+     "RVA 0xC373810"
+    ],
+    "r12": [
+     "0x8000751d0"
+    ],
+    "r13": [
+     "RVA 0xE064D48"
+    ],
+    "r14": [
+     "RVA 0xE063630"
+    ],
+    "r15": [
+     "0x0"
+    ]
+   },
+   "funcao_rva": "0x8b8c80"
+  },
+  {
+   "rip_rva": "0x8b8dd3",
+   "vezes": 20,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador0+0x258",
+   "tipo": "escreve",
+   "instrucao": "mov",
+   "regs": {
+    "rdi": [
+     "RVA 0xC373810"
+    ],
+    "rsi": [
+     "0x1"
+    ],
+    "rbx": [
+     "RVA 0xC373810"
+    ],
+    "r12": [
+     "0x8000751d0"
+    ],
+    "r13": [
+     "RVA 0xE064D48"
+    ],
+    "r14": [
+     "RVA 0xE063630"
+    ],
+    "r15": [
+     "0x0"
+    ]
+   },
+   "funcao_rva": "0x8b8c80"
+  },
+  {
+   "rip_rva": "0x8b8cab",
+   "vezes": 20,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador1+0x254",
+   "tipo": "le",
+   "instrucao": "vmovdqu",
+   "regs": {
+    "rdi": [
+     "RVA 0xC373B48"
+    ],
+    "rsi": [
+     "0x0"
+    ],
+    "rbx": [
+     "RVA 0xC373B48"
+    ],
+    "r12": [
+     "0x8000751d0"
+    ],
+    "r13": [
+     "0x10169631b0"
+    ],
+    "r14": [
+     "0x1016963218"
+    ],
+    "r15": [
+     "0x0"
+    ]
+   },
+   "funcao_rva": "0x8b8c80"
+  },
+  {
+   "rip_rva": "0x8b8d91",
+   "vezes": 20,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador1+0x254",
+   "tipo": "escreve",
+   "instrucao": "mov",
+   "regs": {
+    "rdi": [
+     "RVA 0xC373B48"
+    ],
+    "rsi": [
+     "0x0"
+    ],
+    "rbx": [
+     "RVA 0xC373B48"
+    ],
+    "r12": [
+     "0x8000751d0"
+    ],
+    "r13": [
+     "RVA 0xE064D48"
+    ],
+    "r14": [
+     "RVA 0xE063BF0"
+    ],
+    "r15": [
+     "0x0"
+    ]
+   },
+   "funcao_rva": "0x8b8c80"
+  },
+  {
+   "rip_rva": "0x8b8dd3",
+   "vezes": 20,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "acesso": "jogador1+0x258",
+   "tipo": "escreve",
+   "instrucao": "mov",
+   "regs": {
+    "rdi": [
+     "RVA 0xC373B48"
+    ],
+    "rsi": [
+     "0x0"
+    ],
+    "rbx": [
+     "RVA 0xC373B48"
+    ],
+    "r12": [
+     "0x8000751d0"
+    ],
+    "r13": [
+     "RVA 0xE064D48"
+    ],
+    "r14": [
+     "RVA 0xE063BF0"
+    ],
+    "r15": [
+     "0x0"
+    ]
+   },
+   "funcao_rva": "0x8b8c80"
+  }
+ ],
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

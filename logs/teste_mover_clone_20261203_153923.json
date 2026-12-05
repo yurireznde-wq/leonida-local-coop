@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-03T15:39:19",
+ "escrever": false,
+ "deslocamento_m": 1.0,
+ "escritas": [],
+ "p1_antes": [
+  -26.412,
+  -6.902,
+  10.404
+ ],
+ "candidatos_20m": 103,
+ "clone": {
+  "endereco": "0x111838d900",
+  "distancia_p1_m": 1.47
+ },
+ "planejado": {
+  "original": [
+   -26.308,
+   -5.436,
+   10.404
+  ],
+  "alvo": [
+   -25.308,
+   -5.436,
+   10.404
+  ]
+ },
+ "resultado": "ensaio_sem_escrita"
+}

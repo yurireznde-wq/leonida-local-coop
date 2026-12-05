@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-04T14:03:30",
+ "modo": "modulo",
+ "alvos_no_menu": {
+  "clone": 1,
+  "seguranca": 0
+ },
+ "reserva_tarefas": {
+  "usados": 304,
+  "capacidade": 2500,
+  "folga": true
+ },
+ "ponto_gancho": "original",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "modulo": "instalado",
+ "calibragem": {
+  "tsc_por_s": 1614320786,
+  "chamadas_por_s": 425.3
+ },
+ "resultado": "parou",
+ "motivo": "TimeoutError: timed out",
+ "aviso_desligar": "escrita nao confirmada (0x4F4F434C)",
+ "ATENCAO": "gancho do modulo pode estar ativo (PS5 recusou a escrita; nada enviado): rodar de novo ou fechar o jogo"
+}

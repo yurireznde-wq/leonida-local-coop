@@ -1,0 +1,667 @@
+{
+ "data": "2026-12-03T17:03:12",
+ "somente_leitura": true,
+ "versao": 2,
+ "blocos": 500,
+ "conexoes": 6,
+ "fotos_meta": {
+  "parado": [
+   {
+    "v": 0.0,
+    "t": 3.3
+   },
+   {
+    "v": 0.0,
+    "t": 7.1
+   }
+  ],
+  "andando": [
+   {
+    "v": 1.77,
+    "t": 19.9
+   },
+   {
+    "v": 1.42,
+    "t": 26.6
+   }
+  ],
+  "disparando": [
+   {
+    "v": 5.57,
+    "t": 55.6
+   }
+  ]
+ },
+ "fotos_descartadas": 3,
+ "fotos": {
+  "parado": 2,
+  "andando": 2,
+  "correndo": 0,
+  "disparando": 1
+ },
+ "candidatos": [],
+ "total_candidatos": 0,
+ "rumo": {
+  "fotos": 5,
+  "espalhamento_rad": 1.07,
+  "candidatos": [],
+  "total": 0
+ },
+ "monotono": {
+  "candidatos": [],
+  "motivo": "faltam classes"
+ },
+ "rumo_largo": {
+  "candidatos": [
+   {
+    "caminho": "ped+0x44",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "ped+0x50",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "ped+0x74",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.53
+   },
+   {
+    "caminho": "ped+0xe40",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.28
+   },
+   {
+    "caminho": "ped+0xe4c",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.03
+   },
+   {
+    "caminho": "ped+0xe54",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.28
+   },
+   {
+    "caminho": "ped+0xe70",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -2.3
+   },
+   {
+    "caminho": "ped+0xe78",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 1.48
+   },
+   {
+    "caminho": "ped+0xf40",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.35
+   },
+   {
+    "caminho": "ped+0xf4c",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -1.05
+   },
+   {
+    "caminho": "ped+0xf54",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.35
+   },
+   {
+    "caminho": "ped+0x1174",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.76
+   },
+   {
+    "caminho": "ped+0x1a44",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.39
+   },
+   {
+    "caminho": "ped+0x1a50",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.39
+   },
+   {
+    "caminho": "ped+0x1a74",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 2.67
+   },
+   {
+    "caminho": "ped+0x1b4c",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.04
+   },
+   {
+    "caminho": "ped+0x1b78",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -2.68
+   },
+   {
+    "caminho": "ped+0x1c44",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.46
+   },
+   {
+    "caminho": "ped+0x1c50",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.46
+   },
+   {
+    "caminho": "ped+0x1dc8",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.06
+   },
+   {
+    "caminho": "ped+0x1e44",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.21
+   },
+   {
+    "caminho": "ped+0x1e50",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.21
+   },
+   {
+    "caminho": "ped+0x2040",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.22
+   },
+   {
+    "caminho": "ped+0x2054",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.22
+   },
+   {
+    "caminho": "ped+0x2144",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -1.04
+   },
+   {
+    "caminho": "ped+0x2150",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.04
+   },
+   {
+    "caminho": "ped+0x26c8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.04
+   },
+   {
+    "caminho": "ped+0x2cc8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.03
+   },
+   {
+    "caminho": "[ped+0x28]+0x164",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "[ped+0x28]+0x170",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "[ped+0x28]+0x194",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.53
+   },
+   {
+    "caminho": "[ped+0x28]+0x1e4",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "[ped+0x28]+0x1f0",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "[ped+0x28]+0x214",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.53
+   },
+   {
+    "caminho": "[ped+0x28]+0xc68",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.34
+   },
+   {
+    "caminho": "[ped+0x28]+0xce8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.34
+   },
+   {
+    "caminho": "[ped+0x38]+0x54",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "[ped+0x38]+0x60",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.15
+   },
+   {
+    "caminho": "[ped+0x38]+0x84",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.53
+   },
+   {
+    "caminho": "[ped+0x38]+0x1d4",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 0.08
+   },
+   {
+    "caminho": "[ped+0x38]+0x1e8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.71
+   },
+   {
+    "caminho": "[ped+0x38]+0x724",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -1.3
+   },
+   {
+    "caminho": "[ped+0x38]+0x73c",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -1.04
+   },
+   {
+    "caminho": "[ped+0x38]+0xc54",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.03
+   },
+   {
+    "caminho": "[ped+0x38]+0xc58",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.02
+   },
+   {
+    "caminho": "[ped+0x38]+0xc68",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.06
+   },
+   {
+    "caminho": "[ped+0x38]+0xc74",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.36
+   },
+   {
+    "caminho": "[ped+0xf0]+0x224",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.72
+   },
+   {
+    "caminho": "[ped+0xf0]+0x524",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 1.59
+   },
+   {
+    "caminho": "[ped+0xf0]+0xa08",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 2.6
+   },
+   {
+    "caminho": "[ped+0x1d8]+0xd0",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.28
+   },
+   {
+    "caminho": "[ped+0x1f0]+0x108",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.94
+   },
+   {
+    "caminho": "[ped+0x1f0]+0x568",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -3.07
+   },
+   {
+    "caminho": "[ped+0x1f0]+0x624",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -0.21
+   },
+   {
+    "caminho": "[ped+0x1f0]+0x624",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.31
+   },
+   {
+    "caminho": "[ped+0x228]+0xc3c",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.99
+   },
+   {
+    "caminho": "[ped+0x228]+0xcbc",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.99
+   },
+   {
+    "caminho": "[ped+0x238]+0xa8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.14
+   },
+   {
+    "caminho": "[ped+0x238]+0xac",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.09
+   },
+   {
+    "caminho": "[ped+0x238]+0xb20",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.32
+   },
+   {
+    "caminho": "[ped+0x238]+0xb2c",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -1.01
+   },
+   {
+    "caminho": "[ped+0x2d8]+0x508",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.05
+   },
+   {
+    "caminho": "[ped+0x528]+0x190",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.39
+   },
+   {
+    "caminho": "[ped+0x528]+0x210",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.4
+   },
+   {
+    "caminho": "[ped+0x528]+0xc60",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.16
+   },
+   {
+    "caminho": "[ped+0x528]+0xce0",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.16
+   },
+   {
+    "caminho": "[ped+0x5f0]+0x284",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.61
+   },
+   {
+    "caminho": "[ped+0x5f0]+0x284",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -1.3
+   },
+   {
+    "caminho": "[ped+0x738]+0x490",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.81
+   },
+   {
+    "caminho": "[ped+0x738]+0x49c",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -1.0
+   },
+   {
+    "caminho": "[ped+0x738]+0x9c8",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 2.31
+   },
+   {
+    "caminho": "[ped+0x738]+0x9d0",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.31
+   },
+   {
+    "caminho": "[ped+0x738]+0x9d8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.12
+   },
+   {
+    "caminho": "[ped+0x738]+0x9dc",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -2.12
+   },
+   {
+    "caminho": "[ped+0x7f0]+0xce4",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 1.52
+   },
+   {
+    "caminho": "[ped+0x7f0]+0xce4",
+    "unidade": "graus",
+    "sinal": 1,
+    "constante_rad": -0.73
+   },
+   {
+    "caminho": "[ped+0x8f0]+0x7a8",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 3.1
+   },
+   {
+    "caminho": "[ped+0x8f0]+0x944",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.05
+   },
+   {
+    "caminho": "[ped+0x8f0]+0x948",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 1.98
+   },
+   {
+    "caminho": "[ped+0x8f0]+0xda8",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 1.47
+   },
+   {
+    "caminho": "[ped+0x8f0]+0xfc8",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.94
+   },
+   {
+    "caminho": "[ped+0x9f0]+0x348",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 1.75
+   },
+   {
+    "caminho": "[ped+0xa38]+0x348",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.02
+   },
+   {
+    "caminho": "[ped+0xa38]+0x34c",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -2.04
+   },
+   {
+    "caminho": "[ped+0xa38]+0x880",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -1.54
+   },
+   {
+    "caminho": "[ped+0xa38]+0x88c",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": 2.78
+   },
+   {
+    "caminho": "[ped+0xa38]+0xad4",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.03
+   },
+   {
+    "caminho": "[ped+0xa38]+0xae0",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -1.03
+   },
+   {
+    "caminho": "[ped+0xad8]+0x940",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -1.05
+   },
+   {
+    "caminho": "[ped+0xaf0]+0xb08",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 2.28
+   },
+   {
+    "caminho": "[ped+0xaf0]+0xc64",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": 0.19
+   },
+   {
+    "caminho": "[ped+0xdf0]+0x8c4",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.81
+   },
+   {
+    "caminho": "[ped+0xdf0]+0x8c8",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 2.14
+   },
+   {
+    "caminho": "[ped+0xdf0]+0xc64",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": -2.88
+   },
+   {
+    "caminho": "[ped+0xdf0]+0xf84",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -0.43
+   },
+   {
+    "caminho": "[ped+0xe28]+0x190",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.15
+   },
+   {
+    "caminho": "[ped+0xe28]+0x210",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.15
+   },
+   {
+    "caminho": "[ped+0xe38]+0x80",
+    "unidade": "rad",
+    "sinal": -1,
+    "constante_rad": 0.15
+   },
+   {
+    "caminho": "[ped+0xe38]+0xac",
+    "unidade": "graus",
+    "sinal": -1,
+    "constante_rad": -1.04
+   },
+   {
+    "caminho": "[ped+0xed8]+0x88",
+    "unidade": "rad",
+    "sinal": 1,
+    "constante_rad": -0.18
+   }
+  ],
+  "total": 436,
+  "rumos": [
+   0.95,
+   0.95,
+   1.15,
+   1.14,
+   0.08
+  ]
+ },
+ "resultado": "ok"
+}

@@ -1,0 +1,59 @@
+{
+ "data": "2026-12-03T18:43:26",
+ "base": "0x400000",
+ "objeto_rva": "0xe063630",
+ "campos": [
+  "0x38",
+  "0x43c"
+ ],
+ "eventos": 150,
+ "resumo": [
+  {
+   "rip_rva": "0x8412d3e",
+   "vezes": 30,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "funcao_rva": "0x84123b0"
+  },
+  {
+   "rip_rva": "0x8b9719",
+   "vezes": 30,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "funcao_rva": "0x8b95a0"
+  },
+  {
+   "rip_rva": "0x8b9721",
+   "vezes": 30,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "funcao_rva": "0x8b95a0"
+  },
+  {
+   "rip_rva": "0x8b8d59",
+   "vezes": 30,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "funcao_rva": "0x8b8c80"
+  },
+  {
+   "rip_rva": "0xa2464b",
+   "vezes": 30,
+   "campos": [],
+   "threads": [
+    ""
+   ],
+   "funcao_rva": "0xa24280"
+  }
+ ],
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

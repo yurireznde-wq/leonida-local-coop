@@ -1,0 +1,20 @@
+{
+ "data": "2026-12-03T18:12:38",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "desvio_rva": "0x8f67390",
+ "regioes_de_codigo": 1,
+ "falhas_de_leitura": 0,
+ "chamadas": [
+  {
+   "rva": "0x6f52802",
+   "tipo": "call"
+  },
+  {
+   "rva": "0x84123fd",
+   "tipo": "call"
+  }
+ ],
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

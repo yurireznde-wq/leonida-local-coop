@@ -1,0 +1,25 @@
+{
+ "data": "2026-12-04T16:13:21",
+ "modo": "so_leitura",
+ "controle0": {
+  "achados": 0,
+  "itens": []
+ },
+ "controle1": {
+  "achados": 0,
+  "itens": []
+ },
+ "controle2": {
+  "achados": 0,
+  "itens": []
+ },
+ "controle3": {
+  "achados": 0,
+  "itens": []
+ },
+ "ped_P1": {
+  "achados": 0,
+  "itens": []
+ },
+ "resultado": "ok"
+}

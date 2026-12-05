@@ -1,0 +1,14 @@
+{
+ "data": "2026-12-04T17:03:10",
+ "somente_leitura": true,
+ "base": "0x400000",
+ "alvos": {
+  "0x75c5760": {
+   "referencias": 0,
+   "itens": []
+  }
+ },
+ "falhas_na_varredura": 0,
+ "listagem_gravada": true,
+ "resultado": "ok"
+}

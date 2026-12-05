@@ -1,0 +1,12 @@
+{
+ "data": "2026-12-03T16:29:29",
+ "somente_leitura": true,
+ "personagens": 30,
+ "segundos_leitura": 71.0,
+ "classes": {
+  "parado": 21
+ },
+ "candidatos": [],
+ "total_candidatos": 0,
+ "resultado": "ok"
+}

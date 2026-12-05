@@ -1,0 +1,11 @@
+{
+ "data": "2026-12-03T11:27:16",
+ "alvo": "PPSA38500",
+ "somente_leitura": true,
+ "processo": {
+  "titulo": "PPSA38500",
+  "conteudo": "EP1004-PPSA38500_00-GRANDTHEFTAUTO00"
+ },
+ "resultado": "parou",
+ "motivo": "tamanho do eboot 0x58073C000 diferente do esperado 0xE7C8000 (outra versao?)"
+}

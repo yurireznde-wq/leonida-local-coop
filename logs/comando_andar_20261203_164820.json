@@ -1,0 +1,58 @@
+{
+ "data": "2026-12-03T16:40:48",
+ "somente_leitura": true,
+ "funcoes_na_lista": 6649,
+ "imagem": {
+  "base": "0x400000",
+  "tamanho": "0xe7c8000"
+ },
+ "blocos_ilegiveis": 0,
+ "carimbos": {
+  "SCRIPT_TASK_GO_STRAIGHT_TO_COORD": {
+   "carimbo": "0x7D8F4411",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_GO_TO_COORD_ANY_MEANS": {
+   "carimbo": "0x93399E79",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_FOLLOW_NAV_MESH_TO_COORD": {
+   "carimbo": "0x2A89B8A7",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_ACHIEVE_HEADING": {
+   "carimbo": "0x7276D3DF",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_STAND_STILL": {
+   "carimbo": "0xC572E06A",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_ENTER_VEHICLE": {
+   "carimbo": "0x950B6492",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_WARP_PED_INTO_VEHICLE": {
+   "carimbo": "0xBC555B9D",
+   "ocorrencias": 0,
+   "itens": []
+  },
+  "SCRIPT_TASK_PLAY_ANIM": {
+   "carimbo": "0x87B9A382",
+   "ocorrencias": 0,
+   "itens": []
+  }
+ },
+ "validacao": {
+  "SCRIPT_TASK_ENTER_VEHICLE": false,
+  "SCRIPT_TASK_WARP_PED_INTO_VEHICLE": false,
+  "SCRIPT_TASK_PLAY_ANIM": false
+ },
+ "resultado": "ok"
+}

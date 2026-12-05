@@ -1,0 +1,16 @@
+{
+  "alvo": "PPSA38500",
+  "somente_temporario": true,
+  "duracao_s": 10,
+  "eboot": {
+    "base": "0x400000",
+    "tamanho": "0xe7c8000"
+  },
+  "shared": "0xa81b000",
+  "cave": "0x936a800",
+  "got": "0xa7ea780",
+  "resultado": "parou",
+  "motivo": "PLAYER_PED_ID retornou entidade invalida",
+  "restauracao_got": "ok",
+  "restauracao_cave": "falhou: escrita falhou 0xF0000001"
+}

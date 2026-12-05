@@ -1,0 +1,42 @@
+{
+ "data": "2026-12-03T15:45:38",
+ "somente_leitura": true,
+ "clone": {
+  "endereco": "0x1118391200",
+  "distancia_p1_m": 1.5
+ },
+ "leituras": {
+  "clone": 90,
+  "p1": 107
+ },
+ "orcamento_esgotado": false,
+ "nos_dois": [
+  [
+   "[[ped+0x38]+0x20]+0xc0",
+   -1.027
+  ],
+  [
+   "[[ped+0xd8]+0xb0]+0x80",
+   0.0
+  ],
+  [
+   "[ped+0x28]+0x190",
+   0.0
+  ],
+  [
+   "[ped+0x28]+0x210",
+   0.0
+  ],
+  [
+   "[ped+0x38]+0x80",
+   0.0
+  ],
+  [
+   "ped+0x70",
+   0.0
+  ]
+ ],
+ "so_clone": [],
+ "so_p1": [],
+ "resultado": "ok"
+}

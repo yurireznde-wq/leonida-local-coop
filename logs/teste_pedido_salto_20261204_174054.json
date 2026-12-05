@@ -1,0 +1,11 @@
+{
+ "data": "2026-12-04T17:40:47",
+ "alvo": "p1",
+ "ident": "0x460001",
+ "gravou_2": true,
+ "consumido_em_s": 0.076,
+ "tarefa_salto_do_alvo": false,
+ "restaurado": false,
+ "pedido_depois": -1,
+ "resultado": "ok"
+}

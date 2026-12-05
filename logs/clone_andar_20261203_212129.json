@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-03T21:21:26",
+ "pagina": {
+  "alcance_rel32": true,
+  "mapa_confirmado": true,
+  "executavel": true,
+  "gravavel": true
+ },
+ "instalar_threads": 59,
+ "instalado": true,
+ "instalar_tentativas": 1,
+ "p1": [
+  -2304.45,
+  -5553.65,
+  2.98
+ ],
+ "p1_handle": "2f8cb533f2bd2d0be804126b03000200",
+ "clone_ret": "58020000f00000000000000000000000",
+ "pos_ret16": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pos_ret8+tipo_p1": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "resultado": "parou",
+ "motivo": "Recusa: clone sem posicao valida: nenhum comando de andar enviado",
+ "restaurar_threads": 59,
+ "restaurado": true,
+ "restaurar_tentativas": 1
+}
