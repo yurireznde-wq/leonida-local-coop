@@ -1,79 +1,110 @@
 # Leonida Local Coop
 
-**Continuidade entre Codex e Claude Code neste PC:** abrir esta mesma pasta e começar por [CONTINUIDADE.md](CONTINUIDADE.md). [CLAUDE.md](CLAUDE.md) contém as instruções permanentes para o Claude Code.
+**Coop local no estilo GTA San Andreas para o GTA VI no PS5.** Dois controles, dois personagens, a mesma tela: o DualSense 1 joga com o personagem principal e o DualSense 2 controla um segundo personagem ao lado dele.
 
-**Antes de qualquer acesso ao PS5, ler [REGISTRO_PS5.md](REGISTRO_PS5.md). Avisar a ação com antecedência e esperar o usuário dizer que está pronto, inclusive para leitura. Ações invasivas exigem concordância expressa.**
+`GTA VI · PPSA38500 · v01.002.001` · `PS5 · firmware 13.60` · `modo história offline` · `projeto pessoal e experimental`
 
-**Controles e duas vistas:** o plano de câmera compartilhada, comandos propostos, desafios de split-screen e critérios de teste estão em [TELA_DIVIDIDA.md](TELA_DIVIDIDA.md). É estudo local, sem alterações no jogo.
+---
 
-**Escolha do usuário em 03/12/2026:** GTA VI com dois personagens na mesma tela, no estilo San Andreas, e câmera ligeiramente mais afastada. Tela dividida fica opcional. O protótipo matemático da câmera passou teste simulado no PC; não foi integrado ao jogo.
+## Destaques
 
-**Fluxo local em 03/12/2026:** `prototipos/estado_coop.c/.h` organiza entrada/saída de P2 e câmera, com bloqueio fora do modo offline e limpeza em desconexão. Teste simulado no PC passou. Nenhum comando foi enviado ao jogo.
+- **Código próprio rodando dentro do GTA VI no PS5.** Um módulo escrito em C é instalado com o jogo em execução, **sem pausar o jogo e sem depurador**. Só 4 bytes do jogo são trocados para que ele chame o módulo; no fim de cada sessão esses 4 bytes são restaurados e conferidos.
+- **O DualSense 2 controla um segundo personagem.** Ele anda e corre com **animação real (sem deslizar)**, na direção certa em relação à câmera. Analógico até o fim = corrida.
+- **Ações pelo controle 2:** pular (X) e entrar no carro do jogador 1 (Triângulo). Agachar e levantar já foram testados no segundo personagem.
+- **Entrada do segundo controle mapeada por completo.** O próprio jogo já lê o DualSense 2 e o guarda na memória sem usá-lo. Estão mapeados o analógico, os 14 botões e a pressão dos gatilhos e botões analógicos.
+- **Engenharia reversa do sistema de jogador do GTA VI.**
+  - O jogo tem um único jogador global. `CHANGE_PLAYER_PED` aceita apenas o jogador 0.
+  - A reserva de tarefas do jogo tem 2.500 vagas.
+  - O jogador principal tem 3 tarefas que nenhum outro personagem tem.
+- **113 comandos do jogo testados ao vivo** no segundo personagem. Os efeitos confirmados foram catalogados, e os 6 que fecham o jogo foram identificados e bloqueados.
+- **Testes automáticos com emulação.** O mesmo binário que roda no PS5 é executado num emulador x86-64 no PC (Unicorn). A suíte tem **360 testes**.
+- **17 sessões do módulo no PS5.** Numa delas, de 7,6 minutos, foram 1.041 ordens sem nenhuma falha. Nenhuma sessão deixou o jogo alterado: quando a conexão caiu antes da restauração, o jogo reaberto voltou ao original.
 
-**Estado em 02/12/2026:** planejamento. Nenhum teste de dois jogadores no PS5 foi registrado.
+## Situação atual
 
-## Objetivo
+| Recurso | Situação | Observação |
+|---|---|---|
+| Os dois DualSense lidos separadamente | ✅ Validado no PS5 | O controle 1 do jogo é o DualSense 2 |
+| Segundo personagem anda e corre pelo controle 2 | ✅ Validado no PS5 | Animação real, direção relativa à câmera |
+| Corrida com o analógico até o fim | ✅ Validado no PS5 | |
+| Pular (X) | ✅ Validado no PS5 | Parado, ele dá um passo e pula |
+| Entrar no carro do jogador 1 (Triângulo) | ✅ Validado no PS5 | Vai direto para o banco, ainda sem a animação de entrar |
+| Agachar e levantar | ✅ Testado no PS5 | Ainda não ligado a um botão |
+| Instalar sem pausar o jogo e restaurar no fim | ✅ Validado no PS5 | Só 4 bytes trocados; restaurados e conferidos ao fim da sessão |
+| Movimento com jeito de jogador, não de NPC | 🔄 Em desenvolvimento (v8) | Hoje o segundo personagem obedece a ordens do próprio jogo |
+| Sair do carro | ❌ Ainda não funciona | A função usada leva o personagem para o volante |
+| Segundo personagem às vezes para de obedecer | ❌ Em investigação | Causa ainda desconhecida |
 
-Permitir jogo cooperativo local de GTA VI no modo história offline com dois DualSense e dois personagens independentes, preferencialmente Jason e Lucia se o jogo permitir. Começar com câmera compartilhada; pesquisar duas câmeras e split-screen depois.
+O registro completo do que foi validado, com evidências, está em [VALIDADO.md](VALIDADO.md). A história inteira, com testes, erros e decisões, está em [RELATORIO_COMPLETO_2026-12-05.md](RELATORIO_COMPLETO_2026-12-05.md).
 
-## Equipamentos informados
+## Como funciona
 
-- PS5 com firmware 13.60, descrito como desbloqueado.
-- Dois controles DualSense.
-- Ambiente descrito como capaz de executar ELF e acessar arquivos internos; recursos e compatibilidade ainda não foram validados.
-
-## Arquitetura proposta
-
-```text
-DualSense 1 ─┐
-            ├→ entradas independentes → jogador 1 e jogador 2
-DualSense 2 ─┘                       └→ câmera compartilhada
-                                    └→ futuramente: duas câmeras/viewports
+```
+DualSense 2
+   │  o GTA VI já lê o controle 2 e guarda o estado na memória
+   ▼
+Módulo P2 (C, rodando dentro do jogo)
+   │  chamado pelo próprio jogo ~300 vezes por segundo
+   │  lê analógico, botões e câmera; calcula a direção em relação à câmera
+   ▼
+Funções do próprio jogo
+   │  andar/correr até um ponto · pular · entrar no carro …
+   ▼
+Segundo personagem, ao lado do jogador 1
 ```
 
-A entrada independente, o segundo personagem controlável, a participação em missões, as duas câmeras e a renderização em tela dividida são hipóteses a validar separadamente. Não presumir suporte nativo do modo história a dois jogadores.
+Como o GTA VI só tem uma vaga de jogador, o segundo personagem é um clone do personagem principal. Ele é guiado pelo módulo através das funções que o próprio jogo usa para mover personagens.
 
-## Etapas
+O módulo se desliga sozinho em situações de risco: personagem longe demais, reserva de tarefas cheia, jogador 1 morto ou carregando.
 
-1. Registrar versão do jogo, título, ferramentas e métodos realmente disponíveis.
-2. Demonstrar leitura separada de dois DualSense, inclusive desconexão e reconexão.
-3. Investigar a criação e o controle de um segundo personagem em teste offline simples.
-4. Implementar câmera compartilhada com regras para distância entre jogadores.
-5. Demonstrar duas câmeras e duas viewports em prova de conceito.
-6. Avaliar split-screen, HUD, áudio, desempenho, veículos, missões e persistência.
+## Próximos passos (v8)
 
-## Validação e testes pendentes
+- **Movimento direto**, seguindo o analógico, com parada imediata ao soltar, para tirar o jeito de NPC.
+- **Escalar, agachar (Círculo) e soco.**
+- **Entrar e sair do carro** com animação.
+- **O próprio mod cria o segundo personagem**, sem depender de menu externo.
+- **Câmera que enquadra os dois jogadores**, como no San Andreas.
+- **Tudo num único arquivo** enviado ao PS5, sem precisar de PC ligado.
 
-| Teste | Critério | Resultado |
-| --- | --- | --- |
-| Dois DualSense | Eventos identificados separadamente | Não testado |
-| Dois personagens | Movimento simultâneo sem substituir o jogador principal | Não testado |
-| Câmera compartilhada | Ambos visíveis nos cenários definidos | Não testado |
-| Duas viewports | Imagens independentes e estáveis | Não testado |
-| Split-screen | HUD legível e desempenho registrado | Não testado |
+## Como usar (estado atual, para desenvolvedores)
 
-## Referências e cautelas
+**Requisitos:**
+- PS5 desbloqueado no firmware 13.60 com ps5debug-NG;
+- GTA VI PPSA38500 v01.002.001;
+- Leonida Menu, para criar o clone (o segundo personagem);
+- PC com Python 3;
+- para compilar o módulo: WSL com clang/lld 21.
 
-- Possível “GTA V PS5 Local Coop” atribuído a `Dhinesh0906`, “Leonida Mod Menu” e “Vice Mod Menu”: nomes citados na conversa, ainda sem existência, licença, função ou compatibilidade confirmadas para este projeto.
-- [VI-Patch](https://github.com/ZiZc3/VI-Patch) é referência para pesquisa de patches de GTA VI; seu README não comprova coop local. Conferir licença antes de reutilizar código.
-- Investigar SDKs/ferramentas ELF e recursos da engine RAGE somente por fontes verificáveis. Não inventar APIs, endereços ou resultados. Preservar licenças, não distribuir arquivos protegidos e não atuar em GTA Online.
+```bash
+# compilar o módulo (WSL)
+bash modulo_p2/construir.sh
 
-## Próximo passo
+# instalar no jogo e rodar por até 30 min (com o clone perto do jogador 1)
+py ferramentas/instalar_modulo_p2.py --ps5 <IP do PS5> --loader <LeonidaLoader_v0.3b1.elf> --executar --duracao 1800
 
-Conferir o ambiente e demonstrar a leitura separada dos dois controles antes de investigar o segundo personagem.
+# parar antes do tempo: criar o arquivo logs/PARAR_MODULO_P2
 
-## Pesquisa posterior — 02/12/2026
+# testes no PC
+py -m unittest discover -s tests
+```
 
-O repositório [GTA V PS5 Local Coop](https://github.com/Dhinesh0906/gta-v-ps5-local-coop) foi localizado e sua documentação de fonte, licença, compatibilidade e limites foi examinada. Ele é de **GTA V**, e os resultados em 13.60 são relatos do autor sobre versões específicas. A pesquisa ampliada, com projetos de **San Andreas coop**, GTA V PC e entrada de DualSense, está em [PESQUISA_GITHUB.md](PESQUISA_GITHUB.md). Nenhum teste de hardware foi feito aqui.
+## Estrutura do repositório
 
-## Início da adaptação — 02/12/2026
+| Pasta | Conteúdo |
+|---|---|
+| [modulo_p2/](modulo_p2/) | O módulo em C que roda dentro do jogo |
+| [ferramentas/](ferramentas/) | Instalador do módulo e ferramentas de leitura e mapeamento |
+| [tests/](tests/) | Testes automáticos, incluindo a emulação do módulo |
+| [logs/](logs/) | Registros das sessões no PS5 |
+| [backups/](backups/) | Versões anteriores do módulo (v4–v6) e de sondas |
+| [prototipos/](prototipos/), [sonda/](sonda/), [implementacao/](implementacao/), [cheat_paralelo/](cheat_paralelo/) | Protótipos, sondas dos controles e abordagens anteriores |
 
-O código GPL-3.0 da base GTA V PS5 foi clonado, sem alterações, em `referencias/gta-v-ps5-local-coop/`. O mapa dos arquivos examinados, dos trechos que podem orientar P2 e das dependências específicas de GTA V está em [ADAPTACAO.md](ADAPTACAO.md). A inspeção foi somente de fonte; não há port nem teste do GTA VI neste ponto.
+Documentos: [VALIDADO.md](VALIDADO.md) (só o que foi testado no PS5), [RELATORIO_COMPLETO_2026-12-05.md](RELATORIO_COMPLETO_2026-12-05.md) (tudo, em ordem) e [REGISTRO_PS5.md](REGISTRO_PS5.md) (cada acesso ao console). Na versão pública, as falas registradas durante os testes aparecem como *[frase omitida]*.
 
-**Validação de software posterior, em 02/12/2026:** [`tests/entrada_base.c`](tests/entrada_base.c) compilou e executou dez verificações simuladas da rotina original de entrada, todas aprovadas. Isso valida a lógica de seleção/reconexão da base no PC, sem validar controles físicos ou GTA VI. Detalhes e próximos passos em [ADAPTACAO.md](ADAPTACAO.md).
+## Aviso
 
-**Alvo confirmado por metadados em 02/12/2026:** `PPSA38500`, atualização `01.002.001`, encontrado por FTP de leitura no PS5. Consulte [PERFIL_ALVO.json](PERFIL_ALVO.json). Ainda não há teste de coop no jogo.
+Projeto pessoal e experimental, sem relação com a Rockstar Games ou a Take-Two Interactive. Não contém arquivos do jogo. Funciona apenas no modo história offline. Ferramentas de terceiros (Leonida Menu, ps5debug-NG) são usadas apenas como ferramentas; nenhum código delas foi copiado. Pode fechar o jogo: use por sua conta.
 
-**Sonda de entrada em 03/12/2026:** a lógica para separar dois usuários e observar botões por 10 segundos está em [sonda/README.md](sonda/README.md). Foi compilada e passou teste simulado no PC. A integração com `SceShellUI` e a leitura física dos dois DualSense no PS5 continuam pendentes; não há executável pronto para o console.
+## English summary
 
-**Atualização da integração em 03/12/2026:** a cópia de trabalho do overlay foi compilada com a sonda. A primeira tentativa no PS5 falhou ao resolver um símbolo C/C++; o erro foi corrigido e o novo ELF passou no build e na verificação estática. O console saiu da rede após a tentativa inicial, então o novo ELF não foi executado. Dois controles físicos permanecem não validados. Detalhes em [ADAPTACAO.md](ADAPTACAO.md).
+Local co-op for GTA VI on PS5, in the style of GTA San Andreas. A custom C module runs inside the game (installed live by patching a single 4-byte call target, restored at the end). It reads the second DualSense, which the game already polls, and drives a second character with real walk/run animations relative to the camera. Jump and entering the player's car also work. Tested across 17 module sessions on PS5 (game version 01.002.001, firmware 13.60), with 360 automated tests, including emulation of the same binary. Next: direct movement without the NPC feel, climbing, melee, vehicle exit, a camera that frames both players, and a single self-contained payload.

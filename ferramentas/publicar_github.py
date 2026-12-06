@@ -6,7 +6,8 @@ A copia publica, numa pasta separada (padrao: ~/GitHub/leonida-local-coop), sai 
 - o nome da pasta pessoal (a pasta acima do projeto) trocado por [nome];
 - frases citadas nos .md (entre aspas, 2+ palavras, nao tecnicas) trocadas por [frase omitida];
 - falas do usuario citadas em textos do codigo trocadas por [frase omitida].
-O que o .gitignore do projeto exclui nao vai. No fim, confere que nenhum nome ou caminho sobrou.
+O que o .gitignore e o .publicignore do projeto excluem nao vai. No fim, confere que nenhum nome ou
+caminho sobrou.
 
 Uso:
   py ferramentas/publicar_github.py                      (so gera a copia e confere)
@@ -28,11 +29,14 @@ OMITIDA = "[frase omitida]"
 
 
 def ler_ignorados(projeto):
-    caminho = Path(projeto) / ".gitignore"
-    if not caminho.exists():
-        return []
-    linhas = (l.strip() for l in caminho.read_text(encoding="utf-8").splitlines())
-    return [l for l in linhas if l and not l.startswith("#")]
+    """Regras do .gitignore e do .publicignore (notas internas que ficam so no PC)."""
+    padroes = []
+    for nome in (".gitignore", ".publicignore"):
+        caminho = Path(projeto) / nome
+        if caminho.exists():
+            linhas = (l.strip() for l in caminho.read_text(encoding="utf-8").splitlines())
+            padroes += [l for l in linhas if l and not l.startswith("#")]
+    return padroes
 
 
 def ignorado(rel, padroes, eh_dir=False):
